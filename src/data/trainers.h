@@ -6515,7 +6515,7 @@
 #line 2711
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 2710
-            .ability = ABILITY_WEAK_ARMOR,
+            .ability = ABILITY_BATTLE_ARMOR,
 #line 2709
             .lvl = 26,
             .ball = POKEBALL_COUNT,
@@ -23545,7 +23545,7 @@
 #line 9515
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 9516
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
         .partySize = 6,
@@ -23947,7 +23947,7 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 9675
-                MOVE_STORED_POWER,
+                MOVE_PSYSHOCK,
                 MOVE_NASTY_PLOT,
                 MOVE_HYPER_VOICE,
                 MOVE_SHADOW_BALL,
@@ -53775,7 +53775,7 @@
 #line 21591
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 0),
 #line 21590
-            .ability = ABILITY_WEAK_ARMOR,
+            .ability = ABILITY_BATTLE_ARMOR,
 #line 21589
             .lvl = 37,
             .ball = POKEBALL_COUNT,
@@ -56261,7 +56261,7 @@
 #line 22580
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22579
-            .ability = ABILITY_PRESSURE,
+            .ability = ABILITY_FLAME_BODY,
 #line 22578
             .lvl = 35,
             .ball = POKEBALL_COUNT,
@@ -60600,7 +60600,7 @@
 #line 24354
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24353
-            .ability = ABILITY_DAMP,
+            .ability = ABILITY_MAGIC_GUARD,
 #line 24352
             .lvl = 32,
             .ball = POKEBALL_COUNT,
@@ -71989,7 +71989,7 @@
 #line 28980
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28979
-            .ability = ABILITY_TINTED_LENS,
+            .ability = ABILITY_SWARM,
 #line 28978
             .lvl = 35,
             .ball = POKEBALL_COUNT,

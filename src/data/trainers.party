@@ -2707,7 +2707,7 @@ Nature: Timid
 
 Kabuto @ Focus Sash
 Level: 26
-Ability: Weak Armor
+Ability: Battle Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Rock Slide
@@ -9513,7 +9513,7 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Battle Type: Singles
-AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices
+AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Vikavolt @ Focus Sash
 Level: 37
@@ -9672,7 +9672,7 @@ Level: 30
 Ability: Inner Focus
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
-- Stored Power
+- Psyshock
 - Nasty Plot
 - Hyper Voice
 - Shadow Ball
@@ -21587,7 +21587,7 @@ Nature: Jolly
 
 Kabutops @ Rindo Berry
 Level: 37
-Ability: Weak Armor
+Ability: Battle Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 0 SpD / 31 Spe
 Nature: Jolly
 - Stone Edge
@@ -22576,7 +22576,7 @@ Nature: Adamant
 
 Ninetales @ Leftovers
 Level: 35
-Ability: Pressure
+Ability: Flame Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Flamethrower
@@ -24350,7 +24350,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 
 Golduck @ Focus Sash
 Level: 32
-Ability: Damp
+Ability: Magic Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Scald
@@ -28976,7 +28976,7 @@ Nature: Timid
 
 Volbeat @ Focus Sash
 Level: 35
-Ability: Tinted Lens
+Ability: Swarm
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Thunder Punch

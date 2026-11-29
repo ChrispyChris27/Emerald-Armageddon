@@ -35,8 +35,8 @@ FieryPath_CentiskorchBattle::
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
 	setflag FLAG_WILD_DYNAMAX_BATTLE
-	settotemboost B_POSITION_OPPONENT_LEFT, 2, 1, 0, 0, 1
-	setwildbattle SPECIES_CENTISKORCH, 44, ITEM_CHARTI_BERRY
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 0, 0, 1
+	setwildbattle SPECIES_CENTISKORCH, 40, ITEM_CHARTI_BERRY
 	waitse
 	playmoncry SPECIES_CENTISKORCH, CRY_MODE_ENCOUNTER
 	delay 40

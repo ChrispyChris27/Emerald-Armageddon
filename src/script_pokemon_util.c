@@ -164,8 +164,8 @@ void CreateScriptedWildMon(enum Species species, u8 level, enum Item item)
     if(species == SPECIES_CENTISKORCH)
     {
         u16 move1 = MOVE_FIRE_LASH;
-        u16 move2 = MOVE_LEECH_LIFE;
-        u16 move3 = MOVE_POWER_WHIP;
+        u16 move2 = MOVE_BUG_BITE;
+        u16 move3 = MOVE_CRUNCH;
         u16 move4 = MOVE_THUNDER_FANG;
         u8 nature = NATURE_JOLLY;
         u8 ability = 0;
