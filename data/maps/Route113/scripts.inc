@@ -206,7 +206,7 @@ Route113_EventScript_RivalScene1::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement LOCALID_RIVAL113
+	waitmovement 
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement 
 	checkplayergender
@@ -221,11 +221,11 @@ Route113_EventScript_RivalScene2::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement LOCALID_RIVAL113
+	waitmovement 
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement 
 	applymovement LOCALID_RIVAL113, RivalMovementDown2
-	waitmovement LOCALID_RIVAL113
+	waitmovement 
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route113_EventScript_MayBattle
 	goto_if_eq VAR_RESULT, FEMALE, Route113_EventScript_BrendanBattle
@@ -238,11 +238,11 @@ Route113_EventScript_RivalScene3::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement LOCALID_RIVAL113
+	waitmovement 
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement
 	applymovement LOCALID_RIVAL113, RivalMovementDown3
-	waitmovement LOCALID_RIVAL113
+	waitmovement 
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route113_EventScript_MayBattle
 	goto_if_eq VAR_RESULT, FEMALE, Route113_EventScript_BrendanBattle
