@@ -65488,14 +65488,14 @@
         {
             {
 #line 26332
-            .species = SPECIES_ELECTIVIRE,
+            .species = SPECIES_ELECTABUZZ,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 26332
             .heldItem = ITEM_CELL_BATTERY,
 #line 26335
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26334
-            .ability = ABILITY_VITAL_SPIRIT,
+            .ability = ABILITY_STATIC,
 #line 26333
             .lvl = 36,
             .ball = POKEBALL_COUNT,

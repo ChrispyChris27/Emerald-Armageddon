@@ -206,9 +206,9 @@ Route113_EventScript_RivalScene1::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement 0
+	waitmovement LOCALID_RIVAL113
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
-	waitmovement 0
+	waitmovement 
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route113_EventScript_MayBattle
 	goto_if_eq VAR_RESULT, FEMALE, Route113_EventScript_BrendanBattle
@@ -221,11 +221,11 @@ Route113_EventScript_RivalScene2::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement 0
+	waitmovement LOCALID_RIVAL113
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
-	waitmovement 0
+	waitmovement 
 	applymovement LOCALID_RIVAL113, RivalMovementDown2
-	waitmovement 0
+	waitmovement LOCALID_RIVAL113
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route113_EventScript_MayBattle
 	goto_if_eq VAR_RESULT, FEMALE, Route113_EventScript_BrendanBattle
@@ -238,11 +238,11 @@ Route113_EventScript_RivalScene3::
 	call_if_eq VAR_RESULT, MALE, Route113_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, Route113_EventScript_PlayBrendanMusic
 	applymovement LOCALID_RIVAL113, Common_Movement_ExclamationMark
-	waitmovement 0
+	waitmovement LOCALID_RIVAL113
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
-	waitmovement 0
+	waitmovement
 	applymovement LOCALID_RIVAL113, RivalMovementDown3
-	waitmovement 0
+	waitmovement LOCALID_RIVAL113
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route113_EventScript_MayBattle
 	goto_if_eq VAR_RESULT, FEMALE, Route113_EventScript_BrendanBattle
@@ -324,7 +324,7 @@ Route113_EventScript_GiveItemfinder::
 Route113_EventScript_RivalExit::
 	closemessage
 	applymovement LOCALID_RIVAL113, RivalMovementExit
-	waitmovement 0
+	waitmovement 
 	removeobject LOCALID_RIVAL113
 	setflag FLAG_RIVAL_113
 	setvar VAR_ROUTE113_STATE, 1
