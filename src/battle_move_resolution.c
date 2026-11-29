@@ -1292,14 +1292,27 @@ static enum CancelerResult CancelerMoveFailure(struct BattleCalcValues *cv)
         }
         break;
     case EFFECT_REST:
-        if (IsAsleepOrComatose(cv->battlerDef, cv->abilities[cv->battlerDef]))
+        if (IsAsleepOrComatose(cv->battlerAtk, cv->abilities[cv->battlerAtk]))
+        {
+            if (cv->abilities[cv->battlerAtk] == ABILITY_COMATOSE)
+            {
+                gBattlerAbility = cv->battlerAtk;
+                gLastUsedAbility = cv->abilities[cv->battlerAtk];
+            }
             battleScript = BattleScript_RestIsAlreadyAsleep;
+        }
         else if (gBattleMons[cv->battlerAtk].hp == gBattleMons[cv->battlerAtk].maxHP)
+        {
             battleScript = BattleScript_AlreadyAtFullHp;
+        }
         else if (cv->abilities[cv->battlerAtk] == ABILITY_INSOMNIA
               || cv->abilities[cv->battlerAtk] == ABILITY_VITAL_SPIRIT
               || cv->abilities[cv->battlerAtk] == ABILITY_PURIFYING_SALT)
+        {
+            gBattlerAbility = cv->battlerAtk;
+            gLastUsedAbility = cv->abilities[cv->battlerAtk];
             battleScript = BattleScript_InsomniaProtects;
+        }
         break;
     case EFFECT_SNORE:
         if (!(gBattleMons[cv->battlerAtk].status1 & STATUS1_SLEEP)
@@ -1334,7 +1347,7 @@ static enum CancelerResult CancelerMoveFailure(struct BattleCalcValues *cv)
             battleScript = BattleScript_ButItFailed;
         break;
     case EFFECT_BELCH:
-        if (!GetBattlerPartyState(cv->battlerAtk)->ateBerry)
+        if (!GetBattlerPartyState(cv->battlerAtk)->belchActive)
             battleScript = BattleScript_BelchFails;
         break;
     case EFFECT_BEAK_BLAST:
@@ -3459,7 +3472,8 @@ static enum MoveEndResult MoveEndResistBerryMessage(struct BattleCalcValues *cv)
     {
         gBattleScripting.battler = cv->battlerDef;
         gLastUsedItem = gBattleMons[cv->battlerDef].item;
-        GetBattlerPartyState(cv->battlerDef)->ateBerry = TRUE;
+        GetBattlerPartyState(cv->battlerDef)->belchActive = TRUE;
+        gSpecialStatuses[cv->battlerDef].ateBerry = TRUE;
         gSpecialStatuses[cv->battlerDef].berryReducedMessagePrinted = TRUE;
         BattleScriptCall(BattleScript_BerryReduceDmg);
         result = MOVEEND_RESULT_RUN_SCRIPT;
