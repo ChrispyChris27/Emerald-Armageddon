@@ -4798,7 +4798,7 @@
             },
             {
 #line 2020
-            .species = SPECIES_ROARING_MOON,
+            .species = SPECIES_SANDY_SHOCKS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 2020
             .heldItem = ITEM_LIFE_ORB,
@@ -4810,14 +4810,14 @@
             .lvl = 58,
             .ball = POKEBALL_COUNT,
 #line 2024
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 2025
-                MOVE_CRUNCH,
-                MOVE_DRAGON_CLAW,
-                MOVE_IRON_HEAD,
-                MOVE_DRAGON_DANCE,
+                MOVE_THUNDERBOLT,
+                MOVE_EARTH_POWER,
+                MOVE_POWER_GEM,
+                MOVE_FLASH_CANNON,
             },
             },
             {
@@ -18118,7 +18118,7 @@
 #line 7350
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 7349
-            .ability = ABILITY_VITAL_SPIRIT,
+            .ability = ABILITY_FLAME_BODY,
 #line 7348
             .lvl = 43,
             .ball = POKEBALL_COUNT,
@@ -23730,7 +23730,7 @@
 #line 9589
             .ability = ABILITY_ROCK_HEAD,
 #line 9588
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9591
             .nature = NATURE_JOLLY,
@@ -23754,7 +23754,7 @@
 #line 9599
             .ability = ABILITY_SHEER_FORCE,
 #line 9598
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9601
             .nature = NATURE_ADAMANT,
@@ -23775,7 +23775,7 @@
 #line 9606
             .ability = ABILITY_SWARM,
 #line 9605
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9608
             .nature = NATURE_TIMID,
@@ -23799,10 +23799,10 @@
 #line 9616
             .ability = ABILITY_SHARPNESS,
 #line 9615
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9618
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 9619
@@ -23823,7 +23823,7 @@
 #line 9626
             .ability = ABILITY_CHLOROPHYLL,
 #line 9625
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9628
             .nature = NATURE_MILD,
@@ -23847,7 +23847,7 @@
 #line 9636
             .ability = ABILITY_BLAZE,
 #line 9635
-            .lvl = 46,
+            .lvl = 47,
             .ball = POKEBALL_COUNT,
 #line 9638
             .nature = NATURE_JOLLY,
@@ -48983,7 +48983,7 @@
 #line 19662
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 19661
-            .ability = ABILITY_WATER_ABSORB,
+            .ability = ABILITY_ADAPTABILITY,
 #line 19660
             .lvl = 42,
             .ball = POKEBALL_COUNT,
@@ -50958,7 +50958,7 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20463
-                MOVE_SOLARBEAM,
+                MOVE_GIGA_DRAIN,
                 MOVE_SLUDGE_BOMB,
                 MOVE_WEATHER_BALL,
                 MOVE_EARTH_POWER,
@@ -50966,14 +50966,14 @@
             },
             {
 #line 20468
-            .species = SPECIES_CHANDELURE,
+            .species = SPECIES_CHARIZARD,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 20468
-            .heldItem = ITEM_LUM_BERRY,
+            .heldItem = ITEM_LEFTOVERS,
 #line 20471
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 20470
-            .ability = ABILITY_SHADOW_TAG,
+            .ability = ABILITY_SOLAR_POWER,
 #line 20469
             .lvl = 43,
             .ball = POKEBALL_COUNT,
@@ -50982,10 +50982,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20473
-                MOVE_SHADOW_BALL,
                 MOVE_FLAMETHROWER,
+                MOVE_AIR_SLASH,
                 MOVE_SOLARBEAM,
-                MOVE_PSYCHIC,
+                MOVE_SCORCHING_SANDS,
             },
             },
             {
@@ -50993,7 +50993,7 @@
             .species = SPECIES_SLITHER_WING,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 20478
-            .heldItem = ITEM_FOCUS_SASH,
+            .heldItem = ITEM_COBA_BERRY,
 #line 20481
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 20480
@@ -51038,14 +51038,14 @@
             },
             {
 #line 20498
-            .species = SPECIES_PYROAR,
+            .species = SPECIES_MEGANIUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 20498
-            .heldItem = ITEM_PYROARITE,
+            .heldItem = ITEM_MEGANIUMITE,
 #line 20501
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 20500
-            .ability = ABILITY_UNNERVE,
+            .ability = ABILITY_LEAF_GUARD,
 #line 20499
             .lvl = 43,
             .ball = POKEBALL_COUNT,
@@ -51054,8 +51054,8 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20503
-                MOVE_FLAMETHROWER,
-                MOVE_HYPER_VOICE,
+                MOVE_WEATHER_BALL,
+                MOVE_DAZZLING_GLEAM,
                 MOVE_SOLARBEAM,
                 MOVE_EARTH_POWER,
             },
@@ -51632,7 +51632,7 @@
 #line 20740
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 20741
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
         .partySize = 6,
@@ -51649,37 +51649,61 @@
 #line 20745
             .ability = ABILITY_PRESSURE,
 #line 20744
-            .lvl = 44,
+            .lvl = 45,
             .ball = POKEBALL_COUNT,
 #line 20747
-            .nature = NATURE_HASTY,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20748
                 MOVE_SACRED_FIRE,
                 MOVE_STONE_EDGE,
-                MOVE_SOLARBEAM,
-                MOVE_SCORCHING_SANDS,
+                MOVE_EXTREMESPEED,
+                MOVE_IRON_TAIL,
             },
             },
             {
 #line 20753
-            .species = SPECIES_VICTREEBEL,
+            .species = SPECIES_CHANDELURE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 20753
-            .heldItem = ITEM_FOCUS_SASH,
+            .heldItem = ITEM_LUM_BERRY,
 #line 20756
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 20755
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_SHADOW_TAG,
 #line 20754
-            .lvl = 44,
+            .lvl = 45,
             .ball = POKEBALL_COUNT,
 #line 20757
-            .nature = NATURE_LONELY,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20758
+                MOVE_SHADOW_BALL,
+                MOVE_FLAMETHROWER,
+                MOVE_SOLARBEAM,
+                MOVE_PSYCHIC,
+            },
+            },
+            {
+#line 20763
+            .species = SPECIES_VICTREEBEL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 20763
+            .heldItem = ITEM_FOCUS_SASH,
+#line 20766
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 20765
+            .ability = ABILITY_CHLOROPHYLL,
+#line 20764
+            .lvl = 45,
+            .ball = POKEBALL_COUNT,
+#line 20767
+            .nature = NATURE_LONELY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 20768
                 MOVE_SOLAR_BLADE,
                 MOVE_POISON_JAB,
                 MOVE_GROWTH,
@@ -51687,23 +51711,23 @@
             },
             },
             {
-#line 20763
+#line 20773
             .species = SPECIES_FLYGON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 20763
+#line 20773
             .heldItem = ITEM_YACHE_BERRY,
-#line 20766
+#line 20776
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 20765
+#line 20775
             .ability = ABILITY_LEVITATE,
-#line 20764
-            .lvl = 44,
+#line 20774
+            .lvl = 45,
             .ball = POKEBALL_COUNT,
-#line 20767
+#line 20777
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 20768
+#line 20778
                 MOVE_EARTHQUAKE,
                 MOVE_DRAGON_CLAW,
                 MOVE_STONE_EDGE,
@@ -51711,51 +51735,27 @@
             },
             },
             {
-#line 20773
-            .species = SPECIES_SANDY_SHOCKS,
+#line 20783
+            .species = SPECIES_ROARING_MOON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 20773
+#line 20783
             .heldItem = ITEM_LIFE_ORB,
-#line 20776
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 20775
-            .ability = ABILITY_PROTOSYNTHESIS,
-#line 20774
-            .lvl = 44,
-            .ball = POKEBALL_COUNT,
-#line 20777
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 20778
-                MOVE_THUNDERBOLT,
-                MOVE_EARTH_POWER,
-                MOVE_POWER_GEM,
-                MOVE_FLASH_CANNON,
-            },
-            },
-            {
-#line 20783
-            .species = SPECIES_CHARIZARD,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 20783
-            .heldItem = ITEM_LEFTOVERS,
 #line 20786
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 20785
-            .ability = ABILITY_SOLAR_POWER,
+            .ability = ABILITY_PROTOSYNTHESIS,
 #line 20784
-            .lvl = 44,
+            .lvl = 45,
             .ball = POKEBALL_COUNT,
 #line 20787
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 20788
-                MOVE_FLAMETHROWER,
-                MOVE_AIR_SLASH,
-                MOVE_SOLARBEAM,
-                MOVE_SCORCHING_SANDS,
+                MOVE_CRUNCH,
+                MOVE_DRAGON_CLAW,
+                MOVE_FIRE_FANG,
+                MOVE_DRAGON_DANCE,
             },
             },
             {
@@ -51769,7 +51769,7 @@
 #line 20795
             .ability = ABILITY_BERSERK,
 #line 20794
-            .lvl = 44,
+            .lvl = 45,
             .ball = POKEBALL_COUNT,
 #line 20797
             .nature = NATURE_MODEST,
@@ -58599,7 +58599,7 @@
 #line 23539
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23538
-            .ability = ABILITY_OVERGROW,
+            .ability = ABILITY_BLAZE,
 #line 23537
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -58623,7 +58623,7 @@
 #line 23549
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23548
-            .ability = ABILITY_COMPETITIVE,
+            .ability = ABILITY_TORRENT,
 #line 23547
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -61750,7 +61750,7 @@
 #line 24820
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24819
-            .ability = ABILITY_SOLID_ROCK,
+            .ability = ABILITY_RECKLESS,
 #line 24818
             .lvl = 40,
             .ball = POKEBALL_COUNT,

@@ -389,7 +389,7 @@ Route114_SigilyphBattle::
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
 	settotemboost B_POSITION_OPPONENT_LEFT, 0, 1, 1, 1, 1
-	setwildbattle SPECIES_SIGILYPH, 44, ITEM_WEAKNESS_POLICY
+	setwildbattle SPECIES_SIGILYPH, 45, ITEM_WEAKNESS_POLICY
 	waitse
 	playmoncry SPECIES_SIGILYPH, CRY_MODE_ENCOUNTER
 	delay 40

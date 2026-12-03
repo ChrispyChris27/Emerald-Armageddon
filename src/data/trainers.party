@@ -2017,15 +2017,15 @@ Nature: Lonely
 - Heat Wave
 - Explosion
 
-Roaring Moon @ Life Orb
+Sandy Shocks @ Life Orb
 Level: 58
 Ability: Protosynthesis
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Crunch
-- Dragon Claw
-- Iron Head
-- Dragon Dance
+Nature: Modest
+- Thunderbolt
+- Earth Power
+- Power Gem
+- Flash Cannon
 
 Scream Tail @ Leftovers
 Level: 58
@@ -7346,7 +7346,7 @@ Nature: Careful
 
 Magmortar @ Blunder Policy
 Level: 43
-Ability: Vital Spirit
+Ability: Flame Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 - Fire Blast
@@ -9585,7 +9585,7 @@ Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Arcanine Hisui @ Air Balloon
-Level: 46
+Level: 47
 Ability: Rock Head
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -9595,14 +9595,14 @@ Nature: Jolly
 - Stealth Rock
 
 Darmanitan @ Choice Band
-Level: 46
+Level: 47
 Ability: Sheer Force
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 - Flare Blitz
 
 Volcarona @ Focus Sash
-Level: 46
+Level: 47
 Ability: Swarm
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -9612,17 +9612,17 @@ Nature: Timid
 - Quiver Dance
 
 Ceruledge @ Assault Vest
-Level: 46
+Level: 47
 Ability: Sharpness
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
+Nature: Adamant
 - Bitter Blade
 - Shadow Claw
 - Solar Blade
 - Swords Dance
 
 Scovillain @ Ground Gem
-Level: 46
+Level: 47
 Ability: Chlorophyll
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Mild
@@ -9632,7 +9632,7 @@ Nature: Mild
 - Earthquake
 
 Charizard @ Charizardite X
-Level: 46
+Level: 47
 Ability: Blaze
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -19658,7 +19658,7 @@ Nature: Naive
 
 Cacturne @ Focus Sash
 Level: 42
-Ability: Water Absorb
+Ability: Adaptability
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Naive
 - Solarbeam
@@ -20460,22 +20460,22 @@ Level: 43
 Ability: Chlorophyll
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
-- Solarbeam
+- Giga Drain
 - Sludge Bomb
 - Weather Ball
 - Earth Power
 
-Chandelure @ Lum Berry
+Charizard @ Leftovers
 Level: 43
-Ability: Shadow Tag
+Ability: Solar Power
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
-- Shadow Ball
 - Flamethrower
+- Air Slash
 - Solarbeam
-- Psychic
+- Scorching Sands
 
-Slither Wing @ Focus Sash
+Slither Wing @ Coba Berry
 Level: 43
 Ability: Protosynthesis
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -20495,13 +20495,13 @@ Nature: Adamant
 - Throat Chop
 - Ruination
 
-Pyroar @ Pyroarite
+Meganium @ Meganiumite
 Level: 43
-Ability: Unnerve
+Ability: Leaf Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
-- Flamethrower
-- Hyper Voice
+- Weather Ball
+- Dazzling Gleam
 - Solarbeam
 - Earth Power
 
@@ -20738,20 +20738,30 @@ Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
 Battle Type: Singles
-AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices
+AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Entei @ Expert Belt
-Level: 44
+Level: 45
 Ability: Pressure
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Hasty
+Nature: Jolly
 - Sacred Fire
 - Stone Edge
+- Extremespeed
+- Iron Tail
+
+Chandelure @ Lum Berry
+Level: 45
+Ability: Shadow Tag
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Shadow Ball
+- Flamethrower
 - Solarbeam
-- Scorching Sands
+- Psychic
 
 Victreebel @ Focus Sash
-Level: 44
+Level: 45
 Ability: Chlorophyll
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Lonely
@@ -20761,7 +20771,7 @@ Nature: Lonely
 - Weather Ball
 
 Flygon @ Yache Berry
-Level: 44
+Level: 45
 Ability: Levitate
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -20770,28 +20780,18 @@ Nature: Jolly
 - Stone Edge
 - Dragon Dance
 
-Sandy Shocks @ Life Orb
-Level: 44
+Roaring Moon @ Life Orb
+Level: 45
 Ability: Protosynthesis
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Modest
-- Thunderbolt
-- Earth Power
-- Power Gem
-- Flash Cannon
-
-Charizard @ Leftovers
-Level: 44
-Ability: Solar Power
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
-- Flamethrower
-- Air Slash
-- Solarbeam
-- Scorching Sands
+Nature: Jolly
+- Crunch
+- Dragon Claw
+- Fire Fang
+- Dragon Dance
 
 Drampa @ Drampanite
-Level: 44
+Level: 45
 Ability: Berserk
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -23535,7 +23535,7 @@ Nature: Timid
 
 Delphox @ Expert Belt
 Level: 40
-Ability: Overgrow
+Ability: Blaze
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Fire Pledge
@@ -23545,7 +23545,7 @@ Nature: Timid
 
 Samurott @ Wise Glasses
 Level: 40
-Ability: Competitive
+Ability: Torrent
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Water Pledge
@@ -24816,7 +24816,7 @@ Nature: Jolly
 
 Rhydon @ Eviolite
 Level: 40
-Ability: Solid Rock
+Ability: Reckless
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Stone Edge
