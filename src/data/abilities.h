@@ -2555,6 +2555,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_AURA_GUARD] =
     {
         .name = _("Aura Guard"),
+        .description = COMPOUND_STRING("Halves damage from contact."),
+    },
+
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("Special Order"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
 };

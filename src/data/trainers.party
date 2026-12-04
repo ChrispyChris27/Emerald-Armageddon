@@ -26938,58 +26938,32 @@ Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
-Battle Type: Singles
-AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
+Double Battle: No
+AI: Check Bad Move
 
-Clefable @ Life Orb
-Level: 62
-Ability: Magic Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Psyshock
-- Moonblast
-- Flamethrower
-- Stealth Rock
+Makuhita
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Sudowoodo @ Expert Belt
-Level: 62
-Ability: Rock Head
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Jolly
-- Head Smash
-- Wood Hammer
-- Submission
-- Rock Polish
+Wingull
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Jynx @ Focus Sash
-Level: 62
-Ability: Oblivious
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Ice Beam
-- Psyshock
-- Aura Sphere
-- Nasty Plot
+Tropius
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Magmortar @ White Herb
-Level: 62
-Ability: Mega Launcher
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Armor Cannon
-- Dark Pulse
-- Aura Sphere
-- Substitute
+Zigzagoon
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Electivire @ Punching Glove
-Level: 62
-Ability: Iron Fist
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Jolly
-- Thunderpunch
-- Ice Punch
-- Fire Punch
-- Screech
+Electrike
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+
+Numel
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_PAT ===
 Name: PAT
@@ -26997,38 +26971,32 @@ Class: Pkmn Breeder
 Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
-Battle Type: Singles
-AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
+Double Battle: No
+AI: Check Bad Move
 
-Ribombee @ Focus Sash
-Level: 66
-Ability: Healer
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Sticky Web
-- Rage Powder
-- Silver Wind
-- Moonblast
+Poochyena
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Sinistcha Masterpiece @ Focus Sash
-Level: 66
-Ability: Hospitality
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Matcha Gotcha
-- Rage Powder
-- Pollen Puff
-- Shadow Ball
+Shroomish
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
-Scovillain @ Scovillainite
-Level: 66
-Ability: Moody
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
-Nature: Timid
-- Fire Blast
-- Energy Ball
-- Rage Powder
-- Scorching Sands
+Electrike
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+
+Marill
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+
+Sandshrew
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+
+Gulpin
+Level: 25
+IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_CRISTIN_1 ===
 Name: Cristin

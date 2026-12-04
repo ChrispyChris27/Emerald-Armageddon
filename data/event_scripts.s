@@ -58,6 +58,7 @@
 #include "constants/random_mon_generation.h"
 #include "constants/rtc.h"
 #include "constants/roulette.h"
+#include "constants/safaris.h"
 #include "constants/script_menu.h"
 #include "constants/seagallop.h"
 #include "constants/secret_bases.h"
@@ -75,6 +76,7 @@
 #include "constants/vars.h"
 #include "constants/weather.h"
 #include "constants/speaker_names.h"
+#include "constants/bxpy.h" 
 	.include "asm/macros.inc"
 	.include "asm/macros/event.inc"
 	.include "constants/constants.inc"
@@ -1875,3 +1877,4 @@ Common_EventScript_SetSnow:
 	.include "data/maps/OldMauvillePokemonCenter2F/scripts.inc"
 
 	.include "data/maps/OldMauvilleMuseum/scripts.inc"
+	.include "data/scripts/bxpy.inc" 
