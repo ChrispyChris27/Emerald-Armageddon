@@ -441,7 +441,7 @@ DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
 Dewford_EventScript_Trader::
 	lock
 	faceplayer
-	goto_if_set FLAG_EEVEE_TRADE, Route111_EventScript_TradeCompleted
+	goto_if_set FLAG_EEVEE_TRADE, Dewford_EventScript_TradeCompleted
 	ingame_trade INGAME_TRADE_EEVEE, Dewford_Text_IllTradeIfYouWant, Dewford_EventScript_DeclineTrade, RustboroCity_House1_EventScript_NotRequestedMon, Dewford_Text_PleaseBeGoodToMyPokemon
 	setflag FLAG_EEVEE_TRADE
 	release
