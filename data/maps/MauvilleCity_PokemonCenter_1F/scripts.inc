@@ -180,7 +180,7 @@ InflictStatus1_Single_Poison::
 	msgbox WhoShouldPoisonText, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, InflictStatus1_Close
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, InflictStatus1_Close
 	specialvar VAR_RESULT, CanPoison
 	goto_if_eq VAR_RESULT, FALSE, CannotInflictStatusPoison
 	setstatus1 STATUS1_POISON, VAR_0x8004
@@ -197,7 +197,7 @@ InflictStatus1_Single_Sleep::
 	msgbox WhoShouldSleepText, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, InflictStatus1_Close
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, InflictStatus1_Close
 	specialvar VAR_RESULT, CanSleep
 	goto_if_eq VAR_RESULT, FALSE, CannotInflictStatusSleep
 	setstatus1 STATUS1_SLEEP, VAR_0x8004
@@ -214,7 +214,7 @@ InflictStatus1_Single_Paralyze::
 	msgbox WhoShouldParalyzeText, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, InflictStatus1_Close
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, InflictStatus1_Close
 	specialvar VAR_RESULT, CanParalyze
 	goto_if_eq VAR_RESULT, FALSE, CannotInflictStatusParalyze
 	setstatus1 STATUS1_PARALYSIS, VAR_0x8004
@@ -231,7 +231,7 @@ InflictStatus1_Single_Burn::
 	msgbox WhoShouldBurnText, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, InflictStatus1_Close
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, InflictStatus1_Close
 	specialvar VAR_RESULT, CanBurn
 	goto_if_eq VAR_RESULT, FALSE, CannotInflictStatusBurn
 	setstatus1 STATUS1_BURN, VAR_0x8004
@@ -248,7 +248,7 @@ InflictStatus1_Single_Freeze::
 	msgbox WhoShouldFreezeText, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, InflictStatus1_Close
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, InflictStatus1_Close
 	specialvar VAR_RESULT, CanFreeze
 	goto_if_eq VAR_RESULT, FALSE, CannotInflictStatusFreeze
 	setstatus1 STATUS1_FREEZE, VAR_0x8004

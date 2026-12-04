@@ -1510,7 +1510,7 @@ static bool32 HandleEndTurnTrainerPartnerSlides(struct BattleCalcValues *cv, enu
     return slide;
 }
 
-static bool32 HandleEndTurnWindGusts(enum BattlerId battler)
+static bool32 HandleEndTurnWindGusts(struct BattleCalcValues *cv, enum BattlerId battler)
 {
     bool32 effect = FALSE;
     gBattleStruct->eventState.endTurnBattler++;

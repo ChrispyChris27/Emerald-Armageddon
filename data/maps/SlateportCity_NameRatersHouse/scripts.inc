@@ -142,7 +142,7 @@ HyperTrainGoldCap::
 	msgbox GoldCapSelectMon, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_RESULT, PARTY_NOTHING_CHOSEN, HyperTrainingDeclined
+	goto_if_eq VAR_RESULT, PARTY_SLOT_CANCEL, HyperTrainingDeclined
 	specialvar VAR_RESULT, ScriptGetPartyMonSpecies
 	goto_if_eq VAR_RESULT, SPECIES_EGG, CannotTrainEgg
 	canhypertrain STAT_HP, VAR_0x8004
@@ -177,7 +177,7 @@ HyperTrainRegCap::
 	msgbox RegCapSelectMon, MSGBOX_AUTOCLOSE
 	special ChoosePartyMon
 	copyvar VAR_RESULT, VAR_0x8004
-	goto_if_eq VAR_RESULT, PARTY_NOTHING_CHOSEN, HyperTrainingDeclined
+	goto_if_eq VAR_RESULT, PARTY_SLOT_CANCEL, HyperTrainingDeclined
 	specialvar VAR_RESULT, ScriptGetPartyMonSpecies
 	goto_if_eq VAR_RESULT, SPECIES_EGG, CannotTrainEgg
 	msgbox RegCapSelectStat, MSGBOX_DEFAULT

@@ -2717,7 +2717,7 @@
 	goto_if_eq VAR_RESULT, NO, \declineTradeJump
 	chooseboxmon SELECT_PC_MON_NORMAL
 	waitstate
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, \declineTradeJump
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, \declineTradeJump
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene
 	bufferspeciesname STR_VAR_1, VAR_0x8009

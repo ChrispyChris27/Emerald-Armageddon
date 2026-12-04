@@ -79,7 +79,7 @@ ThroneRoomDoMulti::
 ThroneRoomPickMulti::
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, ThroneRoomDoMulti
 	special LoadPlayerParty
 	goto StevenReadyBattle
