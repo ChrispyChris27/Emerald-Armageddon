@@ -56,7 +56,7 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	msgbox RusturfTunnel_Text_YouShatteredBoulderTakeHM, MSGBOX_DEFAULT
 	call_if_eq VAR_TEMP_1, 2, RusturfTunnel_EventScript_WandasBoyfriendApproachPlayer
 	call_if_eq VAR_TEMP_1, 3, RusturfTunnel_EventScript_WandasBoyfriendApproachPlayer
-	giveitem ITEM_TM11
+	giveitem ITEM_TM11, 10
 	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_TEMP_1, 1, RusturfTunnel_EventScript_BoyfriendApproachWanda1
@@ -491,13 +491,17 @@ RusturfTunnel_Text_YouShatteredBoulderTakeHM:
 	.string "Wow! You shattered that boulder\n"
 	.string "blocking the way.\p"
 	.string "To show you how much I appreciate it,\n"
-	.string "I'd like you to have this HM.$"
+	.string "I'd like to give you a gift.\p"
+	.string "To be more specific, it's a\n"
+	.string "Natural Gift!$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "That HM contains STRENGTH.\p"
-	.string "If a muscular POKéMON were to learn\n"
-	.string "that, it would be able to move even\l"
-	.string "large boulders.$"
+	.string "Those TMs contain Natural Giift.\p"
+	.string "If you ever have a pokémon that you\n"
+	.string "really want to know a move of a certain\l"
+	.string "type, you can teach it Natural Gift.\p"
+	.string "The move will change type depending on\n"
+	.string "the berry you hold!$"
 
 RusturfTunnel_Text_WandaReunion:
 	.string "WANDA!\n"
