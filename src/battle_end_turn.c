@@ -1520,7 +1520,7 @@ static bool32 HandleEndTurnWindGusts(struct BattleCalcValues *cv, enum BattlerId
         && IsBattlerGrounded(battler, GetBattlerAbility(battler), GetBattlerHoldEffect(battler))))
     {
         gCurrentMove = MOVE_WHIRLWIND;
-        BattleScriptExecute(BattleScript_WindGusts);
+        BattleScriptCall(BattleScript_WindGusts);
         effect = TRUE;
     }
 
