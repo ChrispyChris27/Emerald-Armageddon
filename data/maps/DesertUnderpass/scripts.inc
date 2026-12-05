@@ -24,7 +24,7 @@ MeetBombTutor:
 	.string "Some of the techniques I learned in\l"
 	.string "the army.\p"
 	.string "POKéMON learn many moves associated\n"
-	.string "with bombs, and I promise you it is\p"
+	.string "with bombs, and I promise you it is\l"
 	.string "totally safe.$"
 	
 BombTutorTeachMove:

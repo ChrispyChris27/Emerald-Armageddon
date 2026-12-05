@@ -1025,12 +1025,16 @@ LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 BigRootBoy_Script::
 	lock
 	faceplayer
-	goto_if_set FLAG_BIG_ROOT, BigRootText2
+	goto_if_set FLAG_BIG_ROOT, BigRootBoy2
 	msgbox BigRootText, MSGBOX_DEFAULT
 	giveitem ITEM_BIG_ROOT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_BIG_ROOT
 	release
+	end
+
+BigRootBoy2::
+	msgbox BigRootText2, MSGBOX_NPC
 	end
 
 BigRootText:
