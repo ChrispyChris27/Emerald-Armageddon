@@ -282,7 +282,7 @@ const struct BattleWeatherInfo gBattleWeatherInfo[BATTLE_WEATHER_COUNT] = {
         .flag = B_WEATHER_STRONG_WINDS,
         .rock = HOLD_EFFECT_NONE,
         .abilityStartMessage = B_MSG_STARTED_STRONG_WINDS,
-        .moveStartMessage = B_MSG_STARTED_RAIN, // Placeholder
+        .moveStartMessage = B_MSG_DELTA_STREAM, // Placeholder
         .endMessage = B_MSG_WEATHER_END_STRONG_WINDS,
         .continuesMessage = B_MSG_WEATHER_TURN_STRONG_WINDS,
         .animation = B_ANIM_STRONG_WINDS,
@@ -2625,15 +2625,11 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
             return effect;
         }
         else if (gStartingStatuses.deltaStream)
-                {
-                if (!(gBattleWeather & B_WEATHER_STRONG_WINDS))
-                {
-                    gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_DELTA_STREAM;
-                    gBattleWeather = B_WEATHER_STRONG_WINDS;
-                    gBattleScripting.animArg1 = B_ANIM_STRONG_WINDS;
-                effect=TRUE;
-                }
-            }
+        {
+            effect = SetStartingWeatherStatus(BATTLE_WEATHER_STRONG_WINDS, gStartingStatuses.deltaStream);
+            gStartingStatuses.deltaStream = FALSE;
+            return effect;
+        }
         else if (gStartingStatuses.startGravity)
         {
             effect = SetStartingFieldStatus(

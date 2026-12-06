@@ -6408,33 +6408,7 @@ static void Cmd_tryabilityonstatuschange(void)
 
 static void TryClearPrimalWeather(void)
 {
-    for (enum BattlerId battler = 0; battler < gBattlersCount; battler++)
-    {
-        enum Ability ability = GetBattlerAbility(battler);
-
-        if (((ability == ABILITY_DESOLATE_LAND && gBattleWeather & B_WEATHER_SUN_PRIMAL)
-          || (ability == ABILITY_PRIMORDIAL_SEA && gBattleWeather & B_WEATHER_RAIN_PRIMAL)
-          || (ability == ABILITY_DELTA_STREAM && gBattleWeather & B_WEATHER_STRONG_WINDS)))
-            return; // Keep primal weather
-    }
-
-    if (gBattleWeather & B_WEATHER_SUN_PRIMAL)
-    {
-        gBattleWeather &= ~B_WEATHER_SUN_PRIMAL;
-        PrepareStringBattleWithWait(STRINGID_EXTREMESUNLIGHTFADED, gBattlerAttacker);
-    }
-    else if (gBattleWeather & B_WEATHER_RAIN_PRIMAL)
-    {
-        gBattleWeather &= ~B_WEATHER_RAIN_PRIMAL;
-        PrepareStringBattleWithWait(STRINGID_HEAVYRAINLIFTED, gBattlerAttacker);
-    }
-    else if (gBattleWeather & B_WEATHER_STRONG_WINDS)
-    {
-        gBattleWeather &= ~B_WEATHER_STRONG_WINDS;
-        PrepareStringBattleWithWait(STRINGID_STRONGWINDSDISSIPATED, gBattlerAttacker);
-    }
-
-    BattleScriptCall(BattleScript_WaitMessage);
+    return; // Keep primal weather
 }
 
 static bool32 DoFaintedEffectsBlock(void)
@@ -8577,7 +8551,6 @@ void BS_JumpIfPranksterBlocked(void)
 void BS_TryToClearPrimalWeather(void)
 {
     NATIVE_ARGS();
-    bool32 shouldNotClear = TRUE;
 
     gBattlescriptCurrInstr = cmd->nextInstr;
 
