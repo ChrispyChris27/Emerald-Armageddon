@@ -44,8 +44,10 @@ Route119_WeatherInstitute_2F_EventScript_Grunt3::
 	end
 
 Route119_WeatherInstitute_2F_EventScript_Shelly::
-	trainerbattle_single TRAINER_SHELLY_WEATHER_INSTITUTE, Route119_WeatherInstitute_2F_Text_ShellyIntro, Route119_WeatherInstitute_2F_Text_ShellyDefeat, Route119_WeatherInstitute_2F_EventScript_ShellyDefeated
-	msgbox Route119_WeatherInstitute_2F_Text_ShellyPostBattle, MSGBOX_AUTOCLOSE
+	msgbox Route119_WeatherInstitute_2F_Text_ShellyIntro, MSGBOX_AUTOCLOSE
+	special HealPlayerParty
+	trainerbattle_no_intro TRAINER_SHELLY_WEATHER_INSTITUTE,  Route119_WeatherInstitute_2F_Text_ShellyDefeat
+	goto Route119_WeatherInstitute_2F_EventScript_ShellyDefeated
 	end
 
 Route119_WeatherInstitute_2F_EventScript_ShellyDefeated::
@@ -255,6 +257,8 @@ Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "affairs?\p"
 	.string "You're either absolutely fearless,\n"
 	.string "simply ignorant, or both!\p"
+	.string "I'm so confident I'll even heal your\n"
+	.string "team before we battle!\p"
 	.string "You're so cute, you're disgusting!\n"
 	.string "I'll put you down, kiddy!$"
 

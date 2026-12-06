@@ -3814,14 +3814,14 @@
         {
             {
 #line 1617
-            .species = SPECIES_NINJASK,
+            .species = SPECIES_LAPRAS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 1617
-            .heldItem = ITEM_FOCUS_SASH,
+            .heldItem = ITEM_LEFTOVERS,
 #line 1620
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 1619
-            .ability = ABILITY_SPEED_BOOST,
+            .ability = ABILITY_SERENE_GRACE,
 #line 1618
             .lvl = 61,
             .ball = POKEBALL_COUNT,
@@ -3830,10 +3830,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 1622
-                MOVE_SILVER_WIND,
-                MOVE_AIR_SLASH,
-                MOVE_BATON_PASS,
-                MOVE_PROTECT,
+                MOVE_MUDDY_WATER,
+                MOVE_ICE_BEAM,
+                MOVE_TRI_ATTACK,
+                MOVE_ANCIENTPOWER,
             },
             },
             {
@@ -3862,10 +3862,10 @@
             },
             {
 #line 1637
-            .species = SPECIES_LAPRAS,
+            .species = SPECIES_MELOETTA_ARIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 1637
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_LIFE_ORB,
 #line 1640
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 1639
@@ -3878,22 +3878,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 1642
-                MOVE_MUDDY_WATER,
-                MOVE_ICE_BEAM,
                 MOVE_TRI_ATTACK,
+                MOVE_PSYCHIC,
                 MOVE_ANCIENTPOWER,
+                MOVE_THUNDERBOLT,
             },
             },
             {
 #line 1647
-            .species = SPECIES_MELOETTA_ARIA,
+            .species = SPECIES_VESPIQUEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 1647
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_CHARTI_BERRY,
 #line 1650
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 1649
-            .ability = ABILITY_SERENE_GRACE,
+            .ability = ABILITY_TINTED_LENS,
 #line 1648
             .lvl = 61,
             .ball = POKEBALL_COUNT,
@@ -3902,10 +3902,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 1652
-                MOVE_TRI_ATTACK,
-                MOVE_PSYCHIC,
-                MOVE_ANCIENTPOWER,
-                MOVE_THUNDERBOLT,
+                MOVE_SILVER_WIND,
+                MOVE_AIR_SLASH,
+                MOVE_OMINOUS_WIND,
+                MOVE_HURRICANE,
             },
             },
             {
