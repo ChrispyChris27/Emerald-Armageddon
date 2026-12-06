@@ -24162,9 +24162,9 @@
             .moves = {
 #line 9762
                 MOVE_SANDSEAR_STORM,
-                MOVE_AIR_SLASH,
+                MOVE_HURRICANE,
                 MOVE_PSYCHIC,
-                MOVE_NASTY_PLOT,
+                MOVE_HEAT_WAVE,
             },
             },
             {
