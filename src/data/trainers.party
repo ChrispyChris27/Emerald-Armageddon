@@ -564,7 +564,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Squawkabilly Blue @ Focus Sash
 Level: 62
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Tailwind
 - Sky Attack
@@ -574,7 +574,7 @@ Nature: Jolly
 Mienshao @ Sitrus Berry
 Level: 62
 Ability: Reckless
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Submission
 - Double Edge
@@ -584,7 +584,7 @@ Nature: Jolly
 Rampardos @ Liechi Berry
 Level: 62
 Ability: Rock Head
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Head Smash
 - Double Edge
@@ -594,7 +594,7 @@ Nature: Jolly
 Galvantula @ Focus Sash
 Level: 62
 Ability: Unnerve
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Sleep Powder
 - Bug Buzz
@@ -604,7 +604,7 @@ Nature: Timid
 Druddigon @ Life Orb
 Level: 62
 Ability: Sheer Force
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Dragon Rush
 - Fire Punch
@@ -623,7 +623,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Ursaluna @ Red Card
 Level: 95
 Ability: Unnerve
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Earthquake
 - Return
@@ -633,7 +633,7 @@ Nature: Jolly
 Landorus Therian @ Life Orb
 Level: 95
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Earthquake
 - Stone Edge
@@ -643,7 +643,7 @@ Nature: Jolly
 Mamoswine @ Focus Sash
 Level: 95
 Ability: Thick Fat
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Earthquake
 - Stone Edge
@@ -653,7 +653,7 @@ Nature: Jolly
 Pinsir @ Pinsirite
 Level: 95
 Ability: Hyper Cutter
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Leech Life
 - Earthquake
@@ -672,7 +672,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Indeedee M @ Focus Sash
 Level: 95
 Ability: Psychic Surge
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Expanding Force
 - Follow Me
@@ -682,7 +682,7 @@ Nature: Timid
 Metagross @ Weakness Policy
 Level: 95
 Ability: Skill Link
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Meteor Mash
 - Barrage
@@ -692,7 +692,7 @@ Nature: Jolly
 Articuno Galar @ Life Orb
 Level: 95
 Ability: Competitive
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Expanding Force
 - Hurricane
@@ -702,7 +702,7 @@ Nature: Timid
 Malamar @ Malamarite
 Level: 95
 Ability: Contrary
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Psycho Boost
 - Superpower
@@ -1450,7 +1450,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Luxray @ Shuca Berry
 Level: 95
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Bulk Up
 - Ice Fang
@@ -1460,7 +1460,7 @@ Nature: Jolly
 Incineroar @ Sitrus Berry
 Level: 95
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Bulk Up
 - Flare Blitz
@@ -1470,7 +1470,7 @@ Nature: Jolly
 Staraptor @ Leftovers
 Level: 95
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Bulk Up
 - Brave Bird
@@ -1480,7 +1480,7 @@ Nature: Jolly
 Scrafty @ Scraftinite
 Level: 95
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Bulk Up
 - Crunch
@@ -3071,7 +3071,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Pelipper @ Focus Sash
 Level: 95
 Ability: Drizzle
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Tailwind
 - Hydro Pump
@@ -3081,7 +3081,7 @@ Nature: Timid
 Celesteela @ Weakness Policy
 Level: 95
 Ability: Filter
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Hurricane
 - Weather Ball
@@ -3091,7 +3091,7 @@ Nature: Timid
 Huntail @ White Herb
 Level: 95
 Ability: Swift Swim
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Wave Crash
 - Ice Fang
@@ -3101,7 +3101,7 @@ Nature: Jolly
 Skarmory @ Skarmorite
 Level: 95
 Ability: Keen Eye
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Brave Bird
 - Iron Head
@@ -3858,7 +3858,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Barraskewda @ Covert Cloak
 Level: 95
 Ability: Swift Swim
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Wave Crash
 - Flip Turn
@@ -3868,7 +3868,7 @@ Nature: Jolly
 Thundurus Incarnate @ Petaya Berry
 Level: 95
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Substitute
 - Weather Ball
@@ -3878,7 +3878,7 @@ Nature: Timid
 Manectric @ Focus Sash
 Level: 95
 Ability: Lightning Rod
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Thunder
 - Weather Ball
@@ -3888,7 +3888,7 @@ Nature: Timid
 Sceptile @ Sceptilite
 Level: 95
 Ability: Overgrow
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Weather Ball
 - Dragon Pulse
@@ -4473,7 +4473,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Mesprit @ Sitrus Berry
 Level: 95
 Ability: Levitate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Ice Beam
 - Mystical Power
@@ -4483,7 +4483,7 @@ Nature: Timid
 Gothitelle @ Leftovers
 Level: 95
 Ability: Shadow Tag
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Expanding Force
 - Focus Blast
@@ -4493,7 +4493,7 @@ Nature: Timid
 Munkidori @ Petaya Berry
 Level: 95
 Ability: Toxic Chain
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Expanding Force
 - Sludge Bomb
@@ -4503,7 +4503,7 @@ Nature: Timid
 Alakazam @ Alakazite
 Level: 95
 Ability: Magic Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Expanding Force
 - Focus Blast
@@ -4522,7 +4522,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Gourgeist Super @ Blunder Policy
 Level: 62
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Power Whip
 - Spirit Shackle
@@ -4532,7 +4532,7 @@ Nature: Jolly
 Trevenant @ Custap Berry
 Level: 62
 Ability: Shadow Tag
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Wood Hammer
 - Spirit Shackle
@@ -5016,7 +5016,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Sylveon @ Life Orb
 Level: 62
 Ability: Cute Charm
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Moonblast
 - Psyshock
@@ -5026,7 +5026,7 @@ Nature: Timid
 Cinccino @ King's Rock
 Level: 62
 Ability: Skill Link
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Tail Slap
 - Rock Blast
@@ -5036,7 +5036,7 @@ Nature: Jolly
 Milotic @ Flame Orb
 Level: 62
 Ability: Marvel Scale
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Scald
 - Ice Beam
@@ -5046,7 +5046,7 @@ Nature: Timid
 Golem Alola @ Air Balloon
 Level: 62
 Ability: Magnet Pull
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Fire Punch
 - Stone Edge
@@ -5056,7 +5056,7 @@ Nature: Jolly
 Bellossom @ Focus Sash
 Level: 62
 Ability: Leaf Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Giga Drain
 - Quiver Dance
@@ -7094,7 +7094,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Tornadus Incarnate @ Focus Sash
 Level: 95
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Tailwind
 - Bleakwind Storm
@@ -7104,7 +7104,7 @@ Nature: Hasty
 Silvally @ Flying Memory
 Level: 95
 Ability: RKS System
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Multi Attack
 - Flamethrower
@@ -7114,7 +7114,7 @@ Nature: Hasty
 Hydreigon @ Roseli Berry
 Level: 95
 Ability: Levitate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Dragon Pulse
 - Dark Pulse
@@ -8089,7 +8089,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Larvesta @ Eviolite
 Level: 80
 Ability: Flame Body
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Flare Blitz
 - Leech Life
@@ -8099,7 +8099,7 @@ Nature: Jolly
 Volcarona @ Focus Sash
 Level: 62
 Ability: Swarm
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Fiery Dance
 - Giga Drain
@@ -8109,7 +8109,7 @@ Nature: Timid
 Slither Wing @ Booster Energy
 Level: 62
 Ability: Protosynthesis
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Lunge
 - Stone Edge
@@ -8119,7 +8119,7 @@ Nature: Jolly
 Iron Moth @ Booster Energy
 Level: 62
 Ability: Quark Drive
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Fiery Dance
 - Sludge Wave
@@ -8782,7 +8782,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Ursaluna Bloodmoon @ Red Card
 Level: 95
 Ability: Mind's Eye
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Blood Moon
 - Earth Power
@@ -8792,7 +8792,7 @@ Nature: Timid
 Braviary Hisui @ Life Orb
 Level: 95
 Ability: Sheer Force
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Calm Mind
 - Hurricane
@@ -8802,7 +8802,7 @@ Nature: Timid
 Latias @ Soul Dew
 Level: 95
 Ability: Levitate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Calm Mind
 - Stored Power
@@ -8812,7 +8812,7 @@ Nature: Timid
 Gengar @ Gengarite
 Level: 95
 Ability: Shadow Tag
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Nasty Plot
 - Sludge Bomb
@@ -8907,7 +8907,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Mr. Mime @ Focus sash
 Level: 62
 Ability: Filter
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Psyshock
 - Focus Blast
@@ -8917,7 +8917,7 @@ Nature: Timid
 Gumshoos @ Choice Band
 Level: 62
 Ability: Stakeout
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Double Edge
 - Earthquake
@@ -8927,7 +8927,7 @@ Nature: Jolly
 Spidops @ Choice Band
 Level: 62
 Ability: Stakeout
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Rock Tomb
 - X Scissor
@@ -8937,7 +8937,7 @@ Nature: Jolly
 Mr. Rime @ Leftovers
 Level: 62
 Ability: Filter
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Psyshock
 - Focus Blast
@@ -8947,7 +8947,7 @@ Nature: Timid
 Alakazam @ Life Orb
 Level: 62
 Ability: Magic Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Psyshock
 - Aura Sphere
@@ -10205,7 +10205,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Wigglytuff @ Rocky Helmet
 Level: 62
 Ability: Friend Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Bold
 - Follow Me
 - Moonblast
@@ -10215,7 +10215,7 @@ Nature: Bold
 Mismagius @ Life Orb
 Level: 62
 Ability: Levitate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Shadow Ball
 - Moonblast
@@ -10225,7 +10225,7 @@ Nature: Timid
 Vivillon Marine @ Focus Sash
 Level: 62
 Ability: Friend Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Rage Powder
 - Pollen Puff
@@ -10235,7 +10235,7 @@ Nature: Timid
 Amoonguss @ Black Sludge
 Level: 62
 Ability: Effect Spore
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Rage Powder
 - Spore
@@ -10245,7 +10245,7 @@ Nature: Timid
 Kingambit @ Chople Berry
 Level: 62
 Ability: Supreme Overlord
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Kowtow Cleave
 - Iron Head
@@ -10653,7 +10653,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Tyranitar @ Chople Berry
 Level: 66
 Ability: Intimidate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Stealth Rock
 - Stone Edge
@@ -10663,7 +10663,7 @@ Nature: Jolly
 Sharpedo @ Focus Sash
 Level: 66
 Ability: Speed Boost
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Crunch
 - Fishious Rend
@@ -10673,7 +10673,7 @@ Nature: Jolly
 Absol @ Absolite
 Level: 66
 Ability: Sharpness
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Swords Dance
 - Knock Off
@@ -11908,7 +11908,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Rillaboom @ Grassy Seed
 Level: 95
 Ability: Grassy Surge
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Knock Off
 - Wood Hammer
@@ -11918,7 +11918,7 @@ Nature: Jolly
 Zarude @ Tanga Berry
 Level: 95
 Ability: Leaf Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Darkest Lariat
 - Power Whip
@@ -11928,7 +11928,7 @@ Nature: Jolly
 Meowscarada @ Life Orb
 Level: 95
 Ability: Protean
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Darkest Lariat
 - Flower Trick
@@ -11938,7 +11938,7 @@ Nature: Jolly
 Ogerpon @ Life Orb
 Level: 95
 Ability: Defiant
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Ivy Cudgel
 - Knock Off
@@ -11948,7 +11948,7 @@ Nature: Jolly
 Iron Leaves @ Booster Energy
 Level: 95
 Ability: Quark Drive
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Leaf Blade
 - Psyblade
@@ -11958,7 +11958,7 @@ Nature: Jolly
 Meganium @ Meganiumite
 Level: 95
 Ability: Leaf Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Solarbeam
 - Weather Ball
@@ -16331,7 +16331,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Mew @ Red Card
 Level: 95
 Ability: Synchronize
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Stealth Rock
 - Moonblast
@@ -16341,7 +16341,7 @@ Nature: Timid
 Celebi @ Eject Pack
 Level: 95
 Ability: Natural Cure
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Leaf Storm
 - Psycho Boost
@@ -16351,7 +16351,7 @@ Nature: Hasty
 Jirachi @ Weakness Policy
 Level: 95
 Ability: Serene Grace
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Zen Headbutt
 - Meteor Mash
@@ -16361,7 +16361,7 @@ Nature: Hasty
 Shaymin @ Leftovers
 Level: 95
 Ability: Natural Cure
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Heal Pulse
 - Seed Flare
@@ -16371,7 +16371,7 @@ Nature: Hasty
 Hoopa Confined @ Focus Sash
 Level: 95
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Hyperspace Hole
 - Shadow Ball
@@ -16381,7 +16381,7 @@ Nature: Timid
 Magearna Original @ Magearnite
 Level: 95
 Ability: Soul Heart
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Moonblast
 - Flash Cannon
@@ -16872,7 +16872,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Scream Tail @ Booster Energy
 Level: 95
 Ability: Protosynthesis
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Follow Me
 - Recover
@@ -16882,7 +16882,7 @@ Nature: Jolly
 Fezandipiti @ Leftovers
 Level: 95
 Ability: Toxic Chain
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Gunk Shot
 - Play Rough
@@ -16892,7 +16892,7 @@ Nature: Jolly
 Flutter Mane @ Life Orb
 Level: 95
 Ability: Protosynthesis
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Shadow Ball
 - Moonblast
@@ -16902,7 +16902,7 @@ Nature: Timid
 Gardevoir @ Gardevoirite
 Level: 95
 Ability: Synchronize
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Frustration
 - Psyshock
@@ -18279,7 +18279,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Whimsicott @ Covert Cloak
 Level: 95
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Tailwind
 - Moonblast
@@ -18289,7 +18289,7 @@ Nature: Timid
 Iron Valiant @ Booster Energy
 Level: 95
 Ability: Quark Drive
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Spirit Break
 - Close Combat
@@ -18299,7 +18299,7 @@ Nature: Jolly
 Sylveon @ Leftovers
 Level: 95
 Ability: Fairy Aura
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Dazzling Gleam
 - Moonblast
@@ -18309,7 +18309,7 @@ Nature: Timid
 Floette Eternal @ Floettite
 Level: 95
 Ability: Healer
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Light Of Ruin
 - Dazzling Gleam
@@ -19033,7 +19033,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Tyranitar @ Chople Berry
 Level: 62
 Ability: Sand Stream
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Stealth Rock
 - Stone Edge
@@ -19043,7 +19043,7 @@ Nature: Jolly
 Armaldo @ Weakness Policy
 Level: 62
 Ability: Sand Rush
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - X Scissor
 - Stone Edge
@@ -19053,7 +19053,7 @@ Nature: Jolly
 Cacturne @ Rock Gem
 Level: 62
 Ability: Sand Veil
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Energy Ball
 - Dark Pulse
@@ -19063,7 +19063,7 @@ Nature: Timid
 Hippowdon @ Leftovers
 Level: 62
 Ability: Sand Force
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Earthquake
 - Stone Edge
@@ -19073,7 +19073,7 @@ Nature: Jolly
 Reuniclus @ Life Orb
 Level: 62
 Ability: Magic Guard
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Psyshock
 - Shadow Ball
@@ -26915,7 +26915,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Chandelure @ Focus Sash
 Level: 62
 Ability: Shadow Tag
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Shadow Ball
 - Flamethrower
@@ -26925,7 +26925,7 @@ Nature: Timid
 Gengar @ Focus Sash
 Level: 62
 Ability: Shadow Tag
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Shadow Ball
 - Mystical Fire
@@ -26933,37 +26933,70 @@ Nature: Timid
 - Destiny Bond
 
 === TRAINER_MYLES ===
-Name: MYLES
+Name: Myles
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Makuhita
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Golisopod @ Covert Cloak
+Level: 62
+Ability: Emergency Exit
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- First Impression
+- Spikes
+- Wave Crash
+- Leech Life
 
-Wingull
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Dusknoir @ Assault Vest
+Level: 62
+Ability: Shadow Tag
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Spirit Shackle
+- Drain Punch
+- Earthquake
+- Pursuit
 
-Tropius
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Raichu @ Air Balloon
+Level: 62
+Ability: Static
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Volt Tackle
+- Ice Punch
+- Play Rough
+- Knock Off
 
-Zigzagoon
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ditto @ Quick Powder
+Level: 62
+Ability: Imposter
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Hasty
+- Transform
 
-Electrike
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Hitmontop @ Life Orb
+Level: 62
+Ability: Technician
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Triple Axel
+- Triple Kick
+- Pursuit
+- Bullet Punch
 
-Numel
-Level: 25
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Walrein @ Leftovers
+Level: 62
+Ability: Oblivious
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Adamant
+- Triple Axel
+- Curse
+- Slack Off
+- Aqua Jet
 
 === TRAINER_PAT ===
 Name: PAT
@@ -27010,7 +27043,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Sawk @ Red Card
 Level: 62
 Ability: Sturdy
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Close Combat
 - Stealth Rock
@@ -27020,7 +27053,7 @@ Nature: Jolly
 Leavanny @ Focus Sash
 Level: 62
 Ability: Swarm
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Leaf Blade
 - X Scissor
@@ -27030,7 +27063,7 @@ Nature: Jolly
 Kingler @ White Herb
 Level: 62
 Ability: Hyper Cutter
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Crabhammer
 - Ice Hammer
@@ -27040,7 +27073,7 @@ Nature: Jolly
 Dugtrio @ Choice Band
 Level: 62
 Ability: Arena Trap
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Earthquake
 - Stone Edge
@@ -27049,7 +27082,7 @@ Nature: Jolly
 Zebstrika @ Sitrus Berry
 Level: 62
 Ability: Sap Sipper
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Volt Tackle
 - High Horsepower
