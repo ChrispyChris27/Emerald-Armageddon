@@ -73,11 +73,11 @@ bool32 CanTerastallize(enum BattlerId battler)
     if (gBattleMons[battler].volatiles.transformed && GetBaseSpecies(gBattleMons[battler].species) == SPECIES_TERAPAGOS)
         return FALSE;
 
-    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
-        return FALSE;
-
     if (gBattleTypeFlags & BATTLE_TYPE_ROGUE_TERA && !IsOnPlayerSide(battler))
         return TRUE;
+    
+    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
+        return FALSE;
 
     if (TESTING || !IsOnPlayerSide(battler))
     {
