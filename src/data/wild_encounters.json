@@ -4027,53 +4027,53 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 50,
+                "max_level": 50,
                 "species": "SPECIES_FRILLISH"
               },
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 50,
+                "max_level": 50,
                 "species": "SPECIES_FRILLISH"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 50,
+                "max_level": 50,
                 "species": "SPECIES_PALOSSAND"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 50,
+                "max_level": 50,
                 "species": "SPECIES_BASCULEGION_F"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 50,
+                "max_level": 50,
                 "species": "SPECIES_BASCULEGION_M"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_PALOSSAND"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_DRAKLOAK"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_DHELMISE"
               },
               {
-                "min_level": 40,
-                "max_level": 45,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_DHELMISE"
               }
             ]
@@ -4118,7 +4118,7 @@
               {
                 "min_level": 90,
                 "max_level": 90,
-                "species": "SPECIES_STEELIX"
+                "species": "SPECIES_EELEKTROSS"
               },
               {
                 "min_level": 90,
@@ -4173,7 +4173,7 @@
               {
                 "min_level": 58,
                 "max_level": 58,
-                "species": "SPECIES_DRAKLOAK"
+                "species": "SPECIES_DREEPY"
               }
             ]
           },
@@ -4206,28 +4206,28 @@
                 "species": "SPECIES_CLAWITZER"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_INTELEON"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_QUAQUAVAL"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_EMPOLEON"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_SWAMPERT"
               },
               {
-                "min_level": 58,
-                "max_level": 58,
+                "min_level": 70,
+                "max_level": 70,
                 "species": "SPECIES_FERALIGATR"
               }
             ]
@@ -4587,7 +4587,7 @@
               {
                 "min_level": 60,
                 "max_level": 60,
-                "species": "SPECIES_SINISTEA"
+                "species": "SPECIES_POLTEAGEIST"
               },
               {
                 "min_level": 60,
