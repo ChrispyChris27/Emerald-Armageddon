@@ -64068,7 +64068,7 @@
 #line 25758
         .trainerPic = TRAINER_PIC_COURTNEY,
 #line 25759
-        .gender = TRAINER_GENDER_MALE,
+        .gender = TRAINER_GENDER_FEMALE,
 #line 25760
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
 #line 25761
