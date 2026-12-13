@@ -22709,14 +22709,14 @@
         {
             {
 #line 9171
-            .species = SPECIES_NECROZMA_DAWN_WINGS,
+            .species = SPECIES_LUNALA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 9171
             .heldItem = ITEM_ASSAULT_VEST,
 #line 9174
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 9173
-            .ability = ABILITY_PRISM_ARMOR,
+            .ability = ABILITY_SHADOW_SHIELD,
 #line 9172
             .lvl = 100,
             .ball = POKEBALL_COUNT,
@@ -22726,7 +22726,7 @@
             .moves = {
 #line 9176
                 MOVE_MOONGEIST_BEAM,
-                MOVE_PHOTON_GEYSER,
+                MOVE_PSYCHIC,
                 MOVE_MOONBLAST,
                 MOVE_THUNDERBOLT,
             },
@@ -24241,14 +24241,14 @@
             },
             {
 #line 9796
-            .species = SPECIES_SOLGALEO,
+            .species = SPECIES_GALLADE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 9796
-            .heldItem = ITEM_ASSAULT_VEST,
+            .heldItem = ITEM_LIFE_ORB,
 #line 9799
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 9798
-            .ability = ABILITY_FULL_METAL_BODY,
+            .ability = ABILITY_SHARPNESS,
 #line 9797
             .lvl = 80,
             .ball = POKEBALL_COUNT,
@@ -24257,10 +24257,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 9801
-                MOVE_PSYCHIC_FANGS,
-                MOVE_SUNSTEEL_STRIKE,
-                MOVE_FLARE_BLITZ,
-                MOVE_STONE_EDGE,
+                MOVE_PSYCHO_CUT,
+                MOVE_SACRED_SWORD,
+                MOVE_NIGHT_SLASH,
+                MOVE_BULK_UP,
             },
             },
             {
@@ -29165,14 +29165,14 @@
             },
             {
 #line 11754
-            .species = SPECIES_NECROZMA_DUSK_MANE,
+            .species = SPECIES_SOLGALEO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 11754
             .heldItem = ITEM_LIFE_ORB,
 #line 11757
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 11756
-            .ability = ABILITY_PRISM_ARMOR,
+            .ability = ABILITY_FULL_METAL_BODY,
 #line 11755
             .lvl = 100,
             .ball = POKEBALL_COUNT,
@@ -29182,9 +29182,9 @@
             .moves = {
 #line 11759
                 MOVE_SUNSTEEL_STRIKE,
-                MOVE_PHOTON_GEYSER,
+                MOVE_ZEN_HEADBUTT,
                 MOVE_EARTHQUAKE,
-                MOVE_STONE_EDGE,
+                MOVE_MORNING_SUN,
             },
             },
             {
@@ -40673,14 +40673,14 @@
             },
             {
 #line 16341
-            .species = SPECIES_CELEBI,
+            .species = SPECIES_VICTINI,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 16341
             .heldItem = ITEM_EJECT_PACK,
 #line 16344
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 16343
-            .ability = ABILITY_NATURAL_CURE,
+            .ability = ABILITY_VICTORY_STAR,
 #line 16342
             .lvl = 95,
             .ball = POKEBALL_COUNT,
@@ -40689,10 +40689,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 16346
-                MOVE_LEAF_STORM,
-                MOVE_PSYCHO_BOOST,
-                MOVE_DAZZLING_GLEAM,
-                MOVE_U_TURN,
+                MOVE_V_CREATE,
+                MOVE_PSYCHIC,
+                MOVE_BOLT_STRIKE,
+                MOVE_FOCUS_BLAST,
             },
             },
             {
@@ -70875,7 +70875,7 @@
             .species = SPECIES_TAPU_LELE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28522
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_ASSAULT_VEST,
 #line 28525
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28524
@@ -70889,21 +70889,21 @@
             .moves = {
 #line 28527
                 MOVE_MOONBLAST,
-                MOVE_PSYCHIC,
-                MOVE_ENERGY_BALL,
+                MOVE_EXPANDING_FORCE,
+                MOVE_NATURES_MADNESS,
                 MOVE_FOCUS_BLAST,
             },
             },
             {
 #line 28532
-            .species = SPECIES_LUNALA,
+            .species = SPECIES_ARMAROUGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28532
-            .heldItem = ITEM_POWER_HERB,
+            .heldItem = ITEM_WHITE_HERB,
 #line 28535
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28534
-            .ability = ABILITY_SHADOW_SHIELD,
+            .ability = ABILITY_MEGA_LAUNCHER,
 #line 28533
             .lvl = 80,
             .ball = POKEBALL_COUNT,
@@ -70912,10 +70912,10 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28537
-                MOVE_PSYCHIC,
-                MOVE_MOONGEIST_BEAM,
-                MOVE_MOONBLAST,
-                MOVE_METEOR_BEAM,
+                MOVE_ARMOR_CANNON,
+                MOVE_TERRAIN_PULSE,
+                MOVE_HEAL_PULSE,
+                MOVE_AURA_SPHERE,
             },
             },
             {
@@ -70939,7 +70939,7 @@
                 MOVE_DRAGON_PULSE,
                 MOVE_MYSTICAL_FIRE,
                 MOVE_MIST_BALL,
-                MOVE_ICE_BEAM,
+                MOVE_RECOVER,
             },
             },
         },

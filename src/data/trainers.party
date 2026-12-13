@@ -9168,13 +9168,13 @@ Battle Type: Doubles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 Mugshot: Green
 
-Necrozma Dawn Wings @ Assault Vest
+Lunala @ Assault Vest
 Level: 100
-Ability: Prism Armor
+Ability: Shadow Shield
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 - Moongeist Beam
-- Photon Geyser
+- Psychic
 - Moonblast
 - Thunderbolt
 
@@ -9793,15 +9793,15 @@ Nature: Lonely
 - Close Combat
 - Knock Off
 
-Solgaleo @ Assault Vest
+Gallade @ Life Orb
 Level: 80
-Ability: Full Metal Body
+Ability: Sharpness
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
-- Psychic Fangs
-- Sunsteel Strike
-- Flare Blitz
-- Stone Edge
+- Psycho Cut
+- Sacred Sword
+- Night Slash
+- Bulk Up
 
 Latios @ Latiosite
 Level: 80
@@ -11751,15 +11751,15 @@ Nature: Timid
 - Techno Blast
 - Flamethrower
 
-Necrozma Dusk Mane @ Life Orb
+Solgaleo @ Life Orb
 Level: 100
-Ability: Prism Armor
+Ability: Full Metal Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Sunsteel Strike
-- Photon Geyser
+- Zen Headbutt
 - Earthquake
-- Stone Edge
+- Morning Sun
 
 Zacian Crowned @ Rusted Sword
 Level: 100
@@ -16338,15 +16338,15 @@ Nature: Timid
 - Psychic
 - Follow Me
 
-Celebi @ Eject Pack
+Victini @ Eject Pack
 Level: 95
-Ability: Natural Cure
+Ability: Victory Star
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
-- Leaf Storm
-- Psycho Boost
-- Dazzling Gleam
-- U Turn
+- V Create
+- Psychic
+- Bolt Strike
+- Focus Blast
 
 Jirachi @ Weakness Policy
 Level: 95
@@ -28519,25 +28519,25 @@ Music: Female
 Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Tapu Lele @ Life Orb
+Tapu Lele @ Assault Vest
 Level: 80
 Ability: Psychic Surge
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Moonblast
-- Psychic
-- Energy Ball
+- Expanding Force
+- Nature's Madness
 - Focus Blast
 
-Lunala @ Power Herb
+Armarouge @ White Herb
 Level: 80
-Ability: Shadow Shield
+Ability: Mega Launcher
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
-- Psychic
-- Moongeist Beam
-- Moonblast
-- Meteor Beam
+- Armor Cannon
+- Terrain Pulse
+- Heal Pulse
+- Aura Sphere
 
 Latias @ Latiasite
 Level: 80
@@ -28547,7 +28547,7 @@ Nature: Timid
 - Dragon Pulse
 - Mystical Fire
 - Mist Ball
-- Ice Beam
+- Recover
 
 === TRAINER_FALLS_GRUNT_15 ===
 Name: Grunt
