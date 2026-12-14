@@ -37,8 +37,6 @@ MossdeepCity_StevensHouse_EventScript_StevenGivesDive::
 	applymovement LOCALID_STEVENS_HOUSE_STEVEN, MossdeepCity_StevensHouse_Movement_StevenApproachPlayer
 	waitmovement 0
 	msgbox MossdeepCity_StevensHouse_Text_YouveEarnedHMDive, MSGBOX_DEFAULT
-	giveitem ITEM_SKARMORITE
-	msgbox MossdeepCity_GiveDive_Text, MSGBOX_DEFAULT
 	giveitem ITEM_HM_DIVE
 	setflag FLAG_RECEIVED_HM_DIVE
 	setflag FLAG_OMIT_DIVE_FROM_STEVEN_LETTER
@@ -155,15 +153,7 @@ MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "but this is my home.\p"
 	.string "Thank you for all that you've done.\p"
 	.string "These are tokens of my appreciation.\p"
-	.string "First, the mega stone for one of my\n"
-	.string "favorite steel pokémon: Skarmory.\p"
-	.string "Just like the TM I gave you back in\n"
-	.string "Granite Cave, this mega stone will\l"
-	.string "help you unlock the true power of\l"
-	.string "steel type pokémon.$"
-
-MossdeepCity_GiveDive_Text:
-	.string "Second, in order to explore more\n"
+	.string "First, in order to explore more\n"
 	.string "of Hoenn, you'll need this.\p"
 	.string "It's the hidden machine dive.\p"
 	.string "No need to be shy--you've earned\n"

@@ -5968,12 +5968,12 @@
               {
                 "min_level": 80,
                 "max_level": 80,
-                "species": "SPECIES_GOODRA"
+                "species": "SPECIES_PARASECT"
               },
               {
                 "min_level": 80,
                 "max_level": 80,
-                "species": "SPECIES_GOODRA_HISUI"
+                "species": "SPECIES_JYNX"
               },
               {
                 "min_level": 80,
@@ -6018,12 +6018,12 @@
               {
                 "min_level": 80,
                 "max_level": 80,
-                "species": "SPECIES_JYNX"
+                "species": "SPECIES_GOODRA_HISUI"
               },
               {
                 "min_level": 80,
                 "max_level": 80,
-                "species": "SPECIES_PARASECT"
+                "species": "SPECIES_GOODRA"
               }
             ]
           }
@@ -6242,63 +6242,63 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_KABUTOPS"
               },
               {
-                "min_level": 31,
-                "max_level": 31,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_OMASTAR"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_CRADILY"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_ARMALDO"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_ARCTOVISH"
               },
               {
-                "min_level": 29,
-                "max_level": 29,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_DRACOVISH"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_CARRACOSTA"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_AURORUS"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_BASCULEGION_F"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_BASCULEGION_M"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOREBYSS"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_HUNTAIL"
               }
             ]
@@ -6311,63 +6311,63 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_OVERQWIL"
               },
               {
-                "min_level": 31,
-                "max_level": 31,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_WEAVILE"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GRENINJA"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SAMUROTT_HISUI"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MALAMAR"
               },
               {
-                "min_level": 29,
-                "max_level": 29,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GRIMMSNARL"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_CRAWDAUNT"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_DRAPION"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SCRAFTY"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SKUNTANK"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MUK_ALOLA"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_KINGAMBIT"
               }
             ]
@@ -6376,28 +6376,28 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_BARRASKEWDA"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_LANTURN"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SHARPEDO"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PHIONE"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MANAPHY"
               }
             ]
@@ -6406,53 +6406,53 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GYARADOS"
               },
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_STARMIE"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_LUMINEON"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOLDUCK"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_WAILORD"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_RELICANTH"
               },
               {
-                "min_level": 20,
-                "max_level": 25,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PALAFIN"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PHIONE"
               },
               {
-                "min_level": 40,
-                "max_level": 45,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MANAPHY"
               }
             ]
@@ -6465,63 +6465,63 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GRENINJA"
               },
               {
-                "min_level": 31,
-                "max_level": 31,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_BLASTOISE"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_INTELEON"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_WUGTRIO"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SLOWBRO"
               },
               {
-                "min_level": 29,
-                "max_level": 29,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SLOWKING"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_DHELMISE"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_WALREIN"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MILOTIC"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_VAPOREON"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SAMUROTT_HISUI"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SAMUROTT"
               }
             ]
@@ -6530,28 +6530,28 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_BARRASKEWDA"
               },
               {
-                "min_level": 5,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_LANTURN"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SHARPEDO"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PHIONE"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MANAPHY"
               }
             ]
@@ -6560,53 +6560,53 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GYARADOS"
               },
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_STARMIE"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_LUMINEON"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOLDUCK"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_WAILORD"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_RELICANTH"
               },
               {
-                "min_level": 20,
-                "max_level": 25,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PALAFIN"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PHIONE"
               },
               {
-                "min_level": 40,
-                "max_level": 45,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_MANAPHY"
               }
             ]
@@ -6619,63 +6619,63 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOLISOPOD"
               },
               {
-                "min_level": 31,
-                "max_level": 31,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_ARAQUANID"
               },
               {
-                "min_level": 32,
-                "max_level": 32,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_TOXAPEX"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_PRIMARINA"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_SWAMPERT"
               },
               {
-                "min_level": 29,
-                "max_level": 29,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_LAPRAS"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_EMPOLEON"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_QUAQUAVAL"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_DRACOVISH"
               },
               {
-                "min_level": 35,
-                "max_level": 35,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_ARCTOVISH"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOODRA"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 80,
+                "max_level": 80,
                 "species": "SPECIES_GOODRA_HISUI"
               }
             ]
