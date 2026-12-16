@@ -1896,7 +1896,7 @@ StevenTellPlayerToLeave:
 	.string "we can find Rayquaza!$"
 
 StevenTellPlayerAboutVillas::
-	msgbox StevenExplainVillas_1, MSGBOX_DEFAULT
+	msgbox StevenExplainVillas_1, MSGBOX_AUTOCLOSE
 	closemessage
 	setflag FLAG_UNLOCK_R_S_VILLAS
 	releaseall
