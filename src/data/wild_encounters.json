@@ -5002,7 +5002,7 @@
               {
                 "min_level": 70,
                 "max_level": 70,
-                "species": "SPECIES_DHELMISE"
+                "species": "SPECIES_CRABOMINABLE"
               },
               {
                 "min_level": 70,
@@ -5027,7 +5027,7 @@
               {
                 "min_level": 70,
                 "max_level": 70,
-                "species": "SPECIES_CRABOMINABLE"
+                "species": "SPECIES_DHELMISE"
               }
             ]
           },
