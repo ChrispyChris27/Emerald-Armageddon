@@ -59,7 +59,7 @@ SapphireLorekeeperPreBattle:
 	.string "It has been a long time since I\n"
 	.string "had a visitor to the Sapphire Villa.\p"
 	.string "This villa has been under an intense\n"
-	.string "rainstorm for thousands of years.\p"
+	.string "rainstorm for hundreds of years.\p"
 	.string "Only those that Kyogre fully trusts\n"
 	.string "are able to find their way here.\p"
 	.string "If you are here now, then Kyogre\n"
@@ -99,7 +99,7 @@ SapphireLorekeeperPostBattle:
 	.string "Please follow me outside.$"
 
 SapphireLorekeeperLegend:
-	.string "Thousands of years ago Hoenn looked\n"
+	.string "Hundreds of years ago Hoenn looked\n"
 	.string "much different than it did now.\p"
 	.string "What is now the eastern part of\n"
 	.string "mainland Hoenn was at the time a\l"

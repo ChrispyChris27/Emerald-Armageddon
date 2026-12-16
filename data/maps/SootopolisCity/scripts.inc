@@ -1876,7 +1876,7 @@ StevenExplainVillas_1:
 	.string "so it can calm Groudon and Kyogre\l"
 	.string "once again.\p"
 	.string "Unfortunately, Rayquaza hasn't been\n"
-	.string "seen in thousands of years.\p"
+	.string "seen in hundreds of years.\p"
 	.string "Nobody knows where it currently lives.\p"
 	.string "The only clue I have is yet another\n"
 	.string "legend of three lorekeepers residing\l"
@@ -1897,7 +1897,6 @@ StevenTellPlayerToLeave:
 
 StevenTellPlayerAboutVillas::
 	msgbox StevenExplainVillas_1, MSGBOX_AUTOCLOSE
-	closemessage
 	setflag FLAG_UNLOCK_R_S_VILLAS
 	releaseall
 	end

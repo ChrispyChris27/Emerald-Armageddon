@@ -80,7 +80,7 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "from another dimension…\p"
 	.string "I see…\p"
 	.string "That must be the reason the castle in\n"
-	.string "Meteor Falls was deserted thousands of\l"
+	.string "Meteor Falls was deserted hundreds of\l"
 	.string "years ago.\p"
 	.string "I suppose you wish to learn what I've\n"
 	.string "discovered as well.\p"

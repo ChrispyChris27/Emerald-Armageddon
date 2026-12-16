@@ -108,7 +108,7 @@ EmeraldLorekeeperBattleStart:
 	.string "are worthy of the Emerald Legend!$"
 
 EmeraldLorekeeperLegend1:
-	.string "Thousands of years ago Groudon\n"
+	.string "Hundreds of years ago Groudon\n"
 	.string "and Kyogre lived in harmony, with\l"
 	.string "Kyogre having dominion over the sea\l"
 	.string "and Groudon control of the land.\p"

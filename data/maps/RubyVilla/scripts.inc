@@ -46,7 +46,7 @@ releaseall
 end
 
 RubyLegendPart1:
-	.string "Thousands of years ago, all of\n"
+	.string "Hundreds of years ago, all of\n"
 	.string "eastern Hoenn was ocean as far\l"
 	.string "as the eye could see.\p"
 	.string "Island cities like Mossdeep and\n"

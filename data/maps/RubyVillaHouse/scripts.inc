@@ -75,7 +75,7 @@ RubyLorekeeperPreBattle:
 	.string "It has been a long time since I\n"
 	.string "had a visitor to the Ruby Villa.\p"
 	.string "This villa has been under intense\n"
-	.string "sunlight for thousands of years.\p"
+	.string "sunlight for hundreds of years.\p"
 	.string "Only those that Groudon fully trusts\n"
 	.string "are able to find their way here.\p"
 	.string "If you are here now, then Groudon\n"
@@ -118,7 +118,7 @@ RubyLorekeeperPostBattle:
 	.string "Please follow me outside.$"
 
 RubyLorekeeperLegend:
-	.string "Thousands of years ago, all of\n"
+	.string "Hundreds of years ago, all of\n"
 	.string "eastern Hoenn was ocean as far\l"
 	.string "as the eye could see.\p"
 	.string "Island cities like Mossdeep and\n"

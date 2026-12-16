@@ -46,7 +46,7 @@ releaseall
 end
 
 SapphireLegendPart1:
-	.string "Thousands of years ago Hoenn looked\n"
+	.string "Hundreds of years ago Hoenn looked\n"
 	.string "much different than it did now.\p"
 	.string "What is now the eastern part of\n"
 	.string "mainland Hoenn was at the time a\l"
