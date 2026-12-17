@@ -14970,9 +14970,9 @@
             .moves = {
 #line 6090
                 MOVE_HURRICANE,
-                MOVE_BLIZZARD,
+                MOVE_ICE_BEAM,
                 MOVE_DRAGON_PULSE,
-                MOVE_THUNDER,
+                MOVE_THUNDERBOLT,
             },
             },
         },

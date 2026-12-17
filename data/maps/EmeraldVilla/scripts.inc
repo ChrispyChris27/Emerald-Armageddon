@@ -8,6 +8,7 @@ EmeraldVilla_OnFrame::
 
 TellEmeraldLegendOutside:
 	lockall
+	playbgm MUS_DONT_EVER_FORGET, FALSE
 	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
 	waitmovement
 	msgbox EmeraldLegendPart1, MSGBOX_AUTOCLOSE

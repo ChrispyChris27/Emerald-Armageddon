@@ -9180,28 +9180,28 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_AERODACTYL"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_CHARIZARD"
               },
               {
-                "min_level": 15,
-                "max_level": 25,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_GYARADOS"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_MILOTIC"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_MILOTIC"
               }
             ]
@@ -9210,53 +9210,53 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_BARRASKEWDA"
               },
               {
-                "min_level": 5,
-                "max_level": 10,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_TOXAPEX"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_TATSUGIRI"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_KINGDRA"
               },
               {
-                "min_level": 10,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_INTELEON"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_LAPRAS"
               },
               {
-                "min_level": 30,
-                "max_level": 35,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_DONDOZO"
               },
               {
-                "min_level": 25,
-                "max_level": 30,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_FERALIGATR"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_CLOYSTER"
               },
               {
-                "min_level": 40,
-                "max_level": 45,
+                "min_level": 75,
+                "max_level": 75,
                 "species": "SPECIES_CLOYSTER"
               }
             ]

@@ -8,6 +8,7 @@ RubyVilla_OnFrame::
 
 TellRubyLegendOutside:
 lockall
+playbgm MUS_DONT_EVER_FORGET, FALSE
 applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
 waitmovement
 msgbox RubyLegendPart1, MSGBOX_AUTOCLOSE
