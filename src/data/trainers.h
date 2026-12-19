@@ -76976,7 +76976,7 @@
             .lvl = 87,
             .ball = POKEBALL_COUNT,
 #line 30997
-            .nature = NATURE_HASTY,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30998
@@ -77199,7 +77199,7 @@
                 MOVE_WEATHER_BALL,
                 MOVE_ICE_BEAM,
                 MOVE_SOLARBEAM,
-                MOVE_GIGA_DRAIN,
+                MOVE_SCALD,
             },
             },
             {

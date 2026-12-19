@@ -19,12 +19,12 @@ DragonsDen_OnLoad:
 	end
 
 DragonsDen_EventScript_HideRegiEntrance::
-	setmetatile 7, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 8, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 9, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 7, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
-	setmetatile 8, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
-	setmetatile 9, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
+	setmetatile 7, 19, METATILE_Cave_RegidragoCover, TRUE
+	setmetatile 8, 19, METATILE_Cave_RegidragoCover, TRUE
+	setmetatile 9, 19, METATILE_Cave_RegidragoCover, TRUE
+	setmetatile 7, 20, METATILE_Cave_RegidragoBrailleMid, TRUE
+	setmetatile 8, 20, METATILE_Cave_RegidragoBrailleMid, TRUE
+	setmetatile 9, 20, METATILE_Cave_RegidragoBrailleMid, TRUE
 	return
 
 DragonsDen_OnTransition:

@@ -30994,7 +30994,7 @@ Celebi @ Leftovers
 Level: 87
 Ability: Natural Cure
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Hasty
+Nature: Timid
 - Psychic
 - Weather Ball
 - Solarbeam
@@ -31087,7 +31087,7 @@ Nature: Timid
 - Weather Ball
 - Ice Beam
 - Solarbeam
-- Giga Drain
+- Scald
 
 Vikavolt @ Charti Berry
 Level: 87
