@@ -19,12 +19,12 @@ TransistorTunnel_OnLoad:
 	end
 
 TransistorTunnel_EventScript_HideRegiEntrance::
-	setmetatile 7, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 8, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 9, 19, METATILE_Cave_EntranceCover, TRUE
-	setmetatile 7, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
-	setmetatile 8, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
-	setmetatile 9, 20, METATILE_Cave_SealedChamberBraille_Mid, TRUE
+	setmetatile 7, 19, METATILE_Cave_RegielekiCover, TRUE
+	setmetatile 8, 19, METATILE_Cave_RegielekiCover, TRUE
+	setmetatile 9, 19, METATILE_Cave_RegielekiCover, TRUE
+	setmetatile 7, 20, METATILE_Cave_RegielekiBrailleMid, TRUE
+	setmetatile 8, 20, METATILE_Cave_RegielekiBrailleMid, TRUE
+	setmetatile 9, 20, METATILE_Cave_RegielekiBrailleMid, TRUE
 	return
 
 TransistorTunnel_OnTransition:
