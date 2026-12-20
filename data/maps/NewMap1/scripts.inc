@@ -146,6 +146,7 @@ NewMap1_EventScript_Giovanni::
 	waitstate
 	playmoncry SPECIES_RAYQUAZA_MEGA, CRY_MODE_NORMAL
 	waitmoncry
+	fadenewbgm MUS_LAMENT_OF_FALLING_STARS
 	applymovement LOCALID_MEGARAY, Rayquaza_Leaves
 	waitmovement 0
 	removeobject LOCALID_MEGARAY
