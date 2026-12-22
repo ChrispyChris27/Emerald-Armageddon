@@ -19,8 +19,8 @@ MeteorCastleFossilsBattle::
 	setflag FLAG_SMART_WILD
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
-	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 1, 2, 1
-	settotemboost B_POSITION_OPPONENT_RIGHT, 1, 2, 1, 2, 1
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 1, 0, 2
+	settotemboost B_POSITION_OPPONENT_RIGHT, 0, 2, 1, 1, 2
 	setwildbattle SPECIES_KABUTOPS, 94, ITEM_MUSCLE_BAND, SPECIES_OMASTAR, 94, ITEM_WISE_GLASSES
 	waitse
 	playmoncry SPECIES_KABUTOPS, CRY_MODE_ENCOUNTER
@@ -314,8 +314,8 @@ MeteorCastleNecrozmaBattle::
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
 	setflag FLAG_TOTEM_ULTRA_NECROZMA
-	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 2, 1, 2
-	setwildbattle SPECIES_NECROZMA_ULTRA, 94, ITEM_SHELL_BELL
+	settotemboost B_POSITION_OPPONENT_LEFT, 0, 2, 2, 1, 2
+	setwildbattle SPECIES_NECROZMA_ULTRA, 100, ITEM_SHELL_BELL
 	waitse
 	playmoncry SPECIES_NECROZMA_ULTRA, CRY_MODE_ENCOUNTER
 	delay 40

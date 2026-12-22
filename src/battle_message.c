@@ -154,7 +154,7 @@ static const u8 sText_SpAttack[] = _("Sp. Atk");
 static const u8 sText_SpDefense[] = _("Sp. Def");
 static const u8 sText_Accuracy[] = _("accuracy");
 static const u8 sText_Evasiveness[] = _("evasiveness");
-static const u8 sText_Necrozma[] = _("Ultra Necrozma seeks chaos and destruction!\p");
+static const u8 sText_Necrozma[] = _("Ultra Necrozma seeks chaos and destruction!\pUltra Necrozma has warped reality! Type immunities are no more!\p");
 static const u8 sText_Ultra[] = _("Ultra ");
 
 const u8 *const gStatNamesTable[NUM_BATTLE_STATS] =

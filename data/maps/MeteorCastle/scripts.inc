@@ -48,8 +48,8 @@ MeteorCastleRogueBattle::
 	setflag FLAG_SMART_WILD
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
-	settotemboost B_POSITION_OPPONENT_LEFT, 1, 2, 1, 2, 1
-	settotemboost B_POSITION_OPPONENT_RIGHT, 1, 2, 1, 2, 1
+	settotemboost B_POSITION_OPPONENT_LEFT, 0, 2, 1, 1, 2
+	settotemboost B_POSITION_OPPONENT_RIGHT, 1, 2, 1, 0, 2
 	setwildbattle SPECIES_MILOTIC, 94, ITEM_THROAT_SPRAY, SPECIES_GYARADOS_MEGA, 94, ITEM_LEFTOVERS
 	waitse
 	playmoncry SPECIES_GYARADOS_MEGA, CRY_MODE_ENCOUNTER

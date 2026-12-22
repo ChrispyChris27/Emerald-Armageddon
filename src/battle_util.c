@@ -8291,7 +8291,7 @@ static inline void MulByTypeEffectiveness(struct DamageContext *ctx, uq4_12_t *m
 {
     uq4_12_t mod = GetTypeModifier(ctx->moveType, defType);
 
-    if (mod == UQ_4_12(0.0) && ctx->holdEffects[ctx->battlerDef] == HOLD_EFFECT_RING_TARGET)
+    if (mod == UQ_4_12(0.0) && ((ctx->holdEffects[ctx->battlerDef] == HOLD_EFFECT_RING_TARGET) || HasAnyBattleFlags(BATTLE_TYPE_NECROZMA)))
     {
         mod = UQ_4_12(1.0);
         if (ctx->updateFlags)

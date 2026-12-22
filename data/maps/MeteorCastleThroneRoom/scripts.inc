@@ -66,15 +66,24 @@ Cyrus_Event_Script::
 	waitmovement 0
 	msgbox ThroneRoomStevenText2, MSGBOX_AUTOCLOSE
 	goto ThroneRoomPickMulti
-	
 	end
 
 ThroneRoomDoMulti::
 	multi_2_vs_1 TRAINER_CYRUS_DOUBLE, CyrusDefeat2, PARTNER_STEVEN2
 	switch VAR_RESULT
 	case 1, CyrusDefeated
-	fadescreen FADE_TO_BLACK
-	special SetCB2WhiteOut
+	msgbox StevenLossText1, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
+	waitmovement
+	msgbox CyrusVictoryText, MSGBOX_AUTOCLOSE
+	playmoncry SPECIES_DIALGA_ORIGIN, CRY_MODE_NORMAL
+	waitmoncry
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement
+	msgbox StevenLossText2, MSGBOX_AUTOCLOSE
+	playmoncry SPECIES_DIALGA_ORIGIN, CRY_MODE_NORMAL
+	waitmoncry
+	special DoSoftReset
 
 ThroneRoomPickMulti::
 	special SavePlayerParty
@@ -90,6 +99,7 @@ StevenReadyBattle::
 	goto ThroneRoomPickMulti
 
 CyrusDefeated::
+	playbgm MUS_CASTLE_THRONE, FALSE
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
 	msgbox Cyrus_Text4, MSGBOX_DEFAULT
@@ -181,7 +191,7 @@ Cyrus_Text2:
 	.string "power to tear this world apart!\p"
 	.string "Resistance is futile!\p"
 	.string "Anyone who dares to try and stop\n"
-	.string "me shall be plunged into an enternal\l"
+	.string "me shall be plunged into an eternal\l"
 	.string "slumber of horrifying nightmares!\p"
 	.string ". . .\n"
 	.string ". . .\p"
@@ -970,3 +980,23 @@ NecrozmaJoinsTeam:
 ReceivedNecrozma::
 	releaseall
 	end
+
+CyrusVictoryText: 
+	.string "Cyrus: Fwahaha!\p"
+	.string "I told you resistance was futile!\p"
+	.string "Dialga, please get rid of these\n"
+	.string "two for me!\p"
+	.string "How about you send them back in\n"
+	.string "time to the dark ages!$"
+
+StevenLossText1:
+	.string "Steven: {PLAYER}, I fear we may\n"
+	.string "be cooked.$"
+
+StevenLossText2:
+	.string "We can only hope the real Dialga\n"
+	.string "is still in there somewhere...\p"
+	.string "Thanks for trying {PLAYER}...\p"
+	.string "I don't know what's about to happen\n"
+	.string "but-$"
+

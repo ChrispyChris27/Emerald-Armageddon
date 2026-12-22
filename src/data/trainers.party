@@ -13370,15 +13370,15 @@ Nature: Timid
 - Flash Cannon
 - Clanging Scales
 
-Guzzlord @ Roseli Berry
+Regidrago @ Leftovers
 Level: 90
-Ability: Beast Boost
+Ability: Dragon's Maw
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Iron Tail
+Nature: Hasty
+- Dragon Energy
+- Explosion
 - Dragon Rush
 - Earthquake
-- Dragon Dance
 
 Altaria @ Altarianite
 Level: 90
@@ -23725,25 +23725,67 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Battle Type: Doubles
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Medicham
-Level: 39
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-Nature: Hardy
-- Psychic
-- Fire Punch
-- Psych Up
-- Protect
+Lucario @ Focus Sash
+Level: 90
+Ability: Inner Focus
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Fake Out
+- Meteor Mash
+- Close Combat
+- Stone Edge
 
-Hariyama
-Level: 39
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-Nature: Hardy
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
+Perrserker @ Focus Sash
+Level: 90
+Ability: Steely Spirit
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Fake Out
+- Meteor Mash
+- Knock Off
+- Close Combat
+
+Hariyama @ Flame Orb
+Level: 90
+Ability: Guts
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Fake Out
+- Drain Punch
+- Knock Off
+- Facade
+
+Sneasler @ Life Orb
+Level: 90
+Ability: Keen Eye
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Fake Out
+- Gunk Shot
+- Cross Chop
+- Stone Edge
+
+Infernape @ Life Orb
+Level: 90
+Ability: Sheer Force
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Naive
+- Thunderpunch
+- Fire Blast
+- Focus Blast
+- Gunk Shot
+
+Medicham @ Medichamite
+Level: 90
+Ability: Pure Power
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Fake Out
+- Zen Headbutt
+- Drain Punch
+- Stone Edge
 
 === TRAINER_JOHN_AND_JAY_2 ===
 Name: JOHN & JAY
