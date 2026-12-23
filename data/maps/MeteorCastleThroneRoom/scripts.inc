@@ -240,7 +240,7 @@ ThroneRoomStevenText2:
 	.string "Steven: {PLAYER}, this is bad.\p"
 	.string "Palkia, Dialga, and Giratina have\n"
 	.string "reverted to their origin forms.\p"
-	.string "They have the power to turn Cyrus'S\n"
+	.string "They have the power to turn Cyrus's\n"
 	.string "dreams into reality.\p"
 	.string "We have to free them from his control\n"
 	.string "before irreparable damage is caused!\p"

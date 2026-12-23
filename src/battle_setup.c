@@ -544,6 +544,9 @@ void BattleSetup_StartScriptedDoubleWildBattle(void)
     if (gMapHeader.regionMapSectionId == MAPSEC_ULTRA_SPACE)
     CreateBattleStartTask(B_TRANSITION_RIPPLE, MUS_RG_VS_DEOXYS);
 
+    else if (gMapHeader.regionMapSectionId == MAPSEC_DISTORTION_WORLD)
+    CreateBattleStartTask(B_TRANSITION_BLACKHOLE_PULSATE, MUS_DOOMSDAY);
+    
     else
     CreateBattleStartTask(B_TRANSITION_BLACKHOLE_PULSATE, MUS_ROGUE_BATTLE);
 

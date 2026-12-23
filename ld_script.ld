@@ -1277,6 +1277,7 @@ SECTIONS {
         sound/songs/midi/mus_lament_of_falling_stars.o(.rodata);
         sound/songs/midi/mus_dont_ever_forget.o(.rodata);
         sound/songs/midi/mus_undella.o(.rodata);
+        sound/songs/midi/mus_doomsday.o(.rodata);
     } > ROM =0
 
     lib_rodata :
