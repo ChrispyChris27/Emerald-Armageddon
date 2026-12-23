@@ -392,26 +392,26 @@
         {
             {
 #line 156
-            .species = SPECIES_GENESECT_CHILL,
+            .species = SPECIES_TINKATON,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 156
-            .heldItem = ITEM_CHILL_DRIVE,
+            .heldItem = ITEM_ASSAULT_VEST,
 #line 158
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 160
-            .ability = ABILITY_DOWNLOAD,
+            .ability = ABILITY_MOLD_BREAKER,
 #line 157
             .lvl = 94,
             .ball = POKEBALL_COUNT,
 #line 159
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 161
-                MOVE_TECHNO_BLAST,
-                MOVE_PSYCHIC,
-                MOVE_FLASH_CANNON,
-                MOVE_BUG_BUZZ,
+                MOVE_FAKE_OUT,
+                MOVE_GIGATON_HAMMER,
+                MOVE_PLAY_ROUGH,
+                MOVE_KNOCK_OFF,
             },
             },
             {
