@@ -141,7 +141,7 @@ PlayerApproach:
 
 Cyrus_Text1:
 	.string "???: And who might you be?\p"
-	.string ". . .\p"
+	.string "…\p"
 	.string "So your name is {PLAYER}.\p"
 	.string "Your friend Steven warned me\n"
 	.string "somebody else would be coming.\p"
@@ -193,8 +193,8 @@ Cyrus_Text2:
 	.string "Anyone who dares to try and stop\n"
 	.string "me shall be plunged into an eternal\l"
 	.string "slumber of horrifying nightmares!\p"
-	.string ". . .\n"
-	.string ". . .\p"
+	.string "…\n"
+	.string "…\p"
 	.string "You are unafraid of my power!?!?\p"
 	.string "You wish to stop my plans?\p"
 	.string "I've been hardened by the vast\n"
@@ -203,7 +203,7 @@ Cyrus_Text2:
 	.string "Nothing in this world has any\n"
 	.string "meaning to me, yet soon all of it\l"
 	.string "shall be mine!\p"
-	.string "My ideal world . . .\p"
+	.string "My ideal world…\p"
 	.string "I have waited so long to escape the\n"
 	.string "void, you will not stop me now!$"
 
@@ -212,9 +212,9 @@ CyrusDeffeat1:
 	.string "this to be the end!$"
 
 Cyrus_Text3:
-	.string "Cyrus: . . .\n"
-	.string ". . .\p"
-	.string "Ha. . .\p"
+	.string "Cyrus:…\n"
+	.string "…\p"
+	.string "Ha…\p"
 	.string "Hahaha!\p"
 	.string "Fwahahahaha!\p"
 	.string "You think that just because you\n"
@@ -271,8 +271,8 @@ StevenReadyPrompt:
 	.string "to get ready!$"
 
 Cyrus_Text4:
-	.string "Cyrus: . . .\n"
-	.string ". . .\p"
+	.string "Cyrus:…\n"
+	.string "…\p"
 	.string "This can't be real!\p"
 	.string "I must turn this world into my\n"
 	.string "ideal place to thrive!\p"
@@ -296,7 +296,7 @@ walk_up
 step_end
 
 Cyrus_Text5:
-	.string "Arceus...\p"
+	.string "Arceus…\p"
 	.string "Dialga, Palkia, and Giratina\n"
 	.string "may have created the universe,\l"
 	.string "but you created them.\p"
@@ -386,14 +386,9 @@ Arceus_Event_Script_Castle::
 	closemessage
 	playmoncry SPECIES_GIRATINA_ORIGIN, CRY_MODE_NORMAL
 	waitmoncry
-	applymovement LOCALID_FEMALE_PLAYER_CLONE, PlayerSpinIntoWarpMovement
-	applymovement LOCALID_MALE_PLAYER_CLONE, PlayerSpinIntoWarpMovement
-	waitmovementall
-	playse SE_THUNDER
-	removeobject LOCALID_FEMALE_PLAYER_CLONE
-	removeobject LOCALID_MALE_PLAYER_CLONE
-	playse SE_M_COSMIC_POWER
-	waitse
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, MalePlayerSpinScript
+	call_if_eq VAR_RESULT, FEMALE, FemalePlayerSpinScript
 	msgbox StevenWherePlayerText, MSGBOX_DEFAULT
 	delay 60
 	msgbox CyrusSendStevenText, MSGBOX_DEFAULT
@@ -995,8 +990,27 @@ StevenLossText1:
 
 StevenLossText2:
 	.string "We can only hope the real Dialga\n"
-	.string "is still in there somewhere...\p"
-	.string "Thanks for trying {PLAYER}...\p"
+	.string "is still in there somewhere…\p"
+	.string "Thanks for trying {PLAYER}…\p"
 	.string "I don't know what's about to happen\n"
 	.string "but-$"
+
+MalePlayerSpinScript::
+	applymovement LOCALID_MALE_PLAYER_CLONE, PlayerSpinIntoWarpMovement
+	waitmovementall
+	playse SE_THUNDER
+	removeobject LOCALID_MALE_PLAYER_CLONE
+	playse SE_M_COSMIC_POWER
+	waitse
+	return
+
+FemalePlayerSpinScript::
+	applymovement LOCALID_FEMALE_PLAYER_CLONE, PlayerSpinIntoWarpMovement
+	waitmovementall
+	playse SE_THUNDER
+	removeobject LOCALID_FEMALE_PLAYER_CLONE
+	playse SE_M_COSMIC_POWER
+	waitse
+	return
+
 

@@ -10,7 +10,7 @@ RogueUltraBeastsScript6::
 	setflag FLAG_NO_CATCH_WILD
 	settotemboost B_POSITION_OPPONENT_RIGHT, 2, 2, 2, 2, 2
 	settotemboost B_POSITION_OPPONENT_LEFT, 2, 2, 2, 2, 2
-	setwildbattle SPECIES_NECROZMA_DUSK_MANE, 94, ITEM_MUSCLE_BAND, SPECIES_NECROZMA_DAWN_WINGS, 94, ITEM_WISE_GLASSES
+	setwildbattle SPECIES_NECROZMA_DAWN_WINGS, 94, ITEM_WISE_GLASSES, SPECIES_NECROZMA_DUSK_MANE, 94, ITEM_MUSCLE_BAND
 	waitse
 	playmoncry SPECIES_NECROZMA_DUSK_MANE, CRY_MODE_ENCOUNTER
 	playmoncry SPECIES_NECROZMA_DAWN_WINGS, CRY_MODE_ENCOUNTER
@@ -33,7 +33,7 @@ RougeUltraBeastDefeated6::
 	clearflag FLAG_NO_CATCH_WILD
 	addvar VAR_DISTORTION_WORLD_STATE, 1
 	fadescreenswapbuffers FADE_FROM_BLACK
-	special HealPlayerParty
+	special HealUnfainted
 	facefollowernpc
 	waitmovement
 	msgbox StevenArceusRoomText1, MSGBOX_NPC
@@ -106,6 +106,7 @@ RougeUltraBeastDefeated6::
 	msgbox StevenPostArceusBattleText2, MSGBOX_AUTOCLOSE
 	delay 30
 	msgbox ArceusDefeatText5, MSGBOX_AUTOCLOSE
+	special HealUnfainted
 	warp MAP_ULTRA_SPACE, 10, 20
 	waitstate
 	end
@@ -115,7 +116,7 @@ ArceusRogueFight1::
 	setflag FLAG_SMART_WILD
 	setflag FLAG_NO_RUN_WILD
 	setflag FLAG_NO_CATCH_WILD
-	settotemboost B_POSITION_OPPONENT_LEFT, 2, 2, 2, 2, 2
+	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1
 	random 17
 	switch VAR_RESULT
 	case 0, ArceusNormalBattle
@@ -295,7 +296,7 @@ ArceusCalmedDown::
 	return
 
 ArceusRogueFight2::
-	settotemboost B_POSITION_OPPONENT_LEFT, 1, 1, 1, 1, 1
+	settotemboost B_POSITION_OPPONENT_LEFT, 0, 1, 1, 0, 1
 	random 17
 	switch VAR_RESULT
 	case 0, ArceusNormalBattle
@@ -454,10 +455,15 @@ ArceusRogueFight::
 	waitmessage
 	call ArceusRogueFight3
 	msgbox ArceusDefeatText3, MSGBOX_AUTOCLOSE
+	delay 30
 	msgbox StevenPostArceusBattleText1, MSGBOX_AUTOCLOSE
+	delay 30
 	msgbox ArceusDefeatText4, MSGBOX_AUTOCLOSE
+	delay 30
 	msgbox StevenPostArceusBattleText2, MSGBOX_AUTOCLOSE
+	delay 30
 	msgbox ArceusDefeatText5, MSGBOX_AUTOCLOSE
+	special HealUnfainted
 	warp MAP_ULTRA_SPACE, 10, 20
 	waitstate
 	end

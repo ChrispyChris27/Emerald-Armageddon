@@ -395,7 +395,7 @@
             .species = SPECIES_TINKATON,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 156
-            .heldItem = ITEM_ASSAULT_VEST,
+            .heldItem = ITEM_SCOPE_LENS,
 #line 158
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 160
@@ -446,36 +446,38 @@
             .heldItem = ITEM_CHOICE_SPECS,
 #line 178
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 179
+            .ability = ABILITY_GOOD_AS_GOLD,
 #line 177
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 179
+#line 180
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 180
+#line 181
                 MOVE_MAKE_IT_RAIN,
                 MOVE_DAZZLING_GLEAM,
                 MOVE_SHADOW_BALL,
-                MOVE_POWER_GEM,
+                MOVE_SURF,
             },
             },
             {
-#line 185
+#line 186
             .species = SPECIES_IRON_CROWN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 185
-            .heldItem = ITEM_CHOICE_SCARF,
-#line 187
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 186
+            .heldItem = ITEM_CHOICE_SCARF,
+#line 188
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 187
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 188
+#line 189
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 189
+#line 190
                 MOVE_PSYSHOCK,
                 MOVE_AURA_SPHERE,
                 MOVE_TACHYON_CUTTER,
@@ -483,21 +485,21 @@
             },
             },
             {
-#line 194
+#line 195
             .species = SPECIES_MAGEARNA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 194
-            .heldItem = ITEM_WHITE_HERB,
-#line 196
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 195
+            .heldItem = ITEM_WHITE_HERB,
+#line 197
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 196
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 197
+#line 198
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 198
+#line 199
                 MOVE_FLEUR_CANNON,
                 MOVE_AURA_SPHERE,
                 MOVE_FLASH_CANNON,
@@ -505,21 +507,21 @@
             },
             },
             {
-#line 203
+#line 204
             .species = SPECIES_METAGROSS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 203
-            .heldItem = ITEM_METAGROSSITE,
-#line 205
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 204
+            .heldItem = ITEM_METAGROSSITE,
+#line 206
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 205
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 206
+#line 207
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 207
+#line 208
                 MOVE_METEOR_MASH,
                 MOVE_PSYCHIC_FANGS,
                 MOVE_ICE_PUNCH,

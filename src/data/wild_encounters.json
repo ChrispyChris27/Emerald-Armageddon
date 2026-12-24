@@ -9132,12 +9132,12 @@
               {
                 "min_level": 75,
                 "max_level": 75,
-                "species": "SPECIES_WEAVILE"
+                "species": "SPECIES_KINGAMBIT"
               },
               {
                 "min_level": 75,
                 "max_level": 75,
-                "species": "SPECIES_SNEASLER"
+                "species": "SPECIES_HONCHKROW"
               },
               {
                 "min_level": 75,
@@ -9157,12 +9157,12 @@
               {
                 "min_level": 75,
                 "max_level": 75,
-                "species": "SPECIES_GOODRA"
+                "species": "SPECIES_WEAVILE"
               },
               {
                 "min_level": 75,
                 "max_level": 75,
-                "species": "SPECIES_GOODRA_HISUI"
+                "species": "SPECIES_SNEASLER"
               },
               {
                 "min_level": 75,
@@ -15150,7 +15150,7 @@
               {
                 "min_level": 55,
                 "max_level": 55,
-                "species": "SPECIES_ESCAVALIER"
+                "species": "SPECIES_BISHARP"
               },
               {
                 "min_level": 55,

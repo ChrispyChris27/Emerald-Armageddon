@@ -153,7 +153,7 @@ Gender: Male
 Music: Male
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Tinkaton @ Assault Vest
+Tinkaton @ Scope Lens
 Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -176,6 +176,7 @@ Ability: Iron Fist
 Gholdengo @ Choice Specs
 Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Good As Gold
 Nature: Timid
 - Make It Rain
 - Dazzling Gleam
