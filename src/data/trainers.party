@@ -16304,9 +16304,9 @@ Level: 16
 Ability: Telepathy
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
-- Psybeam
+- Psychic
 - Teeter Dance
-- Draining Kiss
+- Moonblast
 - Life Dew
 
 Slowpoke Galar @ Eviolite
@@ -27607,7 +27607,7 @@ Nature: Careful
 - Earthquake
 - Stone Edge
 - Toxic
-- Protect
+- Stealth Rock
 
 Roserade @ Safety Goggles
 Level: 97

@@ -5073,7 +5073,8 @@ void Task_AbilityPatch(u8 taskId)
     case 0:
         // Can't use.
         if (GetSpeciesAbility(tSpecies, tAbilityNum) == 0
-            || !tSpecies
+            || !tSpecies 
+            || tAbilityNum == 2
             )
         {
             gPartyMenuUseExitCallback = FALSE;

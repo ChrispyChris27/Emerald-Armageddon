@@ -40593,9 +40593,9 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 16307
-                MOVE_PSYBEAM,
+                MOVE_PSYCHIC,
                 MOVE_TEETER_DANCE,
-                MOVE_DRAINING_KISS,
+                MOVE_MOONBLAST,
                 MOVE_LIFE_DEW,
             },
             },
@@ -68643,7 +68643,7 @@
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_TOXIC,
-                MOVE_PROTECT,
+                MOVE_STEALTH_ROCK,
             },
             },
             {
