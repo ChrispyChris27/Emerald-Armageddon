@@ -47,6 +47,7 @@ RustboroCity_Mart_Pokemart_Expanded:
 	.2byte ITEM_TM61
 	.2byte ITEM_TM62
 	.2byte ITEM_TM63
+	.2byte ITEM_TM91
 	pokemartlistend
 
 RustboroCity_Mart_EventScript_PokefanF::

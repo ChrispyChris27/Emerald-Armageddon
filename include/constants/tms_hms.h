@@ -92,7 +92,7 @@
     F(MISTY_EXPLOSION) \
     F(SELF_DESTRUCT) \
     F(EXPLOSION) \
-    F(DAZZLING_GLEAM) \
+    F(DISARMING_VOICE) \
     F(PLAY_ROUGH) \
     F(AFTER_YOU) \
     F(U_TURN) \

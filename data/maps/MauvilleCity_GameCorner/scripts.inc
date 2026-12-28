@@ -4,7 +4,6 @@ MauvilleCity_GameCorner_MapScripts::
     @ Game Corner prices
 	.set TM_ENERGY_BALL_COINS, 3500
 	.set TM_POWER_GEM_COINS, 3500
-	.set TM_DAZZLING_GLEAM_COINS, 3500
 	.set TM_PSYCHIC_COINS, 3500
 	.set TM_FLASH_CANNON_COINS, 3500
 	.set TM_FLAMETHROWER_COINS, 4000
@@ -242,12 +241,11 @@ MauvilleCity_GameCorner_EventScript_ChooseTMPrize::
 	case 0, MauvilleCity_GameCorner_EventScript_TMEnergyBall
 	case 1, MauvilleCity_GameCorner_EventScript_TMPsychic
 	case 2, MauvilleCity_GameCorner_EventScript_TMPowerGem
-	case 3, MauvilleCity_GameCorner_EventScript_TMDazzlingGleam
-	case 4, MauvilleCity_GameCorner_EventScript_TMFlashCannon
-	case 5, MauvilleCity_GameCorner_EventScript_TMFlamethrower
-	case 6, MauvilleCity_GameCorner_EventScript_TMThunderbolt
-	case 7, MauvilleCity_GameCorner_EventScript_TMIceBeam
-	case 8, MauvilleCity_GameCorner_EventScript_CancelTMSelect
+	case 3, MauvilleCity_GameCorner_EventScript_TMFlashCannon
+	case 4, MauvilleCity_GameCorner_EventScript_TMFlamethrower
+	case 5, MauvilleCity_GameCorner_EventScript_TMThunderbolt
+	case 6, MauvilleCity_GameCorner_EventScript_TMIceBeam
+	case 7, MauvilleCity_GameCorner_EventScript_CancelTMSelect
 	goto MauvilleCity_GameCorner_EventScript_CancelTMSelect
 	end
 
@@ -292,8 +290,7 @@ MauvilleCity_GameCorner_EventScript_ConfirmTMPrize::
 	case 4, MauvilleCity_GameCorner_EventScript_BuyTMThunderbolt
 	case 5, MauvilleCity_GameCorner_EventScript_BuyTMIceBeam
 	case 6, MauvilleCity_GameCorner_EventScript_BuyTMPowerGem
-	case 7, MauvilleCity_GameCorner_EventScript_BuyTMDazzlingGleam
-	case 8, MauvilleCity_GameCorner_EventScript_BuyTMFlashCannon
+	case 7, MauvilleCity_GameCorner_EventScript_BuyTMFlashCannon
 	end
 
 MauvilleCity_GameCorner_EventScript_BuyTMEnergyBall::
@@ -791,14 +788,8 @@ MauvilleCity_GameCorner_EventScript_TMPowerGem::
 	setvar VAR_0x8004, ITEM_TM_POWER_GEM
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
-MauvilleCity_GameCorner_EventScript_TMDazzlingGleam::
-	setvar VAR_TEMP_1, 7
-	bufferitemname STR_VAR_1, ITEM_TM_DAZZLING_GLEAM
-	setvar VAR_0x8004, ITEM_TM_DAZZLING_GLEAM
-	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
-
 MauvilleCity_GameCorner_EventScript_TMFlashCannon::
-	setvar VAR_TEMP_1, 8
+	setvar VAR_TEMP_1, 7
 	bufferitemname STR_VAR_1, ITEM_TM_FLASH_CANNON
 	setvar VAR_0x8004, ITEM_TM_FLASH_CANNON
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
@@ -810,19 +801,6 @@ MauvilleCity_GameCorner_EventScript_BuyTMPowerGem::
 	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForTM
 	removecoins TM_POWER_GEM_COINS
 	additem ITEM_TM_POWER_GEM
-	updatecoinsbox
-	playse SE_SHOP
-	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
-	goto MauvilleCity_GameCorner_EventScript_ReturnToChooseTMPrize
-	end
-
-MauvilleCity_GameCorner_EventScript_BuyTMDazzlingGleam::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_DAZZLING_GLEAM_COINS, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_DAZZLING_GLEAM
-	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NoRoomForTM
-	removecoins TM_DAZZLING_GLEAM_COINS
-	additem ITEM_TM_DAZZLING_GLEAM
 	updatecoinsbox
 	playse SE_SHOP
 	msgbox MauvilleCity_GameCorner_Text_HereYouGo, MSGBOX_DEFAULT
