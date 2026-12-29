@@ -3887,7 +3887,7 @@ Nature: Timid
 
 Sceptile @ Sceptilite
 Level: 95
-Ability: Overgrow
+Ability: Unburden
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Weather Ball
@@ -22871,7 +22871,7 @@ Nature: Adamant
 
 Sceptile @ Sceptilite
 Level: 66
-Ability: Unburden
+Ability: Overgrow
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 - Energy Ball
@@ -23078,7 +23078,7 @@ Nature: Adamant
 
 Sceptile @ Sceptilite
 Level: 66
-Ability: Unburden
+Ability: Overgrow
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
 - Energy Ball

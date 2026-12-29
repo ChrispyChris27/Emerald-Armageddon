@@ -5,6 +5,7 @@ ProfBirch_EventScript_UpdateLocation::
 	call_if_between VAR_BIRCH_STATE, 2, 3, ProfBirch_EventScript_MoveToRoute101
 	call_if_between VAR_BIRCH_STATE, 4, 5, ProfBirch_EventScript_MoveToRoute103
 	call_if_between VAR_BIRCH_STATE, 6, 7,ProfBirch_EventScript_MoveToLab
+	call_if_eq VAR_HOENN_MEGA_STONE_GET, 1, ProfBirch_EventScript_MoveToLab
 	return
 
 ProfBirch_EventScript_MoveToLab::

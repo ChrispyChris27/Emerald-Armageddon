@@ -78,7 +78,7 @@
     F(TELEPORT) \
     F(HYDRO_PUMP) \
     F(POWER_GEM) \
-    F(STEALTH_ROCK) \
+    F(WEATHER_BALL) \
     F(STONE_EDGE) \
     F(ROCK_SLIDE) \
     F(TRIPLE_AXEL) \

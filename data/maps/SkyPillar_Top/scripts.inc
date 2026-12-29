@@ -383,6 +383,7 @@ SkyPillarVictoryDouble::
 	removeobject LOCALID_PILLAR_MAXIE
 	removeobject LOCALID_PILLAR_ARCHIE
 	setflag FLAG_ERRATIC_12V12
+	setvar VAR_HOENN_MEGA_STONE_GET, 1
 	fadescreenswapbuffers FADE_FROM_BLACK
 	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
 	waitmovement
@@ -431,6 +432,7 @@ SkyPillarVictoryDoubleAfterWhiteOut::
 	removeobject LOCALID_PILLAR_MAXIE
 	removeobject LOCALID_PILLAR_ARCHIE
 	setflag FLAG_ERRATIC_12V12
+	setvar VAR_HOENN_MEGA_STONE_GET, 1
 	fadescreenswapbuffers FADE_FROM_BLACK
 	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
 	applymovement LOCALID_PILLAR_WALLY, Common_Movement_FaceLeft

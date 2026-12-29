@@ -1294,8 +1294,8 @@
 #define FLAG_CHANDELURITE                                           0x4D8 // Unused Flag
 #define FLAG_GENGARITE                                          0x4D9 // Unused Flag
 #define FLAG_FALINKSITE                                           0x4DA // Unused Flag
-#define FLAG_CHESNAUGHTITE                                           0x4DB // Unused Flag
-#define FLAG_GARDEVOIRITE                                           0x4DC // Unused Flag
+#define FLAG_DRAGONINITE                                           0x4DB // Unused Flag
+#define FLAG_UNUSED4DC                                           0x4DC // Unused Flag
 #define FLAG_DRAMPANITE                                           0x4DD // Unused Flag
 #define FLAG_SKARMORITE                                           0x4DE // Unused Flag
 #define FLAG_RUBY_LEGEND                                           0x4DF // Unused Flag
@@ -1334,7 +1334,7 @@
 #define FLAG_DEFEATED_ELITE_4_GLACIA                                0x4FD
 #define FLAG_DEFEATED_ELITE_4_DRAKE                                 0x4FE
 
-#define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
+#define FLAG_WEATHER_BALL_TM                                           0x4FF // Unused Flag
 
 // Trainer Flags
 // Trainer flags occupy 0x500 - 0x85F, the last 9 of which are unused
@@ -1519,13 +1519,13 @@
 #define FLAG_HIDE_EEVEE_TRADE                           (SYSTEM_FLAGS + 0x8E) // Unused Flag
 #define FLAG_TATSUGIRINITE                           (SYSTEM_FLAGS + 0x8F) // Unused Flag
 #define FLAG_GLIMMORANITE                           (SYSTEM_FLAGS + 0x90) // Unused Flag
-#define FLAG_UNUSED_0x8F1                           (SYSTEM_FLAGS + 0x91) // Unused Flag
-#define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
-#define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag
-#define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
-#define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
-#define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
-#define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag
+#define FLAG_EMBARGO_TM                           (SYSTEM_FLAGS + 0x91) // Unused Flag
+#define FLAG_FULL_INCENSE                           (SYSTEM_FLAGS + 0x92) // Unused Flag
+#define FLAG_LUCK_INCENSE                           (SYSTEM_FLAGS + 0x93) // Unused Flag
+#define FLAG_ODD_INCENSE                           (SYSTEM_FLAGS + 0x94) // Unused Flag
+#define FLAG_PURE_INCENSE                           (SYSTEM_FLAGS + 0x95) // Unused Flag
+#define FLAG_ROCK_INCENSE                           (SYSTEM_FLAGS + 0x96) // Unused Flag
+#define FLAG_ROSE_INCENSE                           (SYSTEM_FLAGS + 0x97) // Unused Flag
 #define FLAG_UNUSED_0x8F8                           (SYSTEM_FLAGS + 0x98) // Unused Flag
 #define FLAG_UNUSED_0x8F9                           (SYSTEM_FLAGS + 0x99) // Unused Flag
 #define FLAG_UNUSED_0x8FA                           (SYSTEM_FLAGS + 0x9A) // Unused Flag

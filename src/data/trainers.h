@@ -9441,7 +9441,7 @@
 #line 3891
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 3890
-            .ability = ABILITY_OVERGROW,
+            .ability = ABILITY_UNBURDEN,
 #line 3889
             .lvl = 95,
             .ball = POKEBALL_COUNT,
@@ -56949,7 +56949,7 @@
 #line 22875
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22874
-            .ability = ABILITY_UNBURDEN,
+            .ability = ABILITY_OVERGROW,
 #line 22873
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57453,7 +57453,7 @@
 #line 23082
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23081
-            .ability = ABILITY_UNBURDEN,
+            .ability = ABILITY_OVERGROW,
 #line 23080
             .lvl = 66,
             .ball = POKEBALL_COUNT,

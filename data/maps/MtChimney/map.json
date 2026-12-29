@@ -421,6 +421,19 @@
       "trainer_sight_or_berry_tree_id": "ITEM_RING_TARGET",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_RING_TARGET"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
+      "x": 28,
+      "y": 24,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM_EMBARGO",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_EMBARGO_TM"
     }
   ],
   "warp_events": [

@@ -465,6 +465,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedJohtoStarter::
 LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	lock
 	faceplayer
+	goto_if_eq VAR_HOENN_MEGA_STONE_GET, 1, LittlerootTown_Choose_Hoenn_Mega_Script
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 5, LittlerootTown_ProfessorBirchsLab_EventScript_CanHaveAnyOneOfRarePokemon
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_ProfessorBirchsLab_EventScript_GrassyPatchWaiting
 	goto_if_unset FLAG_HAS_MATCH_CALL, LittlerootTown_ProfessorBirchsLab_EventScript_TryRatePokedexOrRegister
@@ -1002,3 +1003,74 @@ LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 	.string "we meet. I'll be waiting!\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
+
+LittlerootTown_Choose_Hoenn_Mega_Script::
+	msgbox SavedTheDayChooseMegaText, MSGBOX_DEFAULT
+	dynmultipush Sceptilite_Text, 0
+	dynmultipush Blazikenite_Text, 1
+	dynmultipush Swampertite_Text, 2
+	dynmultistack 0, 0, FALSE, 7, FALSE, 0, NULL
+	switch VAR_RESULT
+	case 0, GiveSceptiliteScript
+	case 1, GiveBlazikeniteScript
+	case 2, GiveSwampertiteScript
+	case MULTI_B_PRESSED, ComeBackForStoneLaterScript
+	releaseall
+	end
+
+GiveSceptiliteScript::
+	giveitem ITEM_SCEPTILITE
+	goto MegaStoneGivenLab
+
+GiveBlazikeniteScript::
+	giveitem ITEM_BLAZIKENITE
+	goto MegaStoneGivenLab
+
+GiveSwampertiteScript::
+	giveitem ITEM_SWAMPERTITE
+	goto MegaStoneGivenLab
+
+SavedTheDayChooseMegaText:
+	.string "Prof. Birch: {PLAYER}!\n"
+	.string "Long time no see!\p"
+	.string "I hear we have you to thank for\n"
+	.string "ending the erratic weather that\l"
+	.string "was spreading through eastern Hoenn.\p"
+	.string "As thanks for your efforts, I'd like\n"
+	.string "you to have one of the mega stones\l"
+	.string "that allows Sceptile, Blaziken, or\l"
+	.string "Swampert to mega evolve.\p"
+	.string "Take your pick, which would you like?$"
+
+Sceptilite_Text:
+	.string "Sceptilite$"
+
+Blazikenite_Text:
+	.string "Blazikenite$"
+
+Swampertite_Text:
+	.string "Swampertite$"
+
+MegaStoneGivenLab::
+	msgbox BirchGiveMegaStoneText, MSGBOX_DEFAULT
+	setvar VAR_HOENN_MEGA_STONE_GET, 2
+	releaseall
+	end
+
+BirchGiveMegaStoneText:
+	.string "I hope you put that mega stone\n"
+	.string "to good use!\p"
+	.string "You've grown to be quite the\n"
+	.string "strong trainer.\p"
+	.string "You should definitely take on\n"
+	.string "the Pokemon League!$"
+
+ComeBackForStoneLaterScript::
+	msgbox ComeBackForStoneLaterText, MSGBOX_DEFAULT
+	releaseall
+	end
+
+ComeBackForStoneLaterText:
+	.string "Not ready to choose one yet?\p"
+	.string "That's fine, I'll be here when\n"
+	.string "you're ready to take your pick!$"

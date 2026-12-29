@@ -246,8 +246,8 @@ static const struct MenuAction MultichoiceList_Satisfaction[] =
 
 static const struct MenuAction MultichoiceList_SternDeepSea[] =
 {
-    {COMPOUND_STRING("Latiasite")},
-    {COMPOUND_STRING("Latiosite")},
+    {COMPOUND_STRING("Galladite")},
+    {COMPOUND_STRING("Gardevoirite")},
     {gText_Exit},
 };
 

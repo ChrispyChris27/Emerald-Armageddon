@@ -13397,14 +13397,14 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM_STEALTH_ROCK] =
+    [ITEM_TM_WEATHER_BALL] =
     {
         .name = ITEM_NAME("TM77"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "Sets floating\n"
-            "stones that hurt a\n"
-            "foe switching in."),
+            "Type and Power\n"
+            "change depending\n"
+            "on the weather."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
