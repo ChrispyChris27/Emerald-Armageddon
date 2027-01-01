@@ -9727,7 +9727,7 @@
             .species = SPECIES_ABSOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 4005
-            .heldItem = ITEM_SCOPE_LENS,
+            .heldItem = ITEM_BERSERK_GENE,
 #line 4008
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 4007
@@ -9742,7 +9742,7 @@
 #line 4010
                 MOVE_NIGHT_SLASH,
                 MOVE_PSYCHO_CUT,
-                MOVE_SWORDS_DANCE,
+                MOVE_SHADOW_CLAW,
                 MOVE_SUPERPOWER,
             },
             },
@@ -14139,7 +14139,7 @@
             .species = SPECIES_KABUTOPS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 5762
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_BERSERK_GENE,
 #line 5765
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 5764
@@ -14155,7 +14155,7 @@
                 MOVE_WAVE_CRASH,
                 MOVE_STONE_EDGE,
                 MOVE_LEECH_LIFE,
-                MOVE_SWORDS_DANCE,
+                MOVE_DRILL_RUN,
             },
             },
             {
@@ -37033,7 +37033,7 @@
             .species = SPECIES_ABSOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 14887
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_BERSERK_GENE,
 #line 14890
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 14889
@@ -37048,7 +37048,7 @@
 #line 14892
                 MOVE_NIGHT_SLASH,
                 MOVE_PSYCHO_CUT,
-                MOVE_SWORDS_DANCE,
+                MOVE_SHADOW_CLAW,
                 MOVE_X_SCISSOR,
             },
             },
@@ -54976,343 +54976,6 @@
 #line 22067
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
 #line 22068
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22070
-            .species = SPECIES_LUVDISC,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22072
-            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 22071
-            .lvl = 45,
-            .ball = POKEBALL_COUNT,
-#line 22073
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22075
-            .species = SPECIES_LUVDISC,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22077
-            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 22076
-            .lvl = 45,
-            .ball = POKEBALL_COUNT,
-#line 22078
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22080
-    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_1] =
-    {
-#line 22081
-        .trainerName = _("KIRA & DAN"),
-#line 22082
-        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 22083
-        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 22084
-        .gender = TRAINER_GENDER_MALE,
-#line 22085
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22086
-        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22087
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22089
-            .species = SPECIES_VOLBEAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22091
-            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 22090
-            .lvl = 25,
-            .ball = POKEBALL_COUNT,
-#line 22092
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22094
-            .species = SPECIES_ILLUMISE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22096
-            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 22095
-            .lvl = 25,
-            .ball = POKEBALL_COUNT,
-#line 22097
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22099
-    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_2] =
-    {
-#line 22100
-        .trainerName = _("KIRA & DAN"),
-#line 22101
-        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 22102
-        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 22103
-        .gender = TRAINER_GENDER_MALE,
-#line 22104
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22105
-        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22106
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22108
-            .species = SPECIES_VOLBEAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22110
-            .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
-#line 22109
-            .lvl = 30,
-            .ball = POKEBALL_COUNT,
-#line 22111
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22113
-            .species = SPECIES_ILLUMISE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22115
-            .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
-#line 22114
-            .lvl = 30,
-            .ball = POKEBALL_COUNT,
-#line 22116
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22118
-    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_3] =
-    {
-#line 22119
-        .trainerName = _("KIRA & DAN"),
-#line 22120
-        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 22121
-        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 22122
-        .gender = TRAINER_GENDER_MALE,
-#line 22123
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22124
-        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22125
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22127
-            .species = SPECIES_VOLBEAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22129
-            .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
-#line 22128
-            .lvl = 33,
-            .ball = POKEBALL_COUNT,
-#line 22130
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22132
-            .species = SPECIES_ILLUMISE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22134
-            .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
-#line 22133
-            .lvl = 33,
-            .ball = POKEBALL_COUNT,
-#line 22135
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22137
-    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_4] =
-    {
-#line 22138
-        .trainerName = _("KIRA & DAN"),
-#line 22139
-        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 22140
-        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 22141
-        .gender = TRAINER_GENDER_MALE,
-#line 22142
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22143
-        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22144
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22146
-            .species = SPECIES_VOLBEAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22148
-            .iv = TRAINER_PARTY_IVS(3, 3, 3, 3, 3, 3),
-#line 22147
-            .lvl = 36,
-            .ball = POKEBALL_COUNT,
-#line 22149
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22151
-            .species = SPECIES_ILLUMISE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22153
-            .iv = TRAINER_PARTY_IVS(3, 3, 3, 3, 3, 3),
-#line 22152
-            .lvl = 36,
-            .ball = POKEBALL_COUNT,
-#line 22154
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22156
-    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_5] =
-    {
-#line 22157
-        .trainerName = _("KIRA & DAN"),
-#line 22158
-        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 22159
-        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 22160
-        .gender = TRAINER_GENDER_MALE,
-#line 22161
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22162
-        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22163
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 2,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22165
-            .species = SPECIES_VOLBEAT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22167
-            .iv = TRAINER_PARTY_IVS(4, 4, 4, 4, 4, 4),
-#line 22166
-            .lvl = 39,
-            .ball = POKEBALL_COUNT,
-#line 22168
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-            {
-#line 22170
-            .species = SPECIES_ILLUMISE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22172
-            .iv = TRAINER_PARTY_IVS(4, 4, 4, 4, 4, 4),
-#line 22171
-            .lvl = 39,
-            .ball = POKEBALL_COUNT,
-#line 22173
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22175
-    [DIFFICULTY_NORMAL][TRAINER_JOHANNA] =
-    {
-#line 22176
-        .trainerName = _("JOHANNA"),
-#line 22177
-        .trainerClass = TRAINER_CLASS_BEAUTY,
-#line 22178
-        .trainerPic = TRAINER_PIC_BEAUTY,
-#line 22179
-        .gender = TRAINER_GENDER_FEMALE,
-#line 22180
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 22181
-        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22182
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 1,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 22184
-            .species = SPECIES_GOLDEEN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22186
-            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 22185
-            .lvl = 13,
-            .ball = POKEBALL_COUNT,
-#line 22187
-            .nature = NATURE_HARDY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            },
-        },
-    },
-#line 22189
-    [DIFFICULTY_NORMAL][TRAINER_GERALD] =
-    {
-#line 22190
-        .trainerName = _("GERALD"),
-#line 22191
-        .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 22192
-        .trainerPic = TRAINER_PIC_COOLTRAINER_M,
-#line 22193
-        .gender = TRAINER_GENDER_MALE,
-#line 22194
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 22195
-        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22196
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55320,59 +54983,394 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22198
-            .species = SPECIES_COALOSSAL,
+#line 22070
+            .species = SPECIES_FLORGES,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22198
-            .heldItem = ITEM_AIR_BALLOON,
-#line 22201
+#line 22070
+            .heldItem = ITEM_PERSIM_BERRY,
+#line 22073
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22200
-            .ability = ABILITY_FLASH_FIRE,
-#line 22199
-            .lvl = 43,
+#line 22072
+            .ability = ABILITY_SYMBIOSIS,
+#line 22071
+            .lvl = 63,
             .ball = POKEBALL_COUNT,
-#line 22202
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22203
-                MOVE_LAVA_PLUME,
-                MOVE_EARTH_POWER,
-                MOVE_SOLARBEAM,
-                MOVE_POWER_GEM,
-            },
-            },
-            {
-#line 22208
-            .species = SPECIES_CHANDELURE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22208
-            .heldItem = ITEM_FOCUS_SASH,
-#line 22211
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22210
-            .ability = ABILITY_FLASH_FIRE,
-#line 22209
-            .lvl = 43,
-            .ball = POKEBALL_COUNT,
-#line 22212
+#line 22074
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22213
-                MOVE_LAVA_PLUME,
-                MOVE_SHADOW_BALL,
-                MOVE_SOLARBEAM,
-                MOVE_PSYCHIC,
+#line 22075
+                MOVE_MOONBLAST,
+                MOVE_MYSTICAL_FIRE,
+                MOVE_RAGE_POWDER,
+                MOVE_CALM_MIND,
             },
             },
             {
+#line 22080
+            .species = SPECIES_HAWLUCHA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22080
+            .heldItem = ITEM_BERSERK_GENE,
+#line 22083
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22082
+            .ability = ABILITY_UNBURDEN,
+#line 22081
+            .lvl = 63,
+            .ball = POKEBALL_COUNT,
+#line 22084
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22085
+                MOVE_ACROBATICS,
+                MOVE_SKY_UPPERCUT,
+                MOVE_ROCK_SLIDE,
+                MOVE_ICE_PUNCH,
+            },
+            },
+            {
+#line 22090
+            .species = SPECIES_FLAMIGO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22090
+            .heldItem = ITEM_FOCUS_SASH,
+#line 22093
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22092
+            .ability = ABILITY_COSTAR,
+#line 22091
+            .lvl = 63,
+            .ball = POKEBALL_COUNT,
+#line 22094
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22095
+                MOVE_TRIPLE_KICK,
+                MOVE_TRIPLE_AXEL,
+                MOVE_SKY_ATTACK,
+                MOVE_ROCK_SLIDE,
+            },
+            },
+        },
+    },
+#line 22100
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_1] =
+    {
+#line 22101
+        .trainerName = _("KIRA & DAN"),
+#line 22102
+        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
+#line 22103
+        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
+#line 22104
+        .gender = TRAINER_GENDER_MALE,
+#line 22105
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
+#line 22106
+        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
+#line 22107
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22109
+            .species = SPECIES_VOLBEAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22111
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 22110
+            .lvl = 25,
+            .ball = POKEBALL_COUNT,
+#line 22112
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 22114
+            .species = SPECIES_ILLUMISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22116
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 22115
+            .lvl = 25,
+            .ball = POKEBALL_COUNT,
+#line 22117
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22119
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_2] =
+    {
+#line 22120
+        .trainerName = _("KIRA & DAN"),
+#line 22121
+        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
+#line 22122
+        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
+#line 22123
+        .gender = TRAINER_GENDER_MALE,
+#line 22124
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
+#line 22125
+        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
+#line 22126
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22128
+            .species = SPECIES_VOLBEAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22130
+            .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
+#line 22129
+            .lvl = 30,
+            .ball = POKEBALL_COUNT,
+#line 22131
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 22133
+            .species = SPECIES_ILLUMISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22135
+            .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
+#line 22134
+            .lvl = 30,
+            .ball = POKEBALL_COUNT,
+#line 22136
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22138
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_3] =
+    {
+#line 22139
+        .trainerName = _("KIRA & DAN"),
+#line 22140
+        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
+#line 22141
+        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
+#line 22142
+        .gender = TRAINER_GENDER_MALE,
+#line 22143
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
+#line 22144
+        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
+#line 22145
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22147
+            .species = SPECIES_VOLBEAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22149
+            .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
+#line 22148
+            .lvl = 33,
+            .ball = POKEBALL_COUNT,
+#line 22150
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 22152
+            .species = SPECIES_ILLUMISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22154
+            .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
+#line 22153
+            .lvl = 33,
+            .ball = POKEBALL_COUNT,
+#line 22155
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22157
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_4] =
+    {
+#line 22158
+        .trainerName = _("KIRA & DAN"),
+#line 22159
+        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
+#line 22160
+        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
+#line 22161
+        .gender = TRAINER_GENDER_MALE,
+#line 22162
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
+#line 22163
+        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
+#line 22164
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22166
+            .species = SPECIES_VOLBEAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22168
+            .iv = TRAINER_PARTY_IVS(3, 3, 3, 3, 3, 3),
+#line 22167
+            .lvl = 36,
+            .ball = POKEBALL_COUNT,
+#line 22169
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 22171
+            .species = SPECIES_ILLUMISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22173
+            .iv = TRAINER_PARTY_IVS(3, 3, 3, 3, 3, 3),
+#line 22172
+            .lvl = 36,
+            .ball = POKEBALL_COUNT,
+#line 22174
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22176
+    [DIFFICULTY_NORMAL][TRAINER_KIRA_AND_DAN_5] =
+    {
+#line 22177
+        .trainerName = _("KIRA & DAN"),
+#line 22178
+        .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
+#line 22179
+        .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
+#line 22180
+        .gender = TRAINER_GENDER_MALE,
+#line 22181
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
+#line 22182
+        .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
+#line 22183
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 2,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22185
+            .species = SPECIES_VOLBEAT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22187
+            .iv = TRAINER_PARTY_IVS(4, 4, 4, 4, 4, 4),
+#line 22186
+            .lvl = 39,
+            .ball = POKEBALL_COUNT,
+#line 22188
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+            {
+#line 22190
+            .species = SPECIES_ILLUMISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22192
+            .iv = TRAINER_PARTY_IVS(4, 4, 4, 4, 4, 4),
+#line 22191
+            .lvl = 39,
+            .ball = POKEBALL_COUNT,
+#line 22193
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22195
+    [DIFFICULTY_NORMAL][TRAINER_JOHANNA] =
+    {
+#line 22196
+        .trainerName = _("JOHANNA"),
+#line 22197
+        .trainerClass = TRAINER_CLASS_BEAUTY,
+#line 22198
+        .trainerPic = TRAINER_PIC_BEAUTY,
+#line 22199
+        .gender = TRAINER_GENDER_FEMALE,
+#line 22200
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
+#line 22201
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 22202
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 1,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 22204
+            .species = SPECIES_GOLDEEN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22206
+            .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
+#line 22205
+            .lvl = 13,
+            .ball = POKEBALL_COUNT,
+#line 22207
+            .nature = NATURE_HARDY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            },
+        },
+    },
+#line 22209
+    [DIFFICULTY_NORMAL][TRAINER_GERALD] =
+    {
+#line 22210
+        .trainerName = _("GERALD"),
+#line 22211
+        .trainerClass = TRAINER_CLASS_COOLTRAINER,
+#line 22212
+        .trainerPic = TRAINER_PIC_COOLTRAINER_M,
+#line 22213
+        .gender = TRAINER_GENDER_MALE,
+#line 22214
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
+#line 22215
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 22216
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
 #line 22218
-            .species = SPECIES_HEATMOR,
+            .species = SPECIES_COALOSSAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 22218
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_AIR_BALLOON,
 #line 22221
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22220
@@ -55381,10 +55379,58 @@
             .lvl = 43,
             .ball = POKEBALL_COUNT,
 #line 22222
-            .nature = NATURE_TIMID,
+            .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22223
+                MOVE_LAVA_PLUME,
+                MOVE_EARTH_POWER,
+                MOVE_SOLARBEAM,
+                MOVE_POWER_GEM,
+            },
+            },
+            {
+#line 22228
+            .species = SPECIES_CHANDELURE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22228
+            .heldItem = ITEM_FOCUS_SASH,
+#line 22231
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22230
+            .ability = ABILITY_FLASH_FIRE,
+#line 22229
+            .lvl = 43,
+            .ball = POKEBALL_COUNT,
+#line 22232
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22233
+                MOVE_LAVA_PLUME,
+                MOVE_SHADOW_BALL,
+                MOVE_SOLARBEAM,
+                MOVE_PSYCHIC,
+            },
+            },
+            {
+#line 22238
+            .species = SPECIES_HEATMOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22238
+            .heldItem = ITEM_LEFTOVERS,
+#line 22241
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22240
+            .ability = ABILITY_FLASH_FIRE,
+#line 22239
+            .lvl = 43,
+            .ball = POKEBALL_COUNT,
+#line 22242
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22243
                 MOVE_LAVA_PLUME,
                 MOVE_SCORCHING_SANDS,
                 MOVE_SOLARBEAM,
@@ -55393,22 +55439,22 @@
             },
         },
     },
-#line 22228
+#line 22248
     [DIFFICULTY_NORMAL][TRAINER_VIVIAN] =
     {
-#line 22229
+#line 22249
         .trainerName = _("VIVIAN"),
-#line 22230
+#line 22250
         .trainerClass = TRAINER_CLASS_BATTLE_GIRL,
-#line 22231
+#line 22251
         .trainerPic = TRAINER_PIC_BATTLE_GIRL,
-#line 22232
+#line 22252
         .gender = TRAINER_GENDER_FEMALE,
-#line 22233
+#line 22253
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 22234
+#line 22254
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22235
+#line 22255
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55416,59 +55462,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22237
+#line 22257
             .species = SPECIES_MINUN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22237
+#line 22257
             .heldItem = ITEM_FOCUS_SASH,
-#line 22240
-            .iv = TRAINER_PARTY_IVS(30, 31, 30, 31, 31, 31),
-#line 22239
-            .ability = ABILITY_MINUS,
-#line 22238
-            .lvl = 34,
-            .ball = POKEBALL_COUNT,
-#line 22241
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22242
-                MOVE_THUNDERBOLT,
-                MOVE_ALLURING_VOICE,
-                MOVE_HIDDEN_POWER,
-                MOVE_SIGNAL_BEAM,
-            },
-            },
-            {
-#line 22247
-            .species = SPECIES_KLINKLANG,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22247
-            .heldItem = ITEM_LIFE_ORB,
-#line 22250
-            .iv = TRAINER_PARTY_IVS(30, 31, 30, 31, 31, 31),
-#line 22249
-            .ability = ABILITY_MINUS,
-#line 22248
-            .lvl = 34,
-            .ball = POKEBALL_COUNT,
-#line 22251
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22252
-                MOVE_THUNDERBOLT,
-                MOVE_FLASH_CANNON,
-                MOVE_HIDDEN_POWER,
-                MOVE_POWER_GEM,
-            },
-            },
-            {
-#line 22257
-            .species = SPECIES_MANECTRIC,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22257
-            .heldItem = ITEM_AIR_BALLOON,
 #line 22260
             .iv = TRAINER_PARTY_IVS(30, 31, 30, 31, 31, 31),
 #line 22259
@@ -55482,6 +55480,54 @@
             .moves = {
 #line 22262
                 MOVE_THUNDERBOLT,
+                MOVE_ALLURING_VOICE,
+                MOVE_HIDDEN_POWER,
+                MOVE_SIGNAL_BEAM,
+            },
+            },
+            {
+#line 22267
+            .species = SPECIES_KLINKLANG,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22267
+            .heldItem = ITEM_LIFE_ORB,
+#line 22270
+            .iv = TRAINER_PARTY_IVS(30, 31, 30, 31, 31, 31),
+#line 22269
+            .ability = ABILITY_MINUS,
+#line 22268
+            .lvl = 34,
+            .ball = POKEBALL_COUNT,
+#line 22271
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22272
+                MOVE_THUNDERBOLT,
+                MOVE_FLASH_CANNON,
+                MOVE_HIDDEN_POWER,
+                MOVE_POWER_GEM,
+            },
+            },
+            {
+#line 22277
+            .species = SPECIES_MANECTRIC,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22277
+            .heldItem = ITEM_AIR_BALLOON,
+#line 22280
+            .iv = TRAINER_PARTY_IVS(30, 31, 30, 31, 31, 31),
+#line 22279
+            .ability = ABILITY_MINUS,
+#line 22278
+            .lvl = 34,
+            .ball = POKEBALL_COUNT,
+#line 22281
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22282
+                MOVE_THUNDERBOLT,
                 MOVE_FLAMETHROWER,
                 MOVE_HIDDEN_POWER,
                 MOVE_SIGNAL_BEAM,
@@ -55489,22 +55535,22 @@
             },
         },
     },
-#line 22267
+#line 22287
     [DIFFICULTY_NORMAL][TRAINER_DANIELLE] =
     {
-#line 22268
+#line 22288
         .trainerName = _("DANIELLE"),
-#line 22269
+#line 22289
         .trainerClass = TRAINER_CLASS_BATTLE_GIRL,
-#line 22270
+#line 22290
         .trainerPic = TRAINER_PIC_BATTLE_GIRL,
-#line 22271
+#line 22291
         .gender = TRAINER_GENDER_FEMALE,
-#line 22272
+#line 22292
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 22273
+#line 22293
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22274
+#line 22294
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55512,23 +55558,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22276
+#line 22296
             .species = SPECIES_RAPIDASH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22276
+#line 22296
             .heldItem = ITEM_SCOPE_LENS,
-#line 22279
+#line 22299
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22278
+#line 22298
             .ability = ABILITY_FLAME_BODY,
-#line 22277
+#line 22297
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 22280
+#line 22300
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22281
+#line 22301
                 MOVE_BLAZE_KICK,
                 MOVE_DRILL_RUN,
                 MOVE_WILD_CHARGE,
@@ -55536,23 +55582,23 @@
             },
             },
             {
-#line 22286
+#line 22306
             .species = SPECIES_TROPIUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22286
+#line 22306
             .heldItem = ITEM_WISE_GLASSES,
-#line 22289
+#line 22309
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22288
+#line 22308
             .ability = ABILITY_CHLOROPHYLL,
-#line 22287
+#line 22307
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 22290
+#line 22310
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22291
+#line 22311
                 MOVE_SOLAR_BEAM,
                 MOVE_AIR_SLASH,
                 MOVE_EARTH_POWER,
@@ -55560,23 +55606,23 @@
             },
             },
             {
-#line 22296
+#line 22316
             .species = SPECIES_EXEGGUTOR_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22296
+#line 22316
             .heldItem = ITEM_SITRUS_BERRY,
-#line 22299
+#line 22319
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22298
+#line 22318
             .ability = ABILITY_HARVEST,
-#line 22297
+#line 22317
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 22300
+#line 22320
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22301
+#line 22321
                 MOVE_SOLAR_BEAM,
                 MOVE_DRAGON_PULSE,
                 MOVE_FLAMETHROWER,
@@ -55584,23 +55630,23 @@
             },
             },
             {
-#line 22306
+#line 22326
             .species = SPECIES_GOLEM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22306
+#line 22326
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 22309
+#line 22329
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22308
+#line 22328
             .ability = ABILITY_STURDY,
-#line 22307
+#line 22327
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 22310
+#line 22330
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22311
+#line 22331
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_FIRE_PUNCH,
@@ -55608,23 +55654,23 @@
             },
             },
             {
-#line 22316
+#line 22336
             .species = SPECIES_FLAREON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22316
+#line 22336
             .heldItem = ITEM_TOXIC_ORB,
-#line 22319
+#line 22339
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22318
+#line 22338
             .ability = ABILITY_GUTS,
-#line 22317
+#line 22337
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 22320
+#line 22340
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22321
+#line 22341
                 MOVE_FLARE_BLITZ,
                 MOVE_SOLAR_BLADE,
                 MOVE_FACADE,
@@ -55633,22 +55679,22 @@
             },
         },
     },
-#line 22326
+#line 22346
     [DIFFICULTY_NORMAL][TRAINER_HIDEO] =
     {
-#line 22327
+#line 22347
         .trainerName = _("Kiwi"),
-#line 22328
+#line 22348
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-#line 22329
+#line 22349
         .trainerPic = TRAINER_PIC_NINJA_BOY,
-#line 22330
+#line 22350
         .gender = TRAINER_GENDER_MALE,
-#line 22331
+#line 22351
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 22332
+#line 22352
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22333
+#line 22353
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55656,23 +55702,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22335
+#line 22355
             .species = SPECIES_DRIFBLIM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22335
+#line 22355
             .heldItem = ITEM_ELECTRIC_SEED,
-#line 22338
+#line 22358
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22337
+#line 22357
             .ability = ABILITY_UNBURDEN,
-#line 22336
+#line 22356
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22339
+#line 22359
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22340
+#line 22360
                 MOVE_SHADOW_BALL,
                 MOVE_HURRICANE,
                 MOVE_WEATHER_BALL,
@@ -55680,23 +55726,23 @@
             },
             },
             {
-#line 22345
+#line 22365
             .species = SPECIES_ORANGURU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22345
+#line 22365
             .heldItem = ITEM_LEFTOVERS,
-#line 22348
+#line 22368
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22347
+#line 22367
             .ability = ABILITY_INNER_FOCUS,
-#line 22346
+#line 22366
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22349
+#line 22369
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22350
+#line 22370
                 MOVE_CALM_MIND,
                 MOVE_PSYSHOCK,
                 MOVE_THUNDER,
@@ -55704,23 +55750,23 @@
             },
             },
             {
-#line 22355
+#line 22375
             .species = SPECIES_SIMIPOUR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22355
+#line 22375
             .heldItem = ITEM_WACAN_BERRY,
-#line 22358
+#line 22378
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22357
+#line 22377
             .ability = ABILITY_TORRENT,
-#line 22356
+#line 22376
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22359
+#line 22379
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22360
+#line 22380
                 MOVE_WAVE_CRASH,
                 MOVE_ICE_PUNCH,
                 MOVE_THUNDERPUNCH,
@@ -55728,23 +55774,23 @@
             },
             },
             {
-#line 22365
+#line 22385
             .species = SPECIES_WIGGLYTUFF,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22365
+#line 22385
             .heldItem = ITEM_THROAT_SPRAY,
-#line 22368
+#line 22388
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22367
+#line 22387
             .ability = ABILITY_CUTE_CHARM,
-#line 22366
+#line 22386
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22369
+#line 22389
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22370
+#line 22390
                 MOVE_HYPER_VOICE,
                 MOVE_ALLURING_VOICE,
                 MOVE_PSYCHIC_NOISE,
@@ -55753,22 +55799,22 @@
             },
         },
     },
-#line 22375
+#line 22395
     [DIFFICULTY_NORMAL][TRAINER_KEIGO] =
     {
-#line 22376
+#line 22396
         .trainerName = _("Keigo"),
-#line 22377
+#line 22397
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-#line 22378
+#line 22398
         .trainerPic = TRAINER_PIC_NINJA_BOY,
-#line 22379
+#line 22399
         .gender = TRAINER_GENDER_MALE,
-#line 22380
+#line 22400
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 22381
+#line 22401
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 22382
+#line 22402
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55776,23 +55822,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22384
+#line 22404
             .species = SPECIES_MUK_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22384
+#line 22404
             .heldItem = ITEM_AIR_BALLOON,
-#line 22387
+#line 22407
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22386
+#line 22406
             .ability = ABILITY_POWER_OF_ALCHEMY,
-#line 22385
+#line 22405
             .lvl = 60,
             .ball = POKEBALL_COUNT,
-#line 22388
+#line 22408
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22389
+#line 22409
                 MOVE_CRUNCH,
                 MOVE_POISON_JAB,
                 MOVE_SEED_BOMB,
@@ -55800,44 +55846,44 @@
             },
             },
             {
-#line 22394
+#line 22414
             .species = SPECIES_SHEDINJA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22394
+#line 22414
             .heldItem = ITEM_STICKY_BARB,
-#line 22397
+#line 22417
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22396
+#line 22416
             .ability = ABILITY_WONDER_GUARD,
-#line 22395
+#line 22415
             .lvl = 60,
             .ball = POKEBALL_COUNT,
-#line 22398
+#line 22418
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22399
+#line 22419
                 MOVE_FINAL_GAMBIT,
             },
             },
             {
-#line 22401
+#line 22421
             .species = SPECIES_PASSIMIAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22401
+#line 22421
             .heldItem = ITEM_LEFTOVERS,
-#line 22404
+#line 22424
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22403
+#line 22423
             .ability = ABILITY_RECEIVER,
-#line 22402
+#line 22422
             .lvl = 60,
             .ball = POKEBALL_COUNT,
-#line 22405
+#line 22425
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22406
+#line 22426
                 MOVE_COACHING,
                 MOVE_DRAIN_PUNCH,
                 MOVE_DARKEST_LARIAT,
@@ -55846,22 +55892,22 @@
             },
         },
     },
-#line 22411
+#line 22431
     [DIFFICULTY_NORMAL][TRAINER_RILEY] =
     {
-#line 22412
+#line 22432
         .trainerName = _("RILEY"),
-#line 22413
+#line 22433
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-#line 22414
+#line 22434
         .trainerPic = TRAINER_PIC_NINJA_BOY,
-#line 22415
+#line 22435
         .gender = TRAINER_GENDER_MALE,
-#line 22416
+#line 22436
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 22417
+#line 22437
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22418
+#line 22438
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55869,23 +55915,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22420
+#line 22440
             .species = SPECIES_SHEDINJA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22420
+#line 22440
             .heldItem = ITEM_FOCUS_SASH,
-#line 22423
+#line 22443
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22422
+#line 22442
             .ability = ABILITY_WONDER_GUARD,
-#line 22421
+#line 22441
             .lvl = 64,
             .ball = POKEBALL_COUNT,
-#line 22424
+#line 22444
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22425
+#line 22445
                 MOVE_PIN_MISSILE,
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_MAGIC_COAT,
@@ -55894,22 +55940,22 @@
             },
         },
     },
-#line 22430
+#line 22450
     [DIFFICULTY_NORMAL][TRAINER_FLINT] =
     {
-#line 22431
+#line 22451
         .trainerName = _("FLINT"),
-#line 22432
+#line 22452
         .trainerClass = TRAINER_CLASS_CAMPER,
-#line 22433
+#line 22453
         .trainerPic = TRAINER_PIC_CAMPER,
-#line 22434
+#line 22454
         .gender = TRAINER_GENDER_MALE,
-#line 22435
+#line 22455
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22436
+#line 22456
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22437
+#line 22457
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -55917,63 +55963,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22439
+#line 22459
             .species = SPECIES_VOLCARONA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22439
+#line 22459
             .heldItem = ITEM_CHARTI_BERRY,
-#line 22442
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22441
-            .ability = ABILITY_FLAME_BODY,
-#line 22440
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 22443
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22444
-                MOVE_FIERY_DANCE,
-                MOVE_QUIVER_DANCE,
-                MOVE_BUG_BUZZ,
-                MOVE_ENERGY_BALL,
-            },
-            },
-            {
-#line 22449
-            .species = SPECIES_LILLIGANT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22449
-            .heldItem = ITEM_LEFTOVERS,
-#line 22452
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22451
-            .ability = ABILITY_OWN_TEMPO,
-#line 22450
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 22453
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22454
-                MOVE_PETAL_DANCE,
-                MOVE_QUIVER_DANCE,
-                MOVE_POLLEN_PUFF,
-                MOVE_GIGA_DRAIN,
-            },
-            },
-            {
-#line 22459
-            .species = SPECIES_ORICORIO_SENSU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22459
-            .heldItem = ITEM_CUSTAP_BERRY,
 #line 22462
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22461
-            .ability = ABILITY_DANCER,
+            .ability = ABILITY_FLAME_BODY,
 #line 22460
             .lvl = 59,
             .ball = POKEBALL_COUNT,
@@ -55982,6 +55980,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22464
+                MOVE_FIERY_DANCE,
+                MOVE_QUIVER_DANCE,
+                MOVE_BUG_BUZZ,
+                MOVE_ENERGY_BALL,
+            },
+            },
+            {
+#line 22469
+            .species = SPECIES_LILLIGANT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22469
+            .heldItem = ITEM_LEFTOVERS,
+#line 22472
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22471
+            .ability = ABILITY_OWN_TEMPO,
+#line 22470
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 22473
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22474
+                MOVE_PETAL_DANCE,
+                MOVE_QUIVER_DANCE,
+                MOVE_POLLEN_PUFF,
+                MOVE_GIGA_DRAIN,
+            },
+            },
+            {
+#line 22479
+            .species = SPECIES_ORICORIO_SENSU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22479
+            .heldItem = ITEM_CUSTAP_BERRY,
+#line 22482
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22481
+            .ability = ABILITY_DANCER,
+#line 22480
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 22483
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22484
                 MOVE_REVELATION_DANCE,
                 MOVE_AIR_SLASH,
                 MOVE_QUIVER_DANCE,
@@ -55990,22 +56036,22 @@
             },
         },
     },
-#line 22469
+#line 22489
     [DIFFICULTY_NORMAL][TRAINER_ASHLEY] =
     {
-#line 22470
+#line 22490
         .trainerName = _("ASHLEY"),
-#line 22471
+#line 22491
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 22472
+#line 22492
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 22473
+#line 22493
         .gender = TRAINER_GENDER_FEMALE,
-#line 22474
+#line 22494
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 22475
+#line 22495
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22476
+#line 22496
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56013,23 +56059,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22478
+#line 22498
             .species = SPECIES_TALONFLAME,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22478
+#line 22498
             .heldItem = ITEM_FOCUS_SASH,
-#line 22481
+#line 22501
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22480
+#line 22500
             .ability = ABILITY_GALE_WINGS,
-#line 22479
+#line 22499
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22482
+#line 22502
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22483
+#line 22503
                 MOVE_TAILWIND,
                 MOVE_SKY_ATTACK,
                 MOVE_FLARE_BLITZ,
@@ -56037,63 +56083,15 @@
             },
             },
             {
-#line 22488
+#line 22508
             .species = SPECIES_FLAMIGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22488
+#line 22508
             .heldItem = ITEM_SALAC_BERRY,
-#line 22491
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22490
-            .ability = ABILITY_SCRAPPY,
-#line 22489
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 22492
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22493
-                MOVE_SKY_ATTACK,
-                MOVE_TRIPLE_KICK,
-                MOVE_SWORDS_DANCE,
-                MOVE_SUBSTITUTE,
-            },
-            },
-            {
-#line 22498
-            .species = SPECIES_CRAMORANT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22498
-            .heldItem = ITEM_WACAN_BERRY,
-#line 22501
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22500
-            .ability = ABILITY_GULP_MISSILE,
-#line 22499
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 22502
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22503
-                MOVE_SURF,
-                MOVE_ICE_BEAM,
-                MOVE_HURRICANE,
-                MOVE_SUBSTITUTE,
-            },
-            },
-            {
-#line 22508
-            .species = SPECIES_MINIOR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22508
-            .heldItem = ITEM_WHITE_HERB,
 #line 22511
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22510
-            .ability = ABILITY_SHIELDS_DOWN,
+            .ability = ABILITY_SCRAPPY,
 #line 22509
             .lvl = 59,
             .ball = POKEBALL_COUNT,
@@ -56102,6 +56100,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22513
+                MOVE_SKY_ATTACK,
+                MOVE_TRIPLE_KICK,
+                MOVE_SWORDS_DANCE,
+                MOVE_SUBSTITUTE,
+            },
+            },
+            {
+#line 22518
+            .species = SPECIES_CRAMORANT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22518
+            .heldItem = ITEM_WACAN_BERRY,
+#line 22521
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22520
+            .ability = ABILITY_GULP_MISSILE,
+#line 22519
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 22522
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22523
+                MOVE_SURF,
+                MOVE_ICE_BEAM,
+                MOVE_HURRICANE,
+                MOVE_SUBSTITUTE,
+            },
+            },
+            {
+#line 22528
+            .species = SPECIES_MINIOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22528
+            .heldItem = ITEM_WHITE_HERB,
+#line 22531
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22530
+            .ability = ABILITY_SHIELDS_DOWN,
+#line 22529
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 22532
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22533
                 MOVE_SHELL_SMASH,
                 MOVE_ROCK_SLIDE,
                 MOVE_ACROBATICS,
@@ -56109,23 +56155,23 @@
             },
             },
             {
-#line 22518
+#line 22538
             .species = SPECIES_CORVIKNIGHT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22518
+#line 22538
             .heldItem = ITEM_LEFTOVERS,
-#line 22521
+#line 22541
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22520
+#line 22540
             .ability = ABILITY_MIRROR_ARMOR,
-#line 22519
+#line 22539
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 22522
+#line 22542
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22523
+#line 22543
                 MOVE_IRON_DEFENSE,
                 MOVE_BODY_PRESS,
                 MOVE_DRILL_PECK,
@@ -56134,22 +56180,22 @@
             },
         },
     },
-#line 22528
+#line 22548
     [DIFFICULTY_NORMAL][TRAINER_WALLY_MAUVILLE] =
     {
-#line 22529
+#line 22549
         .trainerName = _("WALLY"),
-#line 22530
+#line 22550
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22531
+#line 22551
         .trainerPic = TRAINER_PIC_WALLY,
-#line 22532
+#line 22552
         .gender = TRAINER_GENDER_MALE,
-#line 22533
+#line 22553
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22534
+#line 22554
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22535
+#line 22555
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56157,23 +56203,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22537
+#line 22557
             .species = SPECIES_MAGNEZONE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22537
+#line 22557
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 22540
+#line 22560
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22539
+#line 22559
             .ability = ABILITY_STURDY,
-#line 22538
+#line 22558
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 22541
+#line 22561
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22542
+#line 22562
                 MOVE_DISCHARGE,
                 MOVE_FLASH_CANNON,
                 MOVE_TRI_ATTACK,
@@ -56181,23 +56227,23 @@
             },
             },
             {
-#line 22547
+#line 22567
             .species = SPECIES_SCYTHER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22547
+#line 22567
             .heldItem = ITEM_FOCUS_SASH,
-#line 22550
+#line 22570
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22549
+#line 22569
             .ability = ABILITY_TECHNICIAN,
-#line 22548
+#line 22568
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 22551
+#line 22571
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22552
+#line 22572
                 MOVE_BUG_BITE,
                 MOVE_AQUA_CUTTER,
                 MOVE_TRAILBLAZE,
@@ -56205,63 +56251,15 @@
             },
             },
             {
-#line 22557
+#line 22577
             .species = SPECIES_ROSERADE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22557
+#line 22577
             .heldItem = ITEM_WISE_GLASSES,
-#line 22560
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22559
-            .ability = ABILITY_POISON_POINT,
-#line 22558
-            .lvl = 35,
-            .ball = POKEBALL_COUNT,
-#line 22561
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22562
-                MOVE_ENERGY_BALL,
-                MOVE_SLUDGE_BOMB,
-                MOVE_SHADOW_BALL,
-                MOVE_DAZZLING_GLEAM,
-            },
-            },
-            {
-#line 22567
-            .species = SPECIES_SHARPEDO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22567
-            .heldItem = ITEM_LIFE_ORB,
-#line 22570
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22569
-            .ability = ABILITY_SPEED_BOOST,
-#line 22568
-            .lvl = 35,
-            .ball = POKEBALL_COUNT,
-#line 22571
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22572
-                MOVE_CRUNCH,
-                MOVE_LIQUIDATION,
-                MOVE_ICE_FANG,
-                MOVE_PSYCHIC_FANGS,
-            },
-            },
-            {
-#line 22577
-            .species = SPECIES_NINETALES,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22577
-            .heldItem = ITEM_LEFTOVERS,
 #line 22580
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22579
-            .ability = ABILITY_FLAME_BODY,
+            .ability = ABILITY_POISON_POINT,
 #line 22578
             .lvl = 35,
             .ball = POKEBALL_COUNT,
@@ -56270,6 +56268,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22582
+                MOVE_ENERGY_BALL,
+                MOVE_SLUDGE_BOMB,
+                MOVE_SHADOW_BALL,
+                MOVE_DAZZLING_GLEAM,
+            },
+            },
+            {
+#line 22587
+            .species = SPECIES_SHARPEDO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22587
+            .heldItem = ITEM_LIFE_ORB,
+#line 22590
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22589
+            .ability = ABILITY_SPEED_BOOST,
+#line 22588
+            .lvl = 35,
+            .ball = POKEBALL_COUNT,
+#line 22591
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22592
+                MOVE_CRUNCH,
+                MOVE_LIQUIDATION,
+                MOVE_ICE_FANG,
+                MOVE_PSYCHIC_FANGS,
+            },
+            },
+            {
+#line 22597
+            .species = SPECIES_NINETALES,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22597
+            .heldItem = ITEM_LEFTOVERS,
+#line 22600
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22599
+            .ability = ABILITY_FLAME_BODY,
+#line 22598
+            .lvl = 35,
+            .ball = POKEBALL_COUNT,
+#line 22601
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22602
                 MOVE_FLAMETHROWER,
                 MOVE_ENERGY_BALL,
                 MOVE_SCORCHING_SANDS,
@@ -56277,23 +56323,23 @@
             },
             },
             {
-#line 22587
+#line 22607
             .species = SPECIES_GALLADE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22587
+#line 22607
             .heldItem = ITEM_MUSCLE_BAND,
-#line 22590
+#line 22610
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22589
+#line 22609
             .ability = ABILITY_STEADFAST,
-#line 22588
+#line 22608
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 22591
+#line 22611
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22592
+#line 22612
                 MOVE_PSYCHO_CUT,
                 MOVE_ROCK_SLIDE,
                 MOVE_SACRED_SWORD,
@@ -56302,22 +56348,22 @@
             },
         },
     },
-#line 22597
+#line 22617
     [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_2] =
     {
-#line 22598
+#line 22618
         .trainerName = _("WALLY"),
-#line 22599
+#line 22619
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22600
+#line 22620
         .trainerPic = TRAINER_PIC_WALLY,
-#line 22601
+#line 22621
         .gender = TRAINER_GENDER_MALE,
-#line 22602
+#line 22622
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22603
+#line 22623
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22604
+#line 22624
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56325,19 +56371,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22606
+#line 22626
             .species = SPECIES_ALTARIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22608
+#line 22628
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22607
+#line 22627
             .lvl = 47,
             .ball = POKEBALL_COUNT,
-#line 22609
+#line 22629
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22610
+#line 22630
                 MOVE_AERIAL_ACE,
                 MOVE_SAFEGUARD,
                 MOVE_DRAGON_BREATH,
@@ -56345,19 +56391,19 @@
             },
             },
             {
-#line 22615
+#line 22635
             .species = SPECIES_DELCATTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22617
+#line 22637
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22616
+#line 22636
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 22618
+#line 22638
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22619
+#line 22639
                 MOVE_SING,
                 MOVE_ASSIST,
                 MOVE_CHARM,
@@ -56365,19 +56411,19 @@
             },
             },
             {
-#line 22624
+#line 22644
             .species = SPECIES_ROSELIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22626
+#line 22646
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22625
+#line 22645
             .lvl = 47,
             .ball = POKEBALL_COUNT,
-#line 22627
+#line 22647
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22628
+#line 22648
                 MOVE_MAGICAL_LEAF,
                 MOVE_LEECH_SEED,
                 MOVE_GIGA_DRAIN,
@@ -56385,19 +56431,19 @@
             },
             },
             {
-#line 22633
+#line 22653
             .species = SPECIES_MAGNETON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22635
+#line 22655
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22634
+#line 22654
             .lvl = 44,
             .ball = POKEBALL_COUNT,
-#line 22636
+#line 22656
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22637
+#line 22657
                 MOVE_SUPERSONIC,
                 MOVE_THUNDERBOLT,
                 MOVE_TRI_ATTACK,
@@ -56405,19 +56451,19 @@
             },
             },
             {
-#line 22642
+#line 22662
             .species = SPECIES_GARDEVOIR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22644
+#line 22664
             .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
-#line 22643
+#line 22663
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 22645
+#line 22665
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22646
+#line 22666
                 MOVE_DOUBLE_TEAM,
                 MOVE_CALM_MIND,
                 MOVE_PSYCHIC,
@@ -56426,22 +56472,22 @@
             },
         },
     },
-#line 22651
+#line 22671
     [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_3] =
     {
-#line 22652
+#line 22672
         .trainerName = _("WALLY"),
-#line 22653
+#line 22673
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22654
+#line 22674
         .trainerPic = TRAINER_PIC_WALLY,
-#line 22655
+#line 22675
         .gender = TRAINER_GENDER_MALE,
-#line 22656
+#line 22676
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22657
+#line 22677
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22658
+#line 22678
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56449,19 +56495,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22660
+#line 22680
             .species = SPECIES_ALTARIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22662
+#line 22682
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22661
+#line 22681
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 22663
+#line 22683
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22664
+#line 22684
                 MOVE_AERIAL_ACE,
                 MOVE_SAFEGUARD,
                 MOVE_DRAGON_BREATH,
@@ -56469,19 +56515,19 @@
             },
             },
             {
-#line 22669
+#line 22689
             .species = SPECIES_DELCATTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22671
+#line 22691
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22670
+#line 22690
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 22672
+#line 22692
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22673
+#line 22693
                 MOVE_SING,
                 MOVE_ASSIST,
                 MOVE_CHARM,
@@ -56489,19 +56535,19 @@
             },
             },
             {
-#line 22678
+#line 22698
             .species = SPECIES_ROSELIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22680
+#line 22700
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22679
+#line 22699
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 22681
+#line 22701
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22682
+#line 22702
                 MOVE_MAGICAL_LEAF,
                 MOVE_LEECH_SEED,
                 MOVE_GIGA_DRAIN,
@@ -56509,19 +56555,19 @@
             },
             },
             {
-#line 22687
+#line 22707
             .species = SPECIES_MAGNETON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22689
+#line 22709
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22688
+#line 22708
             .lvl = 47,
             .ball = POKEBALL_COUNT,
-#line 22690
+#line 22710
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22691
+#line 22711
                 MOVE_SUPERSONIC,
                 MOVE_THUNDERBOLT,
                 MOVE_TRI_ATTACK,
@@ -56529,19 +56575,19 @@
             },
             },
             {
-#line 22696
+#line 22716
             .species = SPECIES_GARDEVOIR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22698
+#line 22718
             .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
-#line 22697
+#line 22717
             .lvl = 51,
             .ball = POKEBALL_COUNT,
-#line 22699
+#line 22719
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22700
+#line 22720
                 MOVE_DOUBLE_TEAM,
                 MOVE_CALM_MIND,
                 MOVE_PSYCHIC,
@@ -56550,22 +56596,22 @@
             },
         },
     },
-#line 22705
+#line 22725
     [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_4] =
     {
-#line 22706
+#line 22726
         .trainerName = _("WALLY"),
-#line 22707
+#line 22727
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22708
+#line 22728
         .trainerPic = TRAINER_PIC_WALLY,
-#line 22709
+#line 22729
         .gender = TRAINER_GENDER_MALE,
-#line 22710
+#line 22730
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22711
+#line 22731
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22712
+#line 22732
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56573,19 +56619,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22714
+#line 22734
             .species = SPECIES_ALTARIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22716
+#line 22736
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22715
+#line 22735
             .lvl = 53,
             .ball = POKEBALL_COUNT,
-#line 22717
+#line 22737
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22718
+#line 22738
                 MOVE_AERIAL_ACE,
                 MOVE_SAFEGUARD,
                 MOVE_DRAGON_BREATH,
@@ -56593,19 +56639,19 @@
             },
             },
             {
-#line 22723
+#line 22743
             .species = SPECIES_DELCATTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22725
+#line 22745
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22724
+#line 22744
             .lvl = 52,
             .ball = POKEBALL_COUNT,
-#line 22726
+#line 22746
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22727
+#line 22747
                 MOVE_SING,
                 MOVE_ASSIST,
                 MOVE_CHARM,
@@ -56613,19 +56659,19 @@
             },
             },
             {
-#line 22732
+#line 22752
             .species = SPECIES_ROSELIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22734
+#line 22754
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22733
+#line 22753
             .lvl = 53,
             .ball = POKEBALL_COUNT,
-#line 22735
+#line 22755
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22736
+#line 22756
                 MOVE_MAGICAL_LEAF,
                 MOVE_LEECH_SEED,
                 MOVE_GIGA_DRAIN,
@@ -56633,19 +56679,19 @@
             },
             },
             {
-#line 22741
+#line 22761
             .species = SPECIES_MAGNETON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22743
+#line 22763
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22742
+#line 22762
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 22744
+#line 22764
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22745
+#line 22765
                 MOVE_SUPERSONIC,
                 MOVE_THUNDERBOLT,
                 MOVE_TRI_ATTACK,
@@ -56653,19 +56699,19 @@
             },
             },
             {
-#line 22750
+#line 22770
             .species = SPECIES_GARDEVOIR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22752
+#line 22772
             .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
-#line 22751
+#line 22771
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 22753
+#line 22773
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22754
+#line 22774
                 MOVE_DOUBLE_TEAM,
                 MOVE_CALM_MIND,
                 MOVE_PSYCHIC,
@@ -56674,22 +56720,22 @@
             },
         },
     },
-#line 22759
+#line 22779
     [DIFFICULTY_NORMAL][TRAINER_WALLY_VR_5] =
     {
-#line 22760
+#line 22780
         .trainerName = _("WALLY"),
-#line 22761
+#line 22781
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22762
+#line 22782
         .trainerPic = TRAINER_PIC_WALLY,
-#line 22763
+#line 22783
         .gender = TRAINER_GENDER_MALE,
-#line 22764
+#line 22784
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22765
+#line 22785
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22766
+#line 22786
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56697,19 +56743,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22768
+#line 22788
             .species = SPECIES_ALTARIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22770
+#line 22790
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22769
+#line 22789
             .lvl = 56,
             .ball = POKEBALL_COUNT,
-#line 22771
+#line 22791
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22772
+#line 22792
                 MOVE_AERIAL_ACE,
                 MOVE_SAFEGUARD,
                 MOVE_DRAGON_BREATH,
@@ -56717,19 +56763,19 @@
             },
             },
             {
-#line 22777
+#line 22797
             .species = SPECIES_DELCATTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22779
+#line 22799
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22778
+#line 22798
             .lvl = 55,
             .ball = POKEBALL_COUNT,
-#line 22780
+#line 22800
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22781
+#line 22801
                 MOVE_SING,
                 MOVE_ASSIST,
                 MOVE_CHARM,
@@ -56737,19 +56783,19 @@
             },
             },
             {
-#line 22786
+#line 22806
             .species = SPECIES_ROSELIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22788
+#line 22808
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22787
+#line 22807
             .lvl = 56,
             .ball = POKEBALL_COUNT,
-#line 22789
+#line 22809
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22790
+#line 22810
                 MOVE_MAGICAL_LEAF,
                 MOVE_LEECH_SEED,
                 MOVE_GIGA_DRAIN,
@@ -56757,19 +56803,19 @@
             },
             },
             {
-#line 22795
+#line 22815
             .species = SPECIES_MAGNETON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22797
+#line 22817
             .iv = TRAINER_PARTY_IVS(18, 18, 18, 18, 18, 18),
-#line 22796
+#line 22816
             .lvl = 53,
             .ball = POKEBALL_COUNT,
-#line 22798
+#line 22818
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22799
+#line 22819
                 MOVE_SUPERSONIC,
                 MOVE_THUNDERBOLT,
                 MOVE_TRI_ATTACK,
@@ -56777,19 +56823,19 @@
             },
             },
             {
-#line 22804
+#line 22824
             .species = SPECIES_GARDEVOIR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22806
+#line 22826
             .iv = TRAINER_PARTY_IVS(30, 30, 30, 30, 30, 30),
-#line 22805
+#line 22825
             .lvl = 57,
             .ball = POKEBALL_COUNT,
-#line 22807
+#line 22827
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22808
+#line 22828
                 MOVE_DOUBLE_TEAM,
                 MOVE_CALM_MIND,
                 MOVE_PSYCHIC,
@@ -56798,22 +56844,22 @@
             },
         },
     },
-#line 22813
+#line 22833
     [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_MUDKIP] =
     {
-#line 22814
+#line 22834
         .trainerName = _("BRENDAN"),
-#line 22815
+#line 22835
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22816
+#line 22836
         .trainerPic = TRAINER_PIC_BRENDAN,
-#line 22817
+#line 22837
         .gender = TRAINER_GENDER_MALE,
-#line 22818
+#line 22838
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22819
+#line 22839
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22820
+#line 22840
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56821,63 +56867,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22822
+#line 22842
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22822
+#line 22842
             .heldItem = ITEM_FOCUS_SASH,
-#line 22825
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22824
-            .ability = ABILITY_SHARPNESS,
-#line 22823
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22826
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22827
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 22832
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22832
-            .heldItem = ITEM_RED_CARD,
-#line 22835
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22834
-            .ability = ABILITY_DISGUISE,
-#line 22833
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22836
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22837
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 22842
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22842
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 22845
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22844
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 22843
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -56886,6 +56884,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22847
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
+            },
+            },
+            {
+#line 22852
+            .species = SPECIES_MIMIKYU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22852
+            .heldItem = ITEM_RED_CARD,
+#line 22855
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22854
+            .ability = ABILITY_DISGUISE,
+#line 22853
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 22856
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22857
+                MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 22862
+            .species = SPECIES_DRAGONITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22862
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 22865
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22864
+            .ability = ABILITY_MULTISCALE,
+#line 22863
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 22866
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22867
                 MOVE_DUAL_WINGBEAT,
                 MOVE_EARTHQUAKE,
                 MOVE_DRAGON_RUSH,
@@ -56893,23 +56939,23 @@
             },
             },
             {
-#line 22852
+#line 22872
             .species = SPECIES_QUAQUAVAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22852
+#line 22872
             .heldItem = ITEM_SITRUS_BERRY,
-#line 22855
+#line 22875
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22854
+#line 22874
             .ability = ABILITY_MOXIE,
-#line 22853
+#line 22873
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 22856
+#line 22876
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22857
+#line 22877
                 MOVE_AQUA_STEP,
                 MOVE_TRIPLE_AXEL,
                 MOVE_CLOSE_COMBAT,
@@ -56917,23 +56963,23 @@
             },
             },
             {
-#line 22862
+#line 22882
             .species = SPECIES_EMBOAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22862
+#line 22882
             .heldItem = ITEM_LEFTOVERS,
-#line 22865
+#line 22885
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22864
+#line 22884
             .ability = ABILITY_RECKLESS,
-#line 22863
+#line 22883
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 22866
+#line 22886
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22867
+#line 22887
                 MOVE_FLARE_BLITZ,
                 MOVE_SUBMISSION,
                 MOVE_BULK_UP,
@@ -56941,23 +56987,23 @@
             },
             },
             {
-#line 22872
+#line 22892
             .species = SPECIES_SCEPTILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22872
+#line 22892
             .heldItem = ITEM_SCEPTILITE,
-#line 22875
+#line 22895
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22874
+#line 22894
             .ability = ABILITY_OVERGROW,
-#line 22873
+#line 22893
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 22876
+#line 22896
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22877
+#line 22897
                 MOVE_ENERGY_BALL,
                 MOVE_EARTH_POWER,
                 MOVE_FOCUS_BLAST,
@@ -56966,22 +57012,22 @@
             },
         },
     },
-#line 22882
+#line 22902
     [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_TREECKO] =
     {
-#line 22883
+#line 22903
         .trainerName = _("BRENDAN"),
-#line 22884
+#line 22904
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22885
+#line 22905
         .trainerPic = TRAINER_PIC_BRENDAN,
-#line 22886
+#line 22906
         .gender = TRAINER_GENDER_MALE,
-#line 22887
+#line 22907
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22888
+#line 22908
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22889
+#line 22909
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -56989,63 +57035,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22891
+#line 22911
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22891
+#line 22911
             .heldItem = ITEM_FOCUS_SASH,
-#line 22894
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22893
-            .ability = ABILITY_SHARPNESS,
-#line 22892
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22895
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22896
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 22901
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22901
-            .heldItem = ITEM_RED_CARD,
-#line 22904
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22903
-            .ability = ABILITY_DISGUISE,
-#line 22902
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22905
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22906
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 22911
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22911
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 22914
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22913
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 22912
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57054,46 +57052,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22916
-                MOVE_DUAL_WINGBEAT,
-                MOVE_EARTHQUAKE,
-                MOVE_DRAGON_RUSH,
-                MOVE_DRAGON_DANCE,
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
             },
             },
             {
 #line 22921
-            .species = SPECIES_MEOWSCARADA,
+            .species = SPECIES_MIMIKYU,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 22921
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_RED_CARD,
 #line 22924
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22923
-            .ability = ABILITY_PROTEAN,
+            .ability = ABILITY_DISGUISE,
 #line 22922
             .lvl = 66,
             .ball = POKEBALL_COUNT,
 #line 22925
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22926
-                MOVE_FLOWER_TRICK,
-                MOVE_TRIPLE_AXEL,
-                MOVE_KNOCK_OFF,
                 MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
             },
             },
             {
 #line 22931
-            .species = SPECIES_SAMUROTT,
+            .species = SPECIES_DRAGONITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 22931
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 22934
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22933
-            .ability = ABILITY_TORRENT,
+            .ability = ABILITY_MULTISCALE,
 #line 22932
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57102,6 +57100,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22936
+                MOVE_DUAL_WINGBEAT,
+                MOVE_EARTHQUAKE,
+                MOVE_DRAGON_RUSH,
+                MOVE_DRAGON_DANCE,
+            },
+            },
+            {
+#line 22941
+            .species = SPECIES_MEOWSCARADA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22941
+            .heldItem = ITEM_LIFE_ORB,
+#line 22944
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22943
+            .ability = ABILITY_PROTEAN,
+#line 22942
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 22945
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22946
+                MOVE_FLOWER_TRICK,
+                MOVE_TRIPLE_AXEL,
+                MOVE_KNOCK_OFF,
+                MOVE_PLAY_ROUGH,
+            },
+            },
+            {
+#line 22951
+            .species = SPECIES_SAMUROTT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22951
+            .heldItem = ITEM_LEFTOVERS,
+#line 22954
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22953
+            .ability = ABILITY_TORRENT,
+#line 22952
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 22955
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22956
                 MOVE_WAVE_CRASH,
                 MOVE_ICE_SPINNER,
                 MOVE_DRILL_RUN,
@@ -57109,23 +57155,23 @@
             },
             },
             {
-#line 22941
+#line 22961
             .species = SPECIES_BLAZIKEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22941
+#line 22961
             .heldItem = ITEM_BLAZIKENITE,
-#line 22944
+#line 22964
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22943
+#line 22963
             .ability = ABILITY_SPEED_BOOST,
-#line 22942
+#line 22962
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 22945
+#line 22965
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22946
+#line 22966
                 MOVE_FLARE_BLITZ,
                 MOVE_CLOSE_COMBAT,
                 MOVE_THUNDER_PUNCH,
@@ -57134,22 +57180,22 @@
             },
         },
     },
-#line 22951
+#line 22971
     [DIFFICULTY_NORMAL][TRAINER_BRENDAN_LILYCOVE_TORCHIC] =
     {
-#line 22952
+#line 22972
         .trainerName = _("BRENDAN"),
-#line 22953
+#line 22973
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 22954
+#line 22974
         .trainerPic = TRAINER_PIC_BRENDAN,
-#line 22955
+#line 22975
         .gender = TRAINER_GENDER_MALE,
-#line 22956
+#line 22976
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 22957
+#line 22977
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 22958
+#line 22978
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57157,63 +57203,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 22960
+#line 22980
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22960
+#line 22980
             .heldItem = ITEM_FOCUS_SASH,
-#line 22963
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22962
-            .ability = ABILITY_SHARPNESS,
-#line 22961
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22964
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22965
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 22970
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22970
-            .heldItem = ITEM_RED_CARD,
-#line 22973
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22972
-            .ability = ABILITY_DISGUISE,
-#line 22971
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 22974
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 22975
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 22980
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22980
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 22983
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 22982
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 22981
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57222,6 +57220,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 22985
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
+            },
+            },
+            {
+#line 22990
+            .species = SPECIES_MIMIKYU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 22990
+            .heldItem = ITEM_RED_CARD,
+#line 22993
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 22992
+            .ability = ABILITY_DISGUISE,
+#line 22991
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 22994
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 22995
+                MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 23000
+            .species = SPECIES_DRAGONITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23000
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 23003
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23002
+            .ability = ABILITY_MULTISCALE,
+#line 23001
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23004
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23005
                 MOVE_DUAL_WINGBEAT,
                 MOVE_EARTHQUAKE,
                 MOVE_DRAGON_RUSH,
@@ -57229,23 +57275,23 @@
             },
             },
             {
-#line 22990
+#line 23010
             .species = SPECIES_SKELEDIRGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 22990
+#line 23010
             .heldItem = ITEM_THROAT_SPRAY,
-#line 22993
+#line 23013
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 22992
+#line 23012
             .ability = ABILITY_SIMPLE,
-#line 22991
+#line 23011
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 22994
+#line 23014
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 22995
+#line 23015
                 MOVE_TORCH_SONG,
                 MOVE_SHADOW_BALL,
                 MOVE_EARTH_POWER,
@@ -57253,23 +57299,23 @@
             },
             },
             {
-#line 23000
+#line 23020
             .species = SPECIES_SERPERIOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23000
+#line 23020
             .heldItem = ITEM_LEFTOVERS,
-#line 23003
+#line 23023
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23002
+#line 23022
             .ability = ABILITY_CONTRARY,
-#line 23001
+#line 23021
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23004
+#line 23024
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23005
+#line 23025
                 MOVE_LEAF_STORM,
                 MOVE_DRACO_METEOR,
                 MOVE_MIRROR_COAT,
@@ -57277,23 +57323,23 @@
             },
             },
             {
-#line 23010
+#line 23030
             .species = SPECIES_SWAMPERT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23010
+#line 23030
             .heldItem = ITEM_SWAMPERTITE,
-#line 23013
+#line 23033
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23012
+#line 23032
             .ability = ABILITY_SWIFT_SWIM,
-#line 23011
+#line 23031
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23014
+#line 23034
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23015
+#line 23035
                 MOVE_JET_PUNCH,
                 MOVE_HEADLONG_RUSH,
                 MOVE_STONE_EDGE,
@@ -57302,22 +57348,22 @@
             },
         },
     },
-#line 23020
+#line 23040
     [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_MUDKIP] =
     {
-#line 23021
+#line 23041
         .trainerName = _("MAY"),
-#line 23022
+#line 23042
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 23023
+#line 23043
         .trainerPic = TRAINER_PIC_MAY,
-#line 23024
+#line 23044
         .gender = TRAINER_GENDER_FEMALE,
-#line 23025
+#line 23045
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 23026
+#line 23046
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23027
+#line 23047
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57325,63 +57371,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23029
+#line 23049
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23029
+#line 23049
             .heldItem = ITEM_FOCUS_SASH,
-#line 23032
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23031
-            .ability = ABILITY_SHARPNESS,
-#line 23030
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23033
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23034
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 23039
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23039
-            .heldItem = ITEM_RED_CARD,
-#line 23042
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23041
-            .ability = ABILITY_DISGUISE,
-#line 23040
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23043
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23044
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 23049
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23049
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 23052
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23051
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 23050
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57390,6 +57388,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23054
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
+            },
+            },
+            {
+#line 23059
+            .species = SPECIES_MIMIKYU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23059
+            .heldItem = ITEM_RED_CARD,
+#line 23062
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23061
+            .ability = ABILITY_DISGUISE,
+#line 23060
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23063
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23064
+                MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 23069
+            .species = SPECIES_DRAGONITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23069
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 23072
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23071
+            .ability = ABILITY_MULTISCALE,
+#line 23070
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23073
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23074
                 MOVE_DUAL_WINGBEAT,
                 MOVE_EARTHQUAKE,
                 MOVE_DRAGON_RUSH,
@@ -57397,23 +57443,23 @@
             },
             },
             {
-#line 23059
+#line 23079
             .species = SPECIES_QUAQUAVAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23059
+#line 23079
             .heldItem = ITEM_SITRUS_BERRY,
-#line 23062
+#line 23082
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23061
+#line 23081
             .ability = ABILITY_MOXIE,
-#line 23060
+#line 23080
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23063
+#line 23083
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23064
+#line 23084
                 MOVE_AQUA_STEP,
                 MOVE_TRIPLE_AXEL,
                 MOVE_CLOSE_COMBAT,
@@ -57421,23 +57467,23 @@
             },
             },
             {
-#line 23069
+#line 23089
             .species = SPECIES_EMBOAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23069
+#line 23089
             .heldItem = ITEM_LEFTOVERS,
-#line 23072
+#line 23092
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23071
+#line 23091
             .ability = ABILITY_RECKLESS,
-#line 23070
+#line 23090
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23073
+#line 23093
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23074
+#line 23094
                 MOVE_FLARE_BLITZ,
                 MOVE_SUBMISSION,
                 MOVE_BULK_UP,
@@ -57445,23 +57491,23 @@
             },
             },
             {
-#line 23079
+#line 23099
             .species = SPECIES_SCEPTILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23079
+#line 23099
             .heldItem = ITEM_SCEPTILITE,
-#line 23082
+#line 23102
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23081
+#line 23101
             .ability = ABILITY_OVERGROW,
-#line 23080
+#line 23100
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23083
+#line 23103
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23084
+#line 23104
                 MOVE_ENERGY_BALL,
                 MOVE_EARTH_POWER,
                 MOVE_FOCUS_BLAST,
@@ -57470,22 +57516,22 @@
             },
         },
     },
-#line 23089
+#line 23109
     [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_TREECKO] =
     {
-#line 23090
+#line 23110
         .trainerName = _("MAY"),
-#line 23091
+#line 23111
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 23092
+#line 23112
         .trainerPic = TRAINER_PIC_MAY,
-#line 23093
+#line 23113
         .gender = TRAINER_GENDER_FEMALE,
-#line 23094
+#line 23114
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 23095
+#line 23115
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23096
+#line 23116
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57493,63 +57539,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23098
+#line 23118
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23098
+#line 23118
             .heldItem = ITEM_FOCUS_SASH,
-#line 23101
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23100
-            .ability = ABILITY_SHARPNESS,
-#line 23099
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23102
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23103
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 23108
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23108
-            .heldItem = ITEM_RED_CARD,
-#line 23111
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23110
-            .ability = ABILITY_DISGUISE,
-#line 23109
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23112
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23113
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 23118
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23118
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 23121
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23120
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 23119
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57558,46 +57556,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23123
-                MOVE_DUAL_WINGBEAT,
-                MOVE_EARTHQUAKE,
-                MOVE_DRAGON_RUSH,
-                MOVE_DRAGON_DANCE,
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
             },
             },
             {
 #line 23128
-            .species = SPECIES_MEOWSCARADA,
+            .species = SPECIES_MIMIKYU,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23128
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_RED_CARD,
 #line 23131
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23130
-            .ability = ABILITY_PROTEAN,
+            .ability = ABILITY_DISGUISE,
 #line 23129
             .lvl = 66,
             .ball = POKEBALL_COUNT,
 #line 23132
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23133
-                MOVE_FLOWER_TRICK,
-                MOVE_TRIPLE_AXEL,
-                MOVE_KNOCK_OFF,
                 MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
             },
             },
             {
 #line 23138
-            .species = SPECIES_SAMUROTT,
+            .species = SPECIES_DRAGONITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23138
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 23141
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23140
-            .ability = ABILITY_TORRENT,
+            .ability = ABILITY_MULTISCALE,
 #line 23139
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57606,6 +57604,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23143
+                MOVE_DUAL_WINGBEAT,
+                MOVE_EARTHQUAKE,
+                MOVE_DRAGON_RUSH,
+                MOVE_DRAGON_DANCE,
+            },
+            },
+            {
+#line 23148
+            .species = SPECIES_MEOWSCARADA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23148
+            .heldItem = ITEM_LIFE_ORB,
+#line 23151
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23150
+            .ability = ABILITY_PROTEAN,
+#line 23149
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23152
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23153
+                MOVE_FLOWER_TRICK,
+                MOVE_TRIPLE_AXEL,
+                MOVE_KNOCK_OFF,
+                MOVE_PLAY_ROUGH,
+            },
+            },
+            {
+#line 23158
+            .species = SPECIES_SAMUROTT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23158
+            .heldItem = ITEM_LEFTOVERS,
+#line 23161
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23160
+            .ability = ABILITY_TORRENT,
+#line 23159
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23162
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23163
                 MOVE_WAVE_CRASH,
                 MOVE_ICE_SPINNER,
                 MOVE_DRILL_RUN,
@@ -57613,23 +57659,23 @@
             },
             },
             {
-#line 23148
+#line 23168
             .species = SPECIES_BLAZIKEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23148
+#line 23168
             .heldItem = ITEM_BLAZIKENITE,
-#line 23151
+#line 23171
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23150
+#line 23170
             .ability = ABILITY_SPEED_BOOST,
-#line 23149
+#line 23169
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23152
+#line 23172
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23153
+#line 23173
                 MOVE_FLARE_BLITZ,
                 MOVE_CLOSE_COMBAT,
                 MOVE_THUNDER_PUNCH,
@@ -57638,22 +57684,22 @@
             },
         },
     },
-#line 23158
+#line 23178
     [DIFFICULTY_NORMAL][TRAINER_MAY_LILYCOVE_TORCHIC] =
     {
-#line 23159
+#line 23179
         .trainerName = _("MAY"),
-#line 23160
+#line 23180
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 23161
+#line 23181
         .trainerPic = TRAINER_PIC_MAY,
-#line 23162
+#line 23182
         .gender = TRAINER_GENDER_FEMALE,
-#line 23163
+#line 23183
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 23164
+#line 23184
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23165
+#line 23185
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57661,63 +57707,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23167
+#line 23187
             .species = SPECIES_KLEAVOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23167
+#line 23187
             .heldItem = ITEM_FOCUS_SASH,
-#line 23170
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23169
-            .ability = ABILITY_SHARPNESS,
-#line 23168
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23171
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23172
-                MOVE_STONE_AXE,
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
-#line 23177
-            .species = SPECIES_MIMIKYU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23177
-            .heldItem = ITEM_RED_CARD,
-#line 23180
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23179
-            .ability = ABILITY_DISGUISE,
-#line 23178
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 23181
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23182
-                MOVE_PLAY_ROUGH,
-                MOVE_SHADOW_CLAW,
-                MOVE_SHADOW_SNEAK,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 23187
-            .species = SPECIES_DRAGONITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23187
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 23190
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23189
-            .ability = ABILITY_MULTISCALE,
+            .ability = ABILITY_SHARPNESS,
 #line 23188
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -57726,6 +57724,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23192
+                MOVE_STONE_AXE,
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_CLOSE_COMBAT,
+            },
+            },
+            {
+#line 23197
+            .species = SPECIES_MIMIKYU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23197
+            .heldItem = ITEM_RED_CARD,
+#line 23200
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23199
+            .ability = ABILITY_DISGUISE,
+#line 23198
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23201
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23202
+                MOVE_PLAY_ROUGH,
+                MOVE_SHADOW_CLAW,
+                MOVE_SHADOW_SNEAK,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 23207
+            .species = SPECIES_DRAGONITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23207
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 23210
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23209
+            .ability = ABILITY_MULTISCALE,
+#line 23208
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 23211
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23212
                 MOVE_DUAL_WINGBEAT,
                 MOVE_EARTHQUAKE,
                 MOVE_DRAGON_RUSH,
@@ -57733,23 +57779,23 @@
             },
             },
             {
-#line 23197
+#line 23217
             .species = SPECIES_SKELEDIRGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23197
+#line 23217
             .heldItem = ITEM_THROAT_SPRAY,
-#line 23200
+#line 23220
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23199
+#line 23219
             .ability = ABILITY_SIMPLE,
-#line 23198
+#line 23218
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23201
+#line 23221
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23202
+#line 23222
                 MOVE_TORCH_SONG,
                 MOVE_SHADOW_BALL,
                 MOVE_EARTH_POWER,
@@ -57757,23 +57803,23 @@
             },
             },
             {
-#line 23207
+#line 23227
             .species = SPECIES_SERPERIOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23207
+#line 23227
             .heldItem = ITEM_LEFTOVERS,
-#line 23210
+#line 23230
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23209
+#line 23229
             .ability = ABILITY_CONTRARY,
-#line 23208
+#line 23228
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23211
+#line 23231
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23212
+#line 23232
                 MOVE_LEAF_STORM,
                 MOVE_DRACO_METEOR,
                 MOVE_MIRROR_COAT,
@@ -57781,23 +57827,23 @@
             },
             },
             {
-#line 23217
+#line 23237
             .species = SPECIES_SWAMPERT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23217
+#line 23237
             .heldItem = ITEM_SWAMPERTITE,
-#line 23220
+#line 23240
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23219
+#line 23239
             .ability = ABILITY_SWIFT_SWIM,
-#line 23218
+#line 23238
             .lvl = 66,
             .ball = POKEBALL_COUNT,
-#line 23221
+#line 23241
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23222
+#line 23242
                 MOVE_JET_PUNCH,
                 MOVE_HEADLONG_RUSH,
                 MOVE_STONE_EDGE,
@@ -57806,22 +57852,22 @@
             },
         },
     },
-#line 23227
+#line 23247
     [DIFFICULTY_NORMAL][TRAINER_JONAH] =
     {
-#line 23228
+#line 23248
         .trainerName = _("JONAH"),
-#line 23229
+#line 23249
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 23230
+#line 23250
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 23231
+#line 23251
         .gender = TRAINER_GENDER_MALE,
-#line 23232
+#line 23252
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 23233
+#line 23253
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23234
+#line 23254
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57829,62 +57875,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23236
+#line 23256
             .species = SPECIES_WAILMER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23238
+#line 23258
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23237
+#line 23257
             .lvl = 30,
             .ball = POKEBALL_COUNT,
-#line 23239
+#line 23259
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23241
+#line 23261
             .species = SPECIES_TENTACOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23243
+#line 23263
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23242
+#line 23262
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 23244
+#line 23264
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23246
+#line 23266
             .species = SPECIES_SHARPEDO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23248
+#line 23268
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23247
+#line 23267
             .lvl = 32,
             .ball = POKEBALL_COUNT,
-#line 23249
+#line 23269
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23251
+#line 23271
     [DIFFICULTY_NORMAL][TRAINER_HENRY] =
     {
-#line 23252
+#line 23272
         .trainerName = _("HENRY"),
-#line 23253
+#line 23273
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 23254
+#line 23274
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 23255
+#line 23275
         .gender = TRAINER_GENDER_MALE,
-#line 23256
+#line 23276
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 23257
+#line 23277
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23258
+#line 23278
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57892,49 +57938,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23260
+#line 23280
             .species = SPECIES_CARVANHA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23262
+#line 23282
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23261
+#line 23281
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 23263
+#line 23283
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23265
+#line 23285
             .species = SPECIES_TENTACRUEL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23267
+#line 23287
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23266
+#line 23286
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23268
+#line 23288
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23270
+#line 23290
     [DIFFICULTY_NORMAL][TRAINER_ROGER] =
     {
-#line 23271
+#line 23291
         .trainerName = _("ROGER"),
-#line 23272
+#line 23292
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 23273
+#line 23293
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 23274
+#line 23294
         .gender = TRAINER_GENDER_MALE,
-#line 23275
+#line 23295
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 23276
+#line 23296
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23277
+#line 23297
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -57942,62 +57988,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23279
+#line 23299
             .species = SPECIES_MAGIKARP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23281
+#line 23301
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23280
+#line 23300
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 23282
+#line 23302
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23284
+#line 23304
             .species = SPECIES_MAGIKARP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23286
+#line 23306
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23285
+#line 23305
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 23287
+#line 23307
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23289
+#line 23309
             .species = SPECIES_GYARADOS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23291
+#line 23311
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23290
+#line 23310
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 23292
+#line 23312
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23294
+#line 23314
     [DIFFICULTY_NORMAL][TRAINER_ALEXA] =
     {
-#line 23295
+#line 23315
         .trainerName = _("ALEXA"),
-#line 23296
+#line 23316
         .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 23297
+#line 23317
         .trainerPic = TRAINER_PIC_COOLTRAINER_F,
-#line 23298
+#line 23318
         .gender = TRAINER_GENDER_FEMALE,
-#line 23299
+#line 23319
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 23300
+#line 23320
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23301
+#line 23321
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58005,49 +58051,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23303
+#line 23323
             .species = SPECIES_GLOOM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23305
+#line 23325
             .iv = TRAINER_PARTY_IVS(12, 12, 12, 12, 12, 12),
-#line 23304
+#line 23324
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23306
+#line 23326
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23308
+#line 23328
             .species = SPECIES_AZUMARILL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23310
+#line 23330
             .iv = TRAINER_PARTY_IVS(12, 12, 12, 12, 12, 12),
-#line 23309
+#line 23329
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23311
+#line 23331
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23313
+#line 23333
     [DIFFICULTY_NORMAL][TRAINER_RUBEN] =
     {
-#line 23314
+#line 23334
         .trainerName = _("RUBEN"),
-#line 23315
+#line 23335
         .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 23316
+#line 23336
         .trainerPic = TRAINER_PIC_COOLTRAINER_M,
-#line 23317
+#line 23337
         .gender = TRAINER_GENDER_MALE,
-#line 23318
+#line 23338
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 23319
+#line 23339
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23320
+#line 23340
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58055,49 +58101,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23322
+#line 23342
             .species = SPECIES_SHIFTRY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23324
+#line 23344
             .iv = TRAINER_PARTY_IVS(12, 12, 12, 12, 12, 12),
-#line 23323
+#line 23343
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23325
+#line 23345
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23327
+#line 23347
             .species = SPECIES_NOSEPASS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23329
+#line 23349
             .iv = TRAINER_PARTY_IVS(12, 12, 12, 12, 12, 12),
-#line 23328
+#line 23348
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23330
+#line 23350
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23332
+#line 23352
     [DIFFICULTY_NORMAL][TRAINER_KOJI_1] =
     {
-#line 23333
+#line 23353
         .trainerName = _("KOJI"),
-#line 23334
+#line 23354
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
-#line 23335
+#line 23355
         .trainerPic = TRAINER_PIC_BLACK_BELT,
-#line 23336
+#line 23356
         .gender = TRAINER_GENDER_MALE,
-#line 23337
+#line 23357
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23338
+#line 23358
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23339
+#line 23359
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58105,36 +58151,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23341
+#line 23361
             .species = SPECIES_MACHOKE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23343
+#line 23363
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23342
+#line 23362
             .lvl = 34,
             .ball = POKEBALL_COUNT,
-#line 23344
+#line 23364
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23346
+#line 23366
     [DIFFICULTY_NORMAL][TRAINER_WAYNE] =
     {
-#line 23347
+#line 23367
         .trainerName = _("WAYNE"),
-#line 23348
+#line 23368
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 23349
+#line 23369
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 23350
+#line 23370
         .gender = TRAINER_GENDER_MALE,
-#line 23351
+#line 23371
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 23352
+#line 23372
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23353
+#line 23373
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58142,62 +58188,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23355
+#line 23375
             .species = SPECIES_TENTACOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23357
+#line 23377
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23356
+#line 23376
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 23358
+#line 23378
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23360
+#line 23380
             .species = SPECIES_TENTACOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23362
+#line 23382
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23361
+#line 23381
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 23363
+#line 23383
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23365
+#line 23385
             .species = SPECIES_WAILMER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23367
+#line 23387
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23366
+#line 23386
             .lvl = 36,
             .ball = POKEBALL_COUNT,
-#line 23368
+#line 23388
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23370
+#line 23390
     [DIFFICULTY_NORMAL][TRAINER_AIDAN] =
     {
-#line 23371
+#line 23391
         .trainerName = _("AIDAN"),
-#line 23372
+#line 23392
         .trainerClass = TRAINER_CLASS_BIRD_KEEPER,
-#line 23373
+#line 23393
         .trainerPic = TRAINER_PIC_BIRD_KEEPER,
-#line 23374
+#line 23394
         .gender = TRAINER_GENDER_MALE,
-#line 23375
+#line 23395
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 23376
+#line 23396
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23377
+#line 23397
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58205,49 +58251,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23379
+#line 23399
             .species = SPECIES_SWELLOW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23381
+#line 23401
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23380
+#line 23400
             .lvl = 32,
             .ball = POKEBALL_COUNT,
-#line 23382
+#line 23402
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 23384
+#line 23404
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23386
+#line 23406
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23385
+#line 23405
             .lvl = 32,
             .ball = POKEBALL_COUNT,
-#line 23387
+#line 23407
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 23389
+#line 23409
     [DIFFICULTY_NORMAL][TRAINER_REED] =
     {
-#line 23390
+#line 23410
         .trainerName = _("REED"),
-#line 23391
+#line 23411
         .trainerClass = TRAINER_CLASS_SWIMMER_M,
-#line 23392
+#line 23412
         .trainerPic = TRAINER_PIC_SWIMMER_M,
-#line 23393
+#line 23413
         .gender = TRAINER_GENDER_MALE,
-#line 23394
+#line 23414
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 23395
+#line 23415
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23396
+#line 23416
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58255,63 +58301,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23398
+#line 23418
             .species = SPECIES_GLALIE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23398
+#line 23418
             .heldItem = ITEM_FOCUS_SASH,
-#line 23401
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23400
-            .ability = ABILITY_INNER_FOCUS,
-#line 23399
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23402
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23403
-                MOVE_ICE_BEAM,
-                MOVE_WEATHER_BALL,
-                MOVE_SPIKES,
-                MOVE_EXPLOSION,
-            },
-            },
-            {
-#line 23408
-            .species = SPECIES_VENUSAUR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23408
-            .heldItem = ITEM_WEAKNESS_POLICY,
-#line 23411
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23410
-            .ability = ABILITY_CHLOROPHYLL,
-#line 23409
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23412
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23413
-                MOVE_EARTH_POWER,
-                MOVE_WEATHER_BALL,
-                MOVE_SOLARBEAM,
-                MOVE_SLUDGE_BOMB,
-            },
-            },
-            {
-#line 23418
-            .species = SPECIES_MANTINE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23418
-            .heldItem = ITEM_WACAN_BERRY,
 #line 23421
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23420
-            .ability = ABILITY_SWIFT_SWIM,
+            .ability = ABILITY_INNER_FOCUS,
 #line 23419
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -58320,22 +58318,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23423
-                MOVE_EARTH_POWER,
-                MOVE_WEATHER_BALL,
-                MOVE_HURRICANE,
                 MOVE_ICE_BEAM,
+                MOVE_WEATHER_BALL,
+                MOVE_SPIKES,
+                MOVE_EXPLOSION,
             },
             },
             {
 #line 23428
-            .species = SPECIES_GOODRA,
+            .species = SPECIES_VENUSAUR,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23428
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 23431
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23430
-            .ability = ABILITY_HYDRATION,
+            .ability = ABILITY_CHLOROPHYLL,
 #line 23429
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -58346,20 +58344,20 @@
 #line 23433
                 MOVE_EARTH_POWER,
                 MOVE_WEATHER_BALL,
-                MOVE_DRAGON_PULSE,
-                MOVE_ICE_BEAM,
+                MOVE_SOLARBEAM,
+                MOVE_SLUDGE_BOMB,
             },
             },
             {
 #line 23438
-            .species = SPECIES_TENTACRUEL,
+            .species = SPECIES_MANTINE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23438
-            .heldItem = ITEM_BLACK_SLUDGE,
+            .heldItem = ITEM_WACAN_BERRY,
 #line 23441
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23440
-            .ability = ABILITY_RAIN_DISH,
+            .ability = ABILITY_SWIFT_SWIM,
 #line 23439
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -58368,6 +58366,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23443
+                MOVE_EARTH_POWER,
+                MOVE_WEATHER_BALL,
+                MOVE_HURRICANE,
+                MOVE_ICE_BEAM,
+            },
+            },
+            {
+#line 23448
+            .species = SPECIES_GOODRA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23448
+            .heldItem = ITEM_LIFE_ORB,
+#line 23451
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23450
+            .ability = ABILITY_HYDRATION,
+#line 23449
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23452
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23453
+                MOVE_EARTH_POWER,
+                MOVE_WEATHER_BALL,
+                MOVE_DRAGON_PULSE,
+                MOVE_ICE_BEAM,
+            },
+            },
+            {
+#line 23458
+            .species = SPECIES_TENTACRUEL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23458
+            .heldItem = ITEM_BLACK_SLUDGE,
+#line 23461
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23460
+            .ability = ABILITY_RAIN_DISH,
+#line 23459
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23462
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23463
                 MOVE_SCALD,
                 MOVE_WEATHER_BALL,
                 MOVE_SLUDGE_BOMB,
@@ -58376,22 +58422,22 @@
             },
         },
     },
-#line 23448
+#line 23468
     [DIFFICULTY_NORMAL][TRAINER_TISHA] =
     {
-#line 23449
+#line 23469
         .trainerName = _("TISHA"),
-#line 23450
+#line 23470
         .trainerClass = TRAINER_CLASS_SWIMMER_F,
-#line 23451
+#line 23471
         .trainerPic = TRAINER_PIC_SWIMMER_F,
-#line 23452
+#line 23472
         .gender = TRAINER_GENDER_FEMALE,
-#line 23453
+#line 23473
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 23454
+#line 23474
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 23455
+#line 23475
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58399,63 +58445,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23457
+#line 23477
             .species = SPECIES_BRONZONG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23457
+#line 23477
             .heldItem = ITEM_RED_CARD,
-#line 23460
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23459
-            .ability = ABILITY_HEATPROOF,
-#line 23458
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23461
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23462
-                MOVE_FLASH_CANNON,
-                MOVE_WEATHER_BALL,
-                MOVE_STEALTH_ROCK,
-                MOVE_PSYSHOCK,
-            },
-            },
-            {
-#line 23467
-            .species = SPECIES_HELIOLISK,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23467
-            .heldItem = ITEM_SHELL_BELL,
-#line 23470
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23469
-            .ability = ABILITY_SOLAR_POWER,
-#line 23468
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23471
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23472
-                MOVE_THUNDER,
-                MOVE_WEATHER_BALL,
-                MOVE_THUNDERBOLT,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-            {
-#line 23477
-            .species = SPECIES_PRIMARINA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23477
-            .heldItem = ITEM_LIFE_ORB,
 #line 23480
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23479
-            .ability = ABILITY_SWIFT_SWIM,
+            .ability = ABILITY_HEATPROOF,
 #line 23478
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -58464,22 +58462,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23482
-                MOVE_MOONBLAST,
+                MOVE_FLASH_CANNON,
                 MOVE_WEATHER_BALL,
-                MOVE_ICE_BEAM,
-                MOVE_CALM_MIND,
+                MOVE_STEALTH_ROCK,
+                MOVE_PSYSHOCK,
             },
             },
             {
 #line 23487
-            .species = SPECIES_VILEPLUME,
+            .species = SPECIES_HELIOLISK,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23487
-            .heldItem = ITEM_WISE_GLASSES,
+            .heldItem = ITEM_SHELL_BELL,
 #line 23490
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23489
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_SOLAR_POWER,
 #line 23488
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -58488,6 +58486,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23492
+                MOVE_THUNDER,
+                MOVE_WEATHER_BALL,
+                MOVE_THUNDERBOLT,
+                MOVE_FOCUS_BLAST,
+            },
+            },
+            {
+#line 23497
+            .species = SPECIES_PRIMARINA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23497
+            .heldItem = ITEM_LIFE_ORB,
+#line 23500
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23499
+            .ability = ABILITY_SWIFT_SWIM,
+#line 23498
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23501
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23502
+                MOVE_MOONBLAST,
+                MOVE_WEATHER_BALL,
+                MOVE_ICE_BEAM,
+                MOVE_CALM_MIND,
+            },
+            },
+            {
+#line 23507
+            .species = SPECIES_VILEPLUME,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23507
+            .heldItem = ITEM_WISE_GLASSES,
+#line 23510
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23509
+            .ability = ABILITY_CHLOROPHYLL,
+#line 23508
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23511
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23512
                 MOVE_MOONBLAST,
                 MOVE_WEATHER_BALL,
                 MOVE_SLUDGE_BOMB,
@@ -58496,22 +58542,22 @@
             },
         },
     },
-#line 23497
+#line 23517
     [DIFFICULTY_NORMAL][TRAINER_TORI_AND_TIA] =
     {
-#line 23498
+#line 23518
         .trainerName = _("TORI & TIA"),
-#line 23499
+#line 23519
         .trainerClass = TRAINER_CLASS_TWINS,
-#line 23500
+#line 23520
         .trainerPic = TRAINER_PIC_TWINS,
-#line 23501
+#line 23521
         .gender = TRAINER_GENDER_MALE,
-#line 23502
+#line 23522
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_TWINS,
-#line 23503
+#line 23523
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23504
+#line 23524
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58519,63 +58565,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23506
-            .species = SPECIES_TYPHLOSION,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23506
-            .heldItem = ITEM_EXPERT_BELT,
-#line 23509
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23508
-            .ability = ABILITY_BLAZE,
-#line 23507
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 23510
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23511
-                MOVE_FIRE_PLEDGE,
-                MOVE_SHADOW_BALL,
-                MOVE_SCORCHING_SANDS,
-                MOVE_EXTRASENSORY,
-            },
-            },
-            {
-#line 23516
-            .species = SPECIES_EMPOLEON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23516
-            .heldItem = ITEM_LEFTOVERS,
-#line 23519
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23518
-            .ability = ABILITY_COMPETITIVE,
-#line 23517
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 23520
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23521
-                MOVE_WATER_PLEDGE,
-                MOVE_ICE_BEAM,
-                MOVE_FLASH_CANNON,
-                MOVE_ROOST,
-            },
-            },
-            {
 #line 23526
-            .species = SPECIES_DECIDUEYE,
+            .species = SPECIES_TYPHLOSION,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23526
             .heldItem = ITEM_EXPERT_BELT,
 #line 23529
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23528
-            .ability = ABILITY_OVERGROW,
+            .ability = ABILITY_BLAZE,
 #line 23527
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -58584,22 +58582,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23531
-                MOVE_GRASS_PLEDGE,
+                MOVE_FIRE_PLEDGE,
                 MOVE_SHADOW_BALL,
-                MOVE_AIR_SLASH,
-                MOVE_NASTY_PLOT,
+                MOVE_SCORCHING_SANDS,
+                MOVE_EXTRASENSORY,
             },
             },
             {
 #line 23536
-            .species = SPECIES_DELPHOX,
+            .species = SPECIES_EMPOLEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23536
-            .heldItem = ITEM_EXPERT_BELT,
+            .heldItem = ITEM_LEFTOVERS,
 #line 23539
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23538
-            .ability = ABILITY_BLAZE,
+            .ability = ABILITY_COMPETITIVE,
 #line 23537
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -58608,22 +58606,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23541
-                MOVE_FIRE_PLEDGE,
-                MOVE_PSYSHOCK,
-                MOVE_SCORCHING_SANDS,
-                MOVE_NASTY_PLOT,
+                MOVE_WATER_PLEDGE,
+                MOVE_ICE_BEAM,
+                MOVE_FLASH_CANNON,
+                MOVE_ROOST,
             },
             },
             {
 #line 23546
-            .species = SPECIES_SAMUROTT,
+            .species = SPECIES_DECIDUEYE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23546
-            .heldItem = ITEM_WISE_GLASSES,
+            .heldItem = ITEM_EXPERT_BELT,
 #line 23549
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23548
-            .ability = ABILITY_TORRENT,
+            .ability = ABILITY_OVERGROW,
 #line 23547
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -58632,22 +58630,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23551
-                MOVE_WATER_PLEDGE,
-                MOVE_ICE_BEAM,
-                MOVE_VACUUM_WAVE,
-                MOVE_GRASS_KNOT,
+                MOVE_GRASS_PLEDGE,
+                MOVE_SHADOW_BALL,
+                MOVE_AIR_SLASH,
+                MOVE_NASTY_PLOT,
             },
             },
             {
 #line 23556
-            .species = SPECIES_VENUSAUR,
+            .species = SPECIES_DELPHOX,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23556
-            .heldItem = ITEM_WEAKNESS_POLICY,
+            .heldItem = ITEM_EXPERT_BELT,
 #line 23559
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23558
-            .ability = ABILITY_OVERGROW,
+            .ability = ABILITY_BLAZE,
 #line 23557
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -58656,6 +58654,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23561
+                MOVE_FIRE_PLEDGE,
+                MOVE_PSYSHOCK,
+                MOVE_SCORCHING_SANDS,
+                MOVE_NASTY_PLOT,
+            },
+            },
+            {
+#line 23566
+            .species = SPECIES_SAMUROTT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23566
+            .heldItem = ITEM_WISE_GLASSES,
+#line 23569
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23568
+            .ability = ABILITY_TORRENT,
+#line 23567
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 23570
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23571
+                MOVE_WATER_PLEDGE,
+                MOVE_ICE_BEAM,
+                MOVE_VACUUM_WAVE,
+                MOVE_GRASS_KNOT,
+            },
+            },
+            {
+#line 23576
+            .species = SPECIES_VENUSAUR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23576
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 23579
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23578
+            .ability = ABILITY_OVERGROW,
+#line 23577
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 23580
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23581
                 MOVE_GRASS_PLEDGE,
                 MOVE_SLUDGE_BOMB,
                 MOVE_EARTH_POWER,
@@ -58664,22 +58710,22 @@
             },
         },
     },
-#line 23566
+#line 23586
     [DIFFICULTY_NORMAL][TRAINER_KIM_AND_IRIS] =
     {
-#line 23567
+#line 23587
         .trainerName = _("KIM & IRIS"),
-#line 23568
+#line 23588
         .trainerClass = TRAINER_CLASS_SR_AND_JR,
-#line 23569
+#line 23589
         .trainerPic = TRAINER_PIC_SR_AND_JR,
-#line 23570
+#line 23590
         .gender = TRAINER_GENDER_MALE,
-#line 23571
+#line 23591
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_TWINS,
-#line 23572
+#line 23592
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23573
+#line 23593
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58687,63 +58733,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23575
+#line 23595
             .species = SPECIES_SILVALLY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23575
+#line 23595
             .heldItem = ITEM_ICE_MEMORY,
-#line 23578
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23577
-            .ability = ABILITY_RKS_SYSTEM,
-#line 23576
-            .lvl = 76,
-            .ball = POKEBALL_COUNT,
-#line 23579
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23580
-                MOVE_BLIZZARD,
-                MOVE_EARTH_POWER,
-                MOVE_THUNDERBOLT,
-                MOVE_ICY_WIND,
-            },
-            },
-            {
-#line 23585
-            .species = SPECIES_GLALIE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23585
-            .heldItem = ITEM_LEFTOVERS,
-#line 23588
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23587
-            .ability = ABILITY_ICE_BODY,
-#line 23586
-            .lvl = 76,
-            .ball = POKEBALL_COUNT,
-#line 23589
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23590
-                MOVE_BLIZZARD,
-                MOVE_SPIKES,
-                MOVE_HELPING_HAND,
-                MOVE_AURORA_VEIL,
-            },
-            },
-            {
-#line 23595
-            .species = SPECIES_JYNX,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23595
-            .heldItem = ITEM_FOCUS_SASH,
 #line 23598
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23597
-            .ability = ABILITY_OBLIVIOUS,
+            .ability = ABILITY_RKS_SYSTEM,
 #line 23596
             .lvl = 76,
             .ball = POKEBALL_COUNT,
@@ -58753,29 +58751,77 @@
             .moves = {
 #line 23600
                 MOVE_BLIZZARD,
+                MOVE_EARTH_POWER,
+                MOVE_THUNDERBOLT,
+                MOVE_ICY_WIND,
+            },
+            },
+            {
+#line 23605
+            .species = SPECIES_GLALIE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23605
+            .heldItem = ITEM_LEFTOVERS,
+#line 23608
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23607
+            .ability = ABILITY_ICE_BODY,
+#line 23606
+            .lvl = 76,
+            .ball = POKEBALL_COUNT,
+#line 23609
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23610
+                MOVE_BLIZZARD,
+                MOVE_SPIKES,
+                MOVE_HELPING_HAND,
+                MOVE_AURORA_VEIL,
+            },
+            },
+            {
+#line 23615
+            .species = SPECIES_JYNX,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23615
+            .heldItem = ITEM_FOCUS_SASH,
+#line 23618
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23617
+            .ability = ABILITY_OBLIVIOUS,
+#line 23616
+            .lvl = 76,
+            .ball = POKEBALL_COUNT,
+#line 23619
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23620
+                MOVE_BLIZZARD,
                 MOVE_PSYSHOCK,
                 MOVE_FOCUS_BLAST,
                 MOVE_NASTY_PLOT,
             },
             },
             {
-#line 23605
+#line 23625
             .species = SPECIES_WEAVILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23605
+#line 23625
             .heldItem = ITEM_FOCUS_SASH,
-#line 23608
+#line 23628
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23607
+#line 23627
             .ability = ABILITY_TECHNICIAN,
-#line 23606
+#line 23626
             .lvl = 76,
             .ball = POKEBALL_COUNT,
-#line 23609
+#line 23629
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23610
+#line 23630
                 MOVE_TRIPLE_AXEL,
                 MOVE_PURSUIT,
                 MOVE_TRIPLE_KICK,
@@ -58783,23 +58829,23 @@
             },
             },
             {
-#line 23615
+#line 23635
             .species = SPECIES_ABOMASNOW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23615
+#line 23635
             .heldItem = ITEM_ABOMASITE,
-#line 23618
+#line 23638
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23617
+#line 23637
             .ability = ABILITY_LEAF_GUARD,
-#line 23616
+#line 23636
             .lvl = 76,
             .ball = POKEBALL_COUNT,
-#line 23619
+#line 23639
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23620
+#line 23640
                 MOVE_BLIZZARD,
                 MOVE_WOOD_HAMMER,
                 MOVE_EARTH_POWER,
@@ -58808,22 +58854,22 @@
             },
         },
     },
-#line 23625
+#line 23645
     [DIFFICULTY_NORMAL][TRAINER_TYRA_AND_IVY] =
     {
-#line 23626
+#line 23646
         .trainerName = _("TYRA & IVY"),
-#line 23627
+#line 23647
         .trainerClass = TRAINER_CLASS_SR_AND_JR,
-#line 23628
+#line 23648
         .trainerPic = TRAINER_PIC_SR_AND_JR,
-#line 23629
+#line 23649
         .gender = TRAINER_GENDER_MALE,
-#line 23630
+#line 23650
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_TWINS,
-#line 23631
+#line 23651
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23632
+#line 23652
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58831,23 +58877,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23634
+#line 23654
             .species = SPECIES_UMBREON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23634
+#line 23654
             .heldItem = ITEM_LEFTOVERS,
-#line 23637
+#line 23657
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23636
+#line 23656
             .ability = ABILITY_SYNCHRONIZE,
-#line 23635
+#line 23655
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23638
+#line 23658
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23639
+#line 23659
                 MOVE_WORK_UP,
                 MOVE_FOUL_PLAY,
                 MOVE_MOONLIGHT,
@@ -58855,23 +58901,23 @@
             },
             },
             {
-#line 23644
+#line 23664
             .species = SPECIES_ESPEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23644
+#line 23664
             .heldItem = ITEM_LIGHT_CLAY,
-#line 23647
+#line 23667
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23646
+#line 23666
             .ability = ABILITY_MAGIC_BOUNCE,
-#line 23645
+#line 23665
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23648
+#line 23668
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23649
+#line 23669
                 MOVE_LIGHT_SCREEN,
                 MOVE_REFLECT,
                 MOVE_MORNING_SUN,
@@ -58879,23 +58925,23 @@
             },
             },
             {
-#line 23654
+#line 23674
             .species = SPECIES_SYLVEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23654
+#line 23674
             .heldItem = ITEM_LEFTOVERS,
-#line 23657
+#line 23677
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23656
+#line 23676
             .ability = ABILITY_PIXILATE,
-#line 23655
+#line 23675
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23658
+#line 23678
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23659
+#line 23679
                 MOVE_CALM_MIND,
                 MOVE_HYPER_VOICE,
                 MOVE_STORED_POWER,
@@ -58903,23 +58949,23 @@
             },
             },
             {
-#line 23664
+#line 23684
             .species = SPECIES_GLACEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23664
+#line 23684
             .heldItem = ITEM_LEFTOVERS,
-#line 23667
+#line 23687
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23666
+#line 23686
             .ability = ABILITY_SNOW_CLOAK,
-#line 23665
+#line 23685
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23668
+#line 23688
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23669
+#line 23689
                 MOVE_CALM_MIND,
                 MOVE_FREEZE_DRY,
                 MOVE_STORED_POWER,
@@ -58927,23 +58973,23 @@
             },
             },
             {
-#line 23674
+#line 23694
             .species = SPECIES_LEAFEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23674
+#line 23694
             .heldItem = ITEM_LEFTOVERS,
-#line 23677
+#line 23697
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23676
+#line 23696
             .ability = ABILITY_LEAF_GUARD,
-#line 23675
+#line 23695
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23678
+#line 23698
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23679
+#line 23699
                 MOVE_SWORDS_DANCE,
                 MOVE_LEAF_BLADE,
                 MOVE_POWER_TRIP,
@@ -58951,23 +58997,23 @@
             },
             },
             {
-#line 23684
+#line 23704
             .species = SPECIES_FLAREON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23684
+#line 23704
             .heldItem = ITEM_LEFTOVERS,
-#line 23687
+#line 23707
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23686
+#line 23706
             .ability = ABILITY_FLAME_BODY,
-#line 23685
+#line 23705
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 23688
+#line 23708
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23689
+#line 23709
                 MOVE_TRAILBLAZE,
                 MOVE_FLARE_BLITZ,
                 MOVE_POWER_TRIP,
@@ -58976,22 +59022,22 @@
             },
         },
     },
-#line 23694
+#line 23714
     [DIFFICULTY_NORMAL][TRAINER_MEL_AND_PAUL] =
     {
-#line 23695
+#line 23715
         .trainerName = _("MEL & PAUL"),
-#line 23696
+#line 23716
         .trainerClass = TRAINER_CLASS_YOUNG_COUPLE,
-#line 23697
+#line 23717
         .trainerPic = TRAINER_PIC_YOUNG_COUPLE,
-#line 23698
+#line 23718
         .gender = TRAINER_GENDER_MALE,
-#line 23699
+#line 23719
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 23700
+#line 23720
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23701
+#line 23721
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -58999,19 +59045,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23703
+#line 23723
             .species = SPECIES_DUSTOX,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23705
+#line 23725
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23704
+#line 23724
             .lvl = 27,
             .ball = POKEBALL_COUNT,
-#line 23706
+#line 23726
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23707
+#line 23727
                 MOVE_GUST,
                 MOVE_PSYBEAM,
                 MOVE_TOXIC,
@@ -59019,19 +59065,19 @@
             },
             },
             {
-#line 23712
+#line 23732
             .species = SPECIES_BEAUTIFLY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23714
+#line 23734
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 23713
+#line 23733
             .lvl = 27,
             .ball = POKEBALL_COUNT,
-#line 23715
+#line 23735
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23716
+#line 23736
                 MOVE_GUST,
                 MOVE_MEGA_DRAIN,
                 MOVE_ATTRACT,
@@ -59040,22 +59086,22 @@
             },
         },
     },
-#line 23721
+#line 23741
     [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_1] =
     {
-#line 23722
+#line 23742
         .trainerName = _("JOHN & JAY"),
-#line 23723
+#line 23743
         .trainerClass = TRAINER_CLASS_OLD_COUPLE,
-#line 23724
+#line 23744
         .trainerPic = TRAINER_PIC_OLD_COUPLE,
-#line 23725
+#line 23745
         .gender = TRAINER_GENDER_MALE,
-#line 23726
+#line 23746
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23727
+#line 23747
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23728
+#line 23748
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59063,63 +59109,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23730
+#line 23750
             .species = SPECIES_LUCARIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23730
-            .heldItem = ITEM_FOCUS_SASH,
-#line 23733
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23732
-            .ability = ABILITY_INNER_FOCUS,
-#line 23731
-            .lvl = 90,
-            .ball = POKEBALL_COUNT,
-#line 23734
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23735
-                MOVE_FAKE_OUT,
-                MOVE_METEOR_MASH,
-                MOVE_CLOSE_COMBAT,
-                MOVE_STONE_EDGE,
-            },
-            },
-            {
-#line 23740
-            .species = SPECIES_PERRSERKER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23740
-            .heldItem = ITEM_FOCUS_SASH,
-#line 23743
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23742
-            .ability = ABILITY_STEELY_SPIRIT,
-#line 23741
-            .lvl = 90,
-            .ball = POKEBALL_COUNT,
-#line 23744
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23745
-                MOVE_FAKE_OUT,
-                MOVE_METEOR_MASH,
-                MOVE_KNOCK_OFF,
-                MOVE_CLOSE_COMBAT,
-            },
-            },
-            {
 #line 23750
-            .species = SPECIES_HARIYAMA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23750
-            .heldItem = ITEM_FLAME_ORB,
+            .heldItem = ITEM_FOCUS_SASH,
 #line 23753
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23752
-            .ability = ABILITY_GUTS,
+            .ability = ABILITY_INNER_FOCUS,
 #line 23751
             .lvl = 90,
             .ball = POKEBALL_COUNT,
@@ -59129,21 +59127,21 @@
             .moves = {
 #line 23755
                 MOVE_FAKE_OUT,
-                MOVE_DRAIN_PUNCH,
-                MOVE_KNOCK_OFF,
-                MOVE_FACADE,
+                MOVE_METEOR_MASH,
+                MOVE_CLOSE_COMBAT,
+                MOVE_STONE_EDGE,
             },
             },
             {
 #line 23760
-            .species = SPECIES_SNEASLER,
+            .species = SPECIES_PERRSERKER,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23760
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_FOCUS_SASH,
 #line 23763
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23762
-            .ability = ABILITY_KEEN_EYE,
+            .ability = ABILITY_STEELY_SPIRIT,
 #line 23761
             .lvl = 90,
             .ball = POKEBALL_COUNT,
@@ -59153,45 +59151,45 @@
             .moves = {
 #line 23765
                 MOVE_FAKE_OUT,
-                MOVE_GUNK_SHOT,
-                MOVE_CROSS_CHOP,
-                MOVE_STONE_EDGE,
+                MOVE_METEOR_MASH,
+                MOVE_KNOCK_OFF,
+                MOVE_CLOSE_COMBAT,
             },
             },
             {
 #line 23770
-            .species = SPECIES_INFERNAPE,
+            .species = SPECIES_HARIYAMA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23770
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_FLAME_ORB,
 #line 23773
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23772
-            .ability = ABILITY_SHEER_FORCE,
+            .ability = ABILITY_GUTS,
 #line 23771
             .lvl = 90,
             .ball = POKEBALL_COUNT,
 #line 23774
-            .nature = NATURE_NAIVE,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23775
-                MOVE_THUNDERPUNCH,
-                MOVE_FIRE_BLAST,
-                MOVE_FOCUS_BLAST,
-                MOVE_GUNK_SHOT,
+                MOVE_FAKE_OUT,
+                MOVE_DRAIN_PUNCH,
+                MOVE_KNOCK_OFF,
+                MOVE_FACADE,
             },
             },
             {
 #line 23780
-            .species = SPECIES_MEDICHAM,
+            .species = SPECIES_SNEASLER,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23780
-            .heldItem = ITEM_MEDICHAMITE,
+            .heldItem = ITEM_LIFE_ORB,
 #line 23783
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23782
-            .ability = ABILITY_PURE_POWER,
+            .ability = ABILITY_KEEN_EYE,
 #line 23781
             .lvl = 90,
             .ball = POKEBALL_COUNT,
@@ -59201,6 +59199,54 @@
             .moves = {
 #line 23785
                 MOVE_FAKE_OUT,
+                MOVE_GUNK_SHOT,
+                MOVE_CROSS_CHOP,
+                MOVE_STONE_EDGE,
+            },
+            },
+            {
+#line 23790
+            .species = SPECIES_INFERNAPE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23790
+            .heldItem = ITEM_LIFE_ORB,
+#line 23793
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23792
+            .ability = ABILITY_SHEER_FORCE,
+#line 23791
+            .lvl = 90,
+            .ball = POKEBALL_COUNT,
+#line 23794
+            .nature = NATURE_NAIVE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23795
+                MOVE_THUNDERPUNCH,
+                MOVE_FIRE_BLAST,
+                MOVE_FOCUS_BLAST,
+                MOVE_GUNK_SHOT,
+            },
+            },
+            {
+#line 23800
+            .species = SPECIES_MEDICHAM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23800
+            .heldItem = ITEM_MEDICHAMITE,
+#line 23803
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23802
+            .ability = ABILITY_PURE_POWER,
+#line 23801
+            .lvl = 90,
+            .ball = POKEBALL_COUNT,
+#line 23804
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23805
+                MOVE_FAKE_OUT,
                 MOVE_ZEN_HEADBUTT,
                 MOVE_DRAIN_PUNCH,
                 MOVE_STONE_EDGE,
@@ -59208,22 +59254,22 @@
             },
         },
     },
-#line 23790
+#line 23810
     [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_2] =
     {
-#line 23791
+#line 23811
         .trainerName = _("JOHN & JAY"),
-#line 23792
+#line 23812
         .trainerClass = TRAINER_CLASS_OLD_COUPLE,
-#line 23793
+#line 23813
         .trainerPic = TRAINER_PIC_OLD_COUPLE,
-#line 23794
+#line 23814
         .gender = TRAINER_GENDER_MALE,
-#line 23795
+#line 23815
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23796
+#line 23816
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23797
+#line 23817
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59231,19 +59277,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23799
+#line 23819
             .species = SPECIES_MEDICHAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23801
+#line 23821
             .iv = TRAINER_PARTY_IVS(25, 25, 25, 25, 25, 25),
-#line 23800
+#line 23820
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 23802
+#line 23822
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23803
+#line 23823
                 MOVE_PSYCHIC,
                 MOVE_FIRE_PUNCH,
                 MOVE_PSYCH_UP,
@@ -59251,19 +59297,19 @@
             },
             },
             {
-#line 23808
+#line 23828
             .species = SPECIES_HARIYAMA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23810
+#line 23830
             .iv = TRAINER_PARTY_IVS(25, 25, 25, 25, 25, 25),
-#line 23809
+#line 23829
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 23811
+#line 23831
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23812
+#line 23832
                 MOVE_FOCUS_PUNCH,
                 MOVE_ROCK_TOMB,
                 MOVE_REST,
@@ -59272,22 +59318,22 @@
             },
         },
     },
-#line 23817
+#line 23837
     [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_3] =
     {
-#line 23818
+#line 23838
         .trainerName = _("JOHN & JAY"),
-#line 23819
+#line 23839
         .trainerClass = TRAINER_CLASS_OLD_COUPLE,
-#line 23820
+#line 23840
         .trainerPic = TRAINER_PIC_OLD_COUPLE,
-#line 23821
+#line 23841
         .gender = TRAINER_GENDER_MALE,
-#line 23822
+#line 23842
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23823
+#line 23843
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23824
+#line 23844
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59295,19 +59341,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23826
+#line 23846
             .species = SPECIES_MEDICHAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23828
+#line 23848
             .iv = TRAINER_PARTY_IVS(26, 26, 26, 26, 26, 26),
-#line 23827
+#line 23847
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 23829
+#line 23849
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23830
+#line 23850
                 MOVE_PSYCHIC,
                 MOVE_FIRE_PUNCH,
                 MOVE_PSYCH_UP,
@@ -59315,19 +59361,19 @@
             },
             },
             {
-#line 23835
+#line 23855
             .species = SPECIES_HARIYAMA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23837
+#line 23857
             .iv = TRAINER_PARTY_IVS(26, 26, 26, 26, 26, 26),
-#line 23836
+#line 23856
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 23838
+#line 23858
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23839
+#line 23859
                 MOVE_FOCUS_PUNCH,
                 MOVE_ROCK_TOMB,
                 MOVE_REST,
@@ -59336,22 +59382,22 @@
             },
         },
     },
-#line 23844
+#line 23864
     [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_4] =
     {
-#line 23845
+#line 23865
         .trainerName = _("JOHN & JAY"),
-#line 23846
+#line 23866
         .trainerClass = TRAINER_CLASS_OLD_COUPLE,
-#line 23847
+#line 23867
         .trainerPic = TRAINER_PIC_OLD_COUPLE,
-#line 23848
+#line 23868
         .gender = TRAINER_GENDER_MALE,
-#line 23849
+#line 23869
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23850
+#line 23870
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23851
+#line 23871
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59359,19 +59405,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23853
+#line 23873
             .species = SPECIES_MEDICHAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23855
+#line 23875
             .iv = TRAINER_PARTY_IVS(27, 27, 27, 27, 27, 27),
-#line 23854
+#line 23874
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 23856
+#line 23876
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23857
+#line 23877
                 MOVE_PSYCHIC,
                 MOVE_FIRE_PUNCH,
                 MOVE_PSYCH_UP,
@@ -59379,19 +59425,19 @@
             },
             },
             {
-#line 23862
+#line 23882
             .species = SPECIES_HARIYAMA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23864
+#line 23884
             .iv = TRAINER_PARTY_IVS(27, 27, 27, 27, 27, 27),
-#line 23863
+#line 23883
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 23865
+#line 23885
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23866
+#line 23886
                 MOVE_FOCUS_PUNCH,
                 MOVE_ROCK_TOMB,
                 MOVE_REST,
@@ -59400,22 +59446,22 @@
             },
         },
     },
-#line 23871
+#line 23891
     [DIFFICULTY_NORMAL][TRAINER_JOHN_AND_JAY_5] =
     {
-#line 23872
+#line 23892
         .trainerName = _("JOHN & JAY"),
-#line 23873
+#line 23893
         .trainerClass = TRAINER_CLASS_OLD_COUPLE,
-#line 23874
+#line 23894
         .trainerPic = TRAINER_PIC_OLD_COUPLE,
-#line 23875
+#line 23895
         .gender = TRAINER_GENDER_MALE,
-#line 23876
+#line 23896
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 23877
+#line 23897
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23878
+#line 23898
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59423,19 +59469,19 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23880
+#line 23900
             .species = SPECIES_MEDICHAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23882
+#line 23902
             .iv = TRAINER_PARTY_IVS(29, 29, 29, 29, 29, 29),
-#line 23881
+#line 23901
             .lvl = 52,
             .ball = POKEBALL_COUNT,
-#line 23883
+#line 23903
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23884
+#line 23904
                 MOVE_PSYCHIC,
                 MOVE_FIRE_PUNCH,
                 MOVE_PSYCH_UP,
@@ -59443,19 +59489,19 @@
             },
             },
             {
-#line 23889
+#line 23909
             .species = SPECIES_HARIYAMA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23891
+#line 23911
             .iv = TRAINER_PARTY_IVS(29, 29, 29, 29, 29, 29),
-#line 23890
+#line 23910
             .lvl = 52,
             .ball = POKEBALL_COUNT,
-#line 23892
+#line 23912
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 23893
+#line 23913
                 MOVE_FOCUS_PUNCH,
                 MOVE_ROCK_TOMB,
                 MOVE_REST,
@@ -59464,22 +59510,22 @@
             },
         },
     },
-#line 23898
+#line 23918
     [DIFFICULTY_NORMAL][TRAINER_RELI_AND_IAN] =
     {
-#line 23899
+#line 23919
         .trainerName = _("RELI & IAN"),
-#line 23900
+#line 23920
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 23901
+#line 23921
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 23902
+#line 23922
         .gender = TRAINER_GENDER_MALE,
-#line 23903
+#line 23923
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 23904
+#line 23924
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23905
+#line 23925
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59487,59 +59533,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23907
+#line 23927
             .species = SPECIES_VIVILLON_ELEGANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23907
+#line 23927
             .heldItem = ITEM_FOCUS_SASH,
-#line 23910
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23909
-            .ability = ABILITY_FRIEND_GUARD,
-#line 23908
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23911
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23912
-                MOVE_RAGE_POWDER,
-                MOVE_HURRICANE,
-                MOVE_SOLARBEAM,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 23917
-            .species = SPECIES_RELICANTH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23917
-            .heldItem = ITEM_RINDO_BERRY,
-#line 23920
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23919
-            .ability = ABILITY_SWIFT_SWIM,
-#line 23918
-            .lvl = 83,
-            .ball = POKEBALL_COUNT,
-#line 23921
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23922
-                MOVE_HEAD_SMASH,
-                MOVE_WAVE_CRASH,
-                MOVE_PROTECT,
-                MOVE_STEALTH_ROCK,
-            },
-            },
-            {
-#line 23927
-            .species = SPECIES_WIGGLYTUFF,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23927
-            .heldItem = ITEM_SITRUS_BERRY,
 #line 23930
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23929
@@ -59552,46 +59550,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23932
-                MOVE_THUNDER,
-                MOVE_FOLLOW_ME,
-                MOVE_MOONBLAST,
+                MOVE_RAGE_POWDER,
+                MOVE_HURRICANE,
                 MOVE_SOLARBEAM,
+                MOVE_TAILWIND,
             },
             },
             {
 #line 23937
-            .species = SPECIES_MEOWSCARADA,
+            .species = SPECIES_RELICANTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23937
-            .heldItem = ITEM_EXPERT_BELT,
+            .heldItem = ITEM_RINDO_BERRY,
 #line 23940
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23939
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_SWIFT_SWIM,
 #line 23938
             .lvl = 83,
             .ball = POKEBALL_COUNT,
 #line 23941
-            .nature = NATURE_HASTY,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23942
-                MOVE_SOLAR_BLADE,
-                MOVE_KNOCK_OFF,
-                MOVE_WEATHER_BALL,
-                MOVE_TRIPLE_AXEL,
+                MOVE_HEAD_SMASH,
+                MOVE_WAVE_CRASH,
+                MOVE_PROTECT,
+                MOVE_STEALTH_ROCK,
             },
             },
             {
 #line 23947
-            .species = SPECIES_BLASTOISE,
+            .species = SPECIES_WIGGLYTUFF,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23947
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_SITRUS_BERRY,
 #line 23950
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23949
-            .ability = ABILITY_RAIN_DISH,
+            .ability = ABILITY_FRIEND_GUARD,
 #line 23948
             .lvl = 83,
             .ball = POKEBALL_COUNT,
@@ -59600,6 +59598,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 23952
+                MOVE_THUNDER,
+                MOVE_FOLLOW_ME,
+                MOVE_MOONBLAST,
+                MOVE_SOLARBEAM,
+            },
+            },
+            {
+#line 23957
+            .species = SPECIES_MEOWSCARADA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23957
+            .heldItem = ITEM_EXPERT_BELT,
+#line 23960
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23959
+            .ability = ABILITY_CHLOROPHYLL,
+#line 23958
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23961
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23962
+                MOVE_SOLAR_BLADE,
+                MOVE_KNOCK_OFF,
+                MOVE_WEATHER_BALL,
+                MOVE_TRIPLE_AXEL,
+            },
+            },
+            {
+#line 23967
+            .species = SPECIES_BLASTOISE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 23967
+            .heldItem = ITEM_LEFTOVERS,
+#line 23970
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 23969
+            .ability = ABILITY_RAIN_DISH,
+#line 23968
+            .lvl = 83,
+            .ball = POKEBALL_COUNT,
+#line 23971
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 23972
                 MOVE_WEATHER_BALL,
                 MOVE_HELPING_HAND,
                 MOVE_ICE_BEAM,
@@ -59608,22 +59654,22 @@
             },
         },
     },
-#line 23957
+#line 23977
     [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_1] =
     {
-#line 23958
+#line 23978
         .trainerName = _("LILA & ROY"),
-#line 23959
+#line 23979
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 23960
+#line 23980
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 23961
+#line 23981
         .gender = TRAINER_GENDER_MALE,
-#line 23962
+#line 23982
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 23963
+#line 23983
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 23964
+#line 23984
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59631,63 +59677,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 23966
+#line 23986
             .species = SPECIES_ARCTOVISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23966
+#line 23986
             .heldItem = ITEM_WISE_GLASSES,
-#line 23969
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23968
-            .ability = ABILITY_SLUSH_RUSH,
-#line 23967
-            .lvl = 76,
-            .ball = POKEBALL_COUNT,
-#line 23970
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23971
-                MOVE_BLIZZARD,
-                MOVE_MUDDY_WATER,
-                MOVE_SUPER_FANG,
-                MOVE_ICY_WIND,
-            },
-            },
-            {
-#line 23976
-            .species = SPECIES_FROSLASS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23976
-            .heldItem = ITEM_FOCUS_SASH,
-#line 23979
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 23978
-            .ability = ABILITY_SNOW_CLOAK,
-#line 23977
-            .lvl = 76,
-            .ball = POKEBALL_COUNT,
-#line 23980
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 23981
-                MOVE_BLIZZARD,
-                MOVE_SHADOW_BALL,
-                MOVE_FREEZE_DRY,
-                MOVE_ICY_WIND,
-            },
-            },
-            {
-#line 23986
-            .species = SPECIES_DEWGONG,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 23986
-            .heldItem = ITEM_LEFTOVERS,
 #line 23989
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23988
-            .ability = ABILITY_ICE_BODY,
+            .ability = ABILITY_SLUSH_RUSH,
 #line 23987
             .lvl = 76,
             .ball = POKEBALL_COUNT,
@@ -59698,20 +59696,20 @@
 #line 23991
                 MOVE_BLIZZARD,
                 MOVE_MUDDY_WATER,
-                MOVE_SIGNAL_BEAM,
+                MOVE_SUPER_FANG,
                 MOVE_ICY_WIND,
             },
             },
             {
 #line 23996
-            .species = SPECIES_VANILLUXE,
+            .species = SPECIES_FROSLASS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 23996
-            .heldItem = ITEM_ICE_GEM,
+            .heldItem = ITEM_FOCUS_SASH,
 #line 23999
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 23998
-            .ability = ABILITY_ICE_BODY,
+            .ability = ABILITY_SNOW_CLOAK,
 #line 23997
             .lvl = 76,
             .ball = POKEBALL_COUNT,
@@ -59721,21 +59719,21 @@
             .moves = {
 #line 24001
                 MOVE_BLIZZARD,
-                MOVE_EARTH_POWER,
+                MOVE_SHADOW_BALL,
                 MOVE_FREEZE_DRY,
                 MOVE_ICY_WIND,
             },
             },
             {
 #line 24006
-            .species = SPECIES_GLACEON,
+            .species = SPECIES_DEWGONG,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 24006
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_LEFTOVERS,
 #line 24009
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24008
-            .ability = ABILITY_SLUSH_RUSH,
+            .ability = ABILITY_ICE_BODY,
 #line 24007
             .lvl = 76,
             .ball = POKEBALL_COUNT,
@@ -59745,6 +59743,54 @@
             .moves = {
 #line 24011
                 MOVE_BLIZZARD,
+                MOVE_MUDDY_WATER,
+                MOVE_SIGNAL_BEAM,
+                MOVE_ICY_WIND,
+            },
+            },
+            {
+#line 24016
+            .species = SPECIES_VANILLUXE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24016
+            .heldItem = ITEM_ICE_GEM,
+#line 24019
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24018
+            .ability = ABILITY_ICE_BODY,
+#line 24017
+            .lvl = 76,
+            .ball = POKEBALL_COUNT,
+#line 24020
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24021
+                MOVE_BLIZZARD,
+                MOVE_EARTH_POWER,
+                MOVE_FREEZE_DRY,
+                MOVE_ICY_WIND,
+            },
+            },
+            {
+#line 24026
+            .species = SPECIES_GLACEON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24026
+            .heldItem = ITEM_LIFE_ORB,
+#line 24029
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24028
+            .ability = ABILITY_SLUSH_RUSH,
+#line 24027
+            .lvl = 76,
+            .ball = POKEBALL_COUNT,
+#line 24030
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24031
+                MOVE_BLIZZARD,
                 MOVE_EARTH_POWER,
                 MOVE_FREEZE_DRY,
                 MOVE_ICY_WIND,
@@ -59752,22 +59798,22 @@
             },
         },
     },
-#line 24016
+#line 24036
     [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_2] =
     {
-#line 24017
+#line 24037
         .trainerName = _("LILA & ROY"),
-#line 24018
+#line 24038
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 24019
+#line 24039
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 24020
+#line 24040
         .gender = TRAINER_GENDER_MALE,
-#line 24021
+#line 24041
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 24022
+#line 24042
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 24023
+#line 24043
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59775,49 +59821,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24025
+#line 24045
             .species = SPECIES_CHINCHOU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24027
+#line 24047
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24026
+#line 24046
             .lvl = 42,
             .ball = POKEBALL_COUNT,
-#line 24028
+#line 24048
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 24030
+#line 24050
             .species = SPECIES_CARVANHA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24032
+#line 24052
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24031
+#line 24051
             .lvl = 40,
             .ball = POKEBALL_COUNT,
-#line 24033
+#line 24053
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 24035
+#line 24055
     [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_3] =
     {
-#line 24036
+#line 24056
         .trainerName = _("LILA & ROY"),
-#line 24037
+#line 24057
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 24038
+#line 24058
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 24039
+#line 24059
         .gender = TRAINER_GENDER_MALE,
-#line 24040
+#line 24060
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 24041
+#line 24061
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 24042
+#line 24062
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59825,49 +59871,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24044
+#line 24064
             .species = SPECIES_LANTURN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24046
+#line 24066
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24045
+#line 24065
             .lvl = 45,
             .ball = POKEBALL_COUNT,
-#line 24047
+#line 24067
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 24049
+#line 24069
             .species = SPECIES_CARVANHA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24051
+#line 24071
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24050
+#line 24070
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 24052
+#line 24072
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 24054
+#line 24074
     [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_4] =
     {
-#line 24055
+#line 24075
         .trainerName = _("LILA & ROY"),
-#line 24056
+#line 24076
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 24057
+#line 24077
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 24058
+#line 24078
         .gender = TRAINER_GENDER_MALE,
-#line 24059
+#line 24079
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 24060
+#line 24080
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 24061
+#line 24081
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59875,49 +59921,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24063
+#line 24083
             .species = SPECIES_LANTURN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24065
+#line 24085
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24064
+#line 24084
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 24066
+#line 24086
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 24068
+#line 24088
             .species = SPECIES_SHARPEDO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24070
+#line 24090
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24069
+#line 24089
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 24071
+#line 24091
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 24073
+#line 24093
     [DIFFICULTY_NORMAL][TRAINER_LILA_AND_ROY_5] =
     {
-#line 24074
+#line 24094
         .trainerName = _("LILA & ROY"),
-#line 24075
+#line 24095
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 24076
+#line 24096
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 24077
+#line 24097
         .gender = TRAINER_GENDER_MALE,
-#line 24078
+#line 24098
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 24079
+#line 24099
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 24080
+#line 24100
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59925,49 +59971,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24082
+#line 24102
             .species = SPECIES_LANTURN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24084
+#line 24104
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24083
+#line 24103
             .lvl = 51,
             .ball = POKEBALL_COUNT,
-#line 24085
+#line 24105
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 24087
+#line 24107
             .species = SPECIES_SHARPEDO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24089
+#line 24109
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24088
+#line 24108
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 24090
+#line 24110
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 24092
+#line 24112
     [DIFFICULTY_NORMAL][TRAINER_LISA_AND_RAY] =
     {
-#line 24093
+#line 24113
         .trainerName = _("LISA & RAY"),
-#line 24094
+#line 24114
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 24095
+#line 24115
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 24096
+#line 24116
         .gender = TRAINER_GENDER_MALE,
-#line 24097
+#line 24117
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 24098
+#line 24118
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 24099
+#line 24119
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -59975,49 +60021,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24101
+#line 24121
             .species = SPECIES_GOLDEEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24103
+#line 24123
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24102
+#line 24122
             .lvl = 27,
             .ball = POKEBALL_COUNT,
-#line 24104
+#line 24124
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 24106
+#line 24126
             .species = SPECIES_TENTACOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24108
+#line 24128
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 24107
+#line 24127
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 24109
+#line 24129
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 24111
+#line 24131
     [DIFFICULTY_NORMAL][TRAINER_CHRIS] =
     {
-#line 24112
+#line 24132
         .trainerName = _("CHRIS"),
-#line 24113
+#line 24133
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 24114
+#line 24134
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 24115
+#line 24135
         .gender = TRAINER_GENDER_MALE,
-#line 24116
+#line 24136
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 24117
+#line 24137
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24118
+#line 24138
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60025,59 +60071,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24120
+#line 24140
             .species = SPECIES_RELICANTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24120
+#line 24140
             .heldItem = ITEM_RINDO_BERRY,
-#line 24123
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24122
-            .ability = ABILITY_SWIFT_SWIM,
-#line 24121
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 24124
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24125
-                MOVE_STEALTH_ROCK,
-                MOVE_HEAD_SMASH,
-                MOVE_WAVE_CRASH,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 24130
-            .species = SPECIES_LANTURN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24130
-            .heldItem = ITEM_AIR_BALLOON,
-#line 24133
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24132
-            .ability = ABILITY_SURGE_SURFER,
-#line 24131
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 24134
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24135
-                MOVE_HYDRO_PUMP,
-                MOVE_THUNDER,
-                MOVE_ICE_BEAM,
-                MOVE_SOAK,
-            },
-            },
-            {
-#line 24140
-            .species = SPECIES_POLIWRATH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24140
-            .heldItem = ITEM_LIFE_ORB,
 #line 24143
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24142
@@ -60090,6 +60088,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24145
+                MOVE_STEALTH_ROCK,
+                MOVE_HEAD_SMASH,
+                MOVE_WAVE_CRASH,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 24150
+            .species = SPECIES_LANTURN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24150
+            .heldItem = ITEM_AIR_BALLOON,
+#line 24153
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24152
+            .ability = ABILITY_SURGE_SURFER,
+#line 24151
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 24154
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24155
+                MOVE_HYDRO_PUMP,
+                MOVE_THUNDER,
+                MOVE_ICE_BEAM,
+                MOVE_SOAK,
+            },
+            },
+            {
+#line 24160
+            .species = SPECIES_POLIWRATH,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24160
+            .heldItem = ITEM_LIFE_ORB,
+#line 24163
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24162
+            .ability = ABILITY_SWIFT_SWIM,
+#line 24161
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 24164
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24165
                 MOVE_LIQUIDATION,
                 MOVE_BELLY_DRUM,
                 MOVE_ICE_PUNCH,
@@ -60097,23 +60143,23 @@
             },
             },
             {
-#line 24150
+#line 24170
             .species = SPECIES_WISHIWASHI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24150
+#line 24170
             .heldItem = ITEM_SITRUS_BERRY,
-#line 24153
+#line 24173
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24152
+#line 24172
             .ability = ABILITY_SCHOOLING,
-#line 24151
+#line 24171
             .lvl = 57,
             .ball = POKEBALL_COUNT,
-#line 24154
+#line 24174
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24155
+#line 24175
                 MOVE_AQUA_TAIL,
                 MOVE_EARTHQUAKE,
                 MOVE_ICE_SPINNER,
@@ -60122,22 +60168,22 @@
             },
         },
     },
-#line 24160
+#line 24180
     [DIFFICULTY_NORMAL][TRAINER_DAWSON] =
     {
-#line 24161
+#line 24181
         .trainerName = _("DAWSON"),
-#line 24162
+#line 24182
         .trainerClass = TRAINER_CLASS_RICH_BOY,
-#line 24163
+#line 24183
         .trainerPic = TRAINER_PIC_RICH_BOY,
-#line 24164
+#line 24184
         .gender = TRAINER_GENDER_MALE,
-#line 24165
+#line 24185
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_RICH,
-#line 24166
+#line 24186
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24167
+#line 24187
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60145,23 +60191,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24169
+#line 24189
             .species = SPECIES_BULBASAUR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24169
+#line 24189
             .heldItem = ITEM_BLACK_SLUDGE,
-#line 24172
+#line 24192
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24171
+#line 24191
             .ability = ABILITY_OVERGROW,
-#line 24170
+#line 24190
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24173
+#line 24193
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24174
+#line 24194
                 MOVE_SLUDGE,
                 MOVE_GIGA_DRAIN,
                 MOVE_SLEEP_POWDER,
@@ -60169,23 +60215,23 @@
             },
             },
             {
-#line 24179
+#line 24199
             .species = SPECIES_CHARMANDER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24179
+#line 24199
             .heldItem = ITEM_EXPERT_BELT,
-#line 24182
+#line 24202
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24181
+#line 24201
             .ability = ABILITY_BLAZE,
-#line 24180
+#line 24200
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24183
+#line 24203
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24184
+#line 24204
                 MOVE_FIRE_PUNCH,
                 MOVE_THUNDER_PUNCH,
                 MOVE_BREAKING_SWIPE,
@@ -60193,23 +60239,23 @@
             },
             },
             {
-#line 24189
+#line 24209
             .species = SPECIES_SQUIRTLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24189
+#line 24209
             .heldItem = ITEM_LEFTOVERS,
-#line 24192
+#line 24212
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24191
+#line 24211
             .ability = ABILITY_SHELL_ARMOR,
-#line 24190
+#line 24210
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24193
+#line 24213
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24194
+#line 24214
                 MOVE_CHILLING_WATER,
                 MOVE_AQUA_RING,
                 MOVE_ICY_WIND,
@@ -60217,23 +60263,23 @@
             },
             },
             {
-#line 24199
+#line 24219
             .species = SPECIES_CHIKORITA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24199
+#line 24219
             .heldItem = ITEM_BERRY_JUICE,
-#line 24202
+#line 24222
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24201
+#line 24221
             .ability = ABILITY_OVERGROW,
-#line 24200
+#line 24220
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24203
+#line 24223
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24204
+#line 24224
                 MOVE_GIGA_DRAIN,
                 MOVE_ANCIENTPOWER,
                 MOVE_LEECH_SEED,
@@ -60241,23 +60287,23 @@
             },
             },
             {
-#line 24209
+#line 24229
             .species = SPECIES_CYNDAQUIL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24209
+#line 24229
             .heldItem = ITEM_ELECTRIC_GEM,
-#line 24212
+#line 24232
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24211
+#line 24231
             .ability = ABILITY_BLAZE,
-#line 24210
+#line 24230
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24213
+#line 24233
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24214
+#line 24234
                 MOVE_FLAME_CHARGE,
                 MOVE_WILD_CHARGE,
                 MOVE_DOUBLE_KICK,
@@ -60265,23 +60311,23 @@
             },
             },
             {
-#line 24219
+#line 24239
             .species = SPECIES_TOTODILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24219
+#line 24239
             .heldItem = ITEM_WATER_GEM,
-#line 24222
+#line 24242
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24221
+#line 24241
             .ability = ABILITY_SHEER_FORCE,
-#line 24220
+#line 24240
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24223
+#line 24243
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24224
+#line 24244
                 MOVE_AQUA_JET,
                 MOVE_ICE_FANG,
                 MOVE_TRAILBLAZE,
@@ -60290,22 +60336,22 @@
             },
         },
     },
-#line 24229
+#line 24249
     [DIFFICULTY_NORMAL][TRAINER_SARAH] =
     {
-#line 24230
+#line 24250
         .trainerName = _("SARAH"),
-#line 24231
+#line 24251
         .trainerClass = TRAINER_CLASS_LADY,
-#line 24232
+#line 24252
         .trainerPic = TRAINER_PIC_LADY,
-#line 24233
+#line 24253
         .gender = TRAINER_GENDER_FEMALE,
-#line 24234
+#line 24254
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 24235
+#line 24255
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24236
+#line 24256
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60313,23 +60359,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24238
+#line 24258
             .species = SPECIES_NIDORINA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24238
+#line 24258
             .heldItem = ITEM_BLACK_SLUDGE,
-#line 24241
+#line 24261
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24240
+#line 24260
             .ability = ABILITY_POISON_POINT,
-#line 24239
+#line 24259
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24242
+#line 24262
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24243
+#line 24263
                 MOVE_VENOSHOCK,
                 MOVE_WATER_PULSE,
                 MOVE_THUNDERBOLT,
@@ -60337,23 +60383,23 @@
             },
             },
             {
-#line 24248
+#line 24268
             .species = SPECIES_STEENEE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24248
+#line 24268
             .heldItem = ITEM_BIG_ROOT,
-#line 24251
+#line 24271
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24250
+#line 24270
             .ability = ABILITY_SWEET_VEIL,
-#line 24249
+#line 24269
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24252
+#line 24272
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24253
+#line 24273
                 MOVE_MEGA_DRAIN,
                 MOVE_DRAINING_KISS,
                 MOVE_ROUND,
@@ -60361,23 +60407,23 @@
             },
             },
             {
-#line 24258
+#line 24278
             .species = SPECIES_LARVESTA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24258
+#line 24278
             .heldItem = ITEM_CHARTI_BERRY,
-#line 24261
+#line 24281
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24260
+#line 24280
             .ability = ABILITY_FLAME_BODY,
-#line 24259
+#line 24279
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 24262
+#line 24282
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24263
+#line 24283
                 MOVE_FLAME_CHARGE,
                 MOVE_BUG_BITE,
                 MOVE_TRAILBLAZE,
@@ -60386,22 +60432,22 @@
             },
         },
     },
-#line 24268
+#line 24288
     [DIFFICULTY_NORMAL][TRAINER_DARIAN] =
     {
-#line 24269
+#line 24289
         .trainerName = _("DARIAN"),
-#line 24270
+#line 24290
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 24271
+#line 24291
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 24272
+#line 24292
         .gender = TRAINER_GENDER_MALE,
-#line 24273
+#line 24293
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 24274
+#line 24294
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24275
+#line 24295
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60409,86 +60455,38 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24277
+#line 24297
             .species = SPECIES_MAGIKARP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24277
+#line 24297
             .heldItem = ITEM_FOCUS_SASH,
-#line 24280
+#line 24300
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24279
+#line 24299
             .ability = ABILITY_RATTLED,
-#line 24278
+#line 24298
             .lvl = 9,
             .ball = POKEBALL_COUNT,
-#line 24281
+#line 24301
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24282
+#line 24302
                 MOVE_HYDRO_PUMP,
                 MOVE_FLAIL,
                 MOVE_BOUNCE,
             },
             },
             {
-#line 24286
-            .species = SPECIES_SHELLOS_WEST,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24286
-            .heldItem = ITEM_BERRY_JUICE,
-#line 24289
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24288
-            .ability = ABILITY_STORM_DRAIN,
-#line 24287
-            .lvl = 9,
-            .ball = POKEBALL_COUNT,
-#line 24290
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24291
-                MOVE_MUD_SHOT,
-                MOVE_ANCIENTPOWER,
-                MOVE_ICY_WIND,
-                MOVE_CHILLING_WATER,
-            },
-            },
-            {
-#line 24296
-            .species = SPECIES_WIGLETT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24296
-            .heldItem = ITEM_BERRY_JUICE,
-#line 24299
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24298
-            .ability = ABILITY_RATTLED,
-#line 24297
-            .lvl = 9,
-            .ball = POKEBALL_COUNT,
-#line 24300
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24301
-                MOVE_AQUA_JET,
-                MOVE_BULLDOZE,
-                MOVE_FINAL_GAMBIT,
-                MOVE_WRAP,
-            },
-            },
-            {
 #line 24306
-            .species = SPECIES_TENTACOOL,
+            .species = SPECIES_SHELLOS_WEST,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 24306
             .heldItem = ITEM_BERRY_JUICE,
 #line 24309
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24308
-            .ability = ABILITY_CLEAR_BODY,
+            .ability = ABILITY_STORM_DRAIN,
 #line 24307
             .lvl = 9,
             .ball = POKEBALL_COUNT,
@@ -60497,6 +60495,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24311
+                MOVE_MUD_SHOT,
+                MOVE_ANCIENTPOWER,
+                MOVE_ICY_WIND,
+                MOVE_CHILLING_WATER,
+            },
+            },
+            {
+#line 24316
+            .species = SPECIES_WIGLETT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24316
+            .heldItem = ITEM_BERRY_JUICE,
+#line 24319
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24318
+            .ability = ABILITY_RATTLED,
+#line 24317
+            .lvl = 9,
+            .ball = POKEBALL_COUNT,
+#line 24320
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24321
+                MOVE_AQUA_JET,
+                MOVE_BULLDOZE,
+                MOVE_FINAL_GAMBIT,
+                MOVE_WRAP,
+            },
+            },
+            {
+#line 24326
+            .species = SPECIES_TENTACOOL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24326
+            .heldItem = ITEM_BERRY_JUICE,
+#line 24329
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24328
+            .ability = ABILITY_CLEAR_BODY,
+#line 24327
+            .lvl = 9,
+            .ball = POKEBALL_COUNT,
+#line 24330
+            .nature = NATURE_MODEST,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24331
                 MOVE_WHIRLPOOL,
                 MOVE_ACID_SPRAY,
                 MOVE_CHILLING_WATER,
@@ -60505,22 +60551,22 @@
             },
         },
     },
-#line 24316
+#line 24336
     [DIFFICULTY_NORMAL][TRAINER_HAILEY] =
     {
-#line 24317
+#line 24337
         .trainerName = _("HAILEY"),
-#line 24318
+#line 24338
         .trainerClass = TRAINER_CLASS_TUBER_F,
-#line 24319
+#line 24339
         .trainerPic = TRAINER_PIC_TUBER_F,
-#line 24320
+#line 24340
         .gender = TRAINER_GENDER_FEMALE,
-#line 24321
+#line 24341
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24322
+#line 24342
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24323
+#line 24343
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60528,23 +60574,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24325
+#line 24345
             .species = SPECIES_CLODSIRE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24325
+#line 24345
             .heldItem = ITEM_LEFTOVERS,
-#line 24328
+#line 24348
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24327
+#line 24347
             .ability = ABILITY_WATER_ABSORB,
-#line 24326
+#line 24346
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 24329
+#line 24349
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24330
+#line 24350
                 MOVE_POISON_JAB,
                 MOVE_STOMPING_TANTRUM,
                 MOVE_ROCK_SLIDE,
@@ -60552,23 +60598,23 @@
             },
             },
             {
-#line 24335
+#line 24355
             .species = SPECIES_CLAUNCHER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24335
+#line 24355
             .heldItem = ITEM_EVIOLITE,
-#line 24338
+#line 24358
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24337
+#line 24357
             .ability = ABILITY_MEGA_LAUNCHER,
-#line 24336
+#line 24356
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 24339
+#line 24359
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24340
+#line 24360
                 MOVE_WATER_PULSE,
                 MOVE_AURA_SPHERE,
                 MOVE_DRAGON_PULSE,
@@ -60576,23 +60622,23 @@
             },
             },
             {
-#line 24345
+#line 24365
             .species = SPECIES_WUGTRIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24345
+#line 24365
             .heldItem = ITEM_LIFE_ORB,
-#line 24348
+#line 24368
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24347
+#line 24367
             .ability = ABILITY_RATTLED,
-#line 24346
+#line 24366
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 24349
+#line 24369
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24350
+#line 24370
                 MOVE_LIQUIDATION,
                 MOVE_THROAT_CHOP,
                 MOVE_STOMPING_TANTRUM,
@@ -60601,22 +60647,22 @@
             },
         },
     },
-#line 24355
+#line 24375
     [DIFFICULTY_NORMAL][TRAINER_CHANDLER] =
     {
-#line 24356
+#line 24376
         .trainerName = _("CHANDLER"),
-#line 24357
+#line 24377
         .trainerClass = TRAINER_CLASS_TUBER_M,
-#line 24358
+#line 24378
         .trainerPic = TRAINER_PIC_TUBER_M,
-#line 24359
+#line 24379
         .gender = TRAINER_GENDER_MALE,
-#line 24360
+#line 24380
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24361
+#line 24381
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24362
+#line 24382
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60624,23 +60670,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24364
+#line 24384
             .species = SPECIES_PALPITOAD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24364
+#line 24384
             .heldItem = ITEM_RINDO_BERRY,
-#line 24367
+#line 24387
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24366
+#line 24386
             .ability = ABILITY_WATER_ABSORB,
-#line 24365
+#line 24385
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 24368
+#line 24388
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24369
+#line 24389
                 MOVE_SURF,
                 MOVE_EARTH_POWER,
                 MOVE_ICE_BEAM,
@@ -60648,23 +60694,23 @@
             },
             },
             {
-#line 24374
+#line 24394
             .species = SPECIES_POLIWHIRL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24374
+#line 24394
             .heldItem = ITEM_EVIOLITE,
-#line 24377
+#line 24397
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24376
+#line 24396
             .ability = ABILITY_WATER_ABSORB,
-#line 24375
+#line 24395
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 24378
+#line 24398
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24379
+#line 24399
                 MOVE_SURF,
                 MOVE_VACUUM_WAVE,
                 MOVE_ICE_BEAM,
@@ -60673,22 +60719,22 @@
             },
         },
     },
-#line 24384
+#line 24404
     [DIFFICULTY_NORMAL][TRAINER_KALEB] =
     {
-#line 24385
+#line 24405
         .trainerName = _("KALEB"),
-#line 24386
+#line 24406
         .trainerClass = TRAINER_CLASS_POKEFAN,
-#line 24387
+#line 24407
         .trainerPic = TRAINER_PIC_POKEFAN_M,
-#line 24388
+#line 24408
         .gender = TRAINER_GENDER_MALE,
-#line 24389
+#line 24409
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_TWINS,
-#line 24390
+#line 24410
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24391
+#line 24411
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60696,23 +60742,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24393
+#line 24413
             .species = SPECIES_GOLDUCK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24393
+#line 24413
             .heldItem = ITEM_FOCUS_SASH,
-#line 24396
+#line 24416
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24395
+#line 24415
             .ability = ABILITY_MAGIC_GUARD,
-#line 24394
+#line 24414
             .lvl = 32,
             .ball = POKEBALL_COUNT,
-#line 24397
+#line 24417
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24398
+#line 24418
                 MOVE_SCALD,
                 MOVE_ICE_BEAM,
                 MOVE_PSYCHIC,
@@ -60720,23 +60766,23 @@
             },
             },
             {
-#line 24403
+#line 24423
             .species = SPECIES_DEWGONG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24403
+#line 24423
             .heldItem = ITEM_LEFTOVERS,
-#line 24406
+#line 24426
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24405
+#line 24425
             .ability = ABILITY_THICK_FAT,
-#line 24404
+#line 24424
             .lvl = 32,
             .ball = POKEBALL_COUNT,
-#line 24407
+#line 24427
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24408
+#line 24428
                 MOVE_LIQUIDATION,
                 MOVE_ICICLE_SPEAR,
                 MOVE_PLAY_ROUGH,
@@ -60745,22 +60791,22 @@
             },
         },
     },
-#line 24413
+#line 24433
     [DIFFICULTY_NORMAL][TRAINER_JOSEPH] =
     {
-#line 24414
+#line 24434
         .trainerName = _("JOSEPH"),
-#line 24415
+#line 24435
         .trainerClass = TRAINER_CLASS_GUITARIST,
-#line 24416
+#line 24436
         .trainerPic = TRAINER_PIC_GUITARIST,
-#line 24417
+#line 24437
         .gender = TRAINER_GENDER_MALE,
-#line 24418
+#line 24438
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 24419
+#line 24439
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24420
+#line 24440
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60768,23 +60814,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24422
+#line 24442
             .species = SPECIES_PINCURCHIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24422
+#line 24442
             .heldItem = ITEM_AIR_BALLOON,
-#line 24425
+#line 24445
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24424
+#line 24444
             .ability = ABILITY_LIGHTNING_ROD,
-#line 24423
+#line 24443
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24426
+#line 24446
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24427
+#line 24447
                 MOVE_THUNDERBOLT,
                 MOVE_SCALD,
                 MOVE_SLUDGE_BOMB,
@@ -60792,23 +60838,23 @@
             },
             },
             {
-#line 24432
+#line 24452
             .species = SPECIES_MANECTRIC,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24432
+#line 24452
             .heldItem = ITEM_EXPERT_BELT,
-#line 24435
+#line 24455
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24434
+#line 24454
             .ability = ABILITY_LIGHTNING_ROD,
-#line 24433
+#line 24453
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24436
+#line 24456
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24437
+#line 24457
                 MOVE_THUNDERBOLT,
                 MOVE_FLAMETHROWER,
                 MOVE_SIGNAL_BEAM,
@@ -60817,22 +60863,22 @@
             },
         },
     },
-#line 24442
+#line 24462
     [DIFFICULTY_NORMAL][TRAINER_ALYSSA] =
     {
-#line 24443
+#line 24463
         .trainerName = _("ALYSSA"),
-#line 24444
+#line 24464
         .trainerClass = TRAINER_CLASS_TRIATHLETE,
-#line 24445
+#line 24465
         .trainerPic = TRAINER_PIC_CYCLING_TRIATHLETE_F,
-#line 24446
+#line 24466
         .gender = TRAINER_GENDER_FEMALE,
-#line 24447
+#line 24467
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 24448
+#line 24468
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24449
+#line 24469
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60840,23 +60886,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24451
+#line 24471
             .species = SPECIES_INDEEDEE_F,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24451
+#line 24471
             .heldItem = ITEM_EXPERT_BELT,
-#line 24454
+#line 24474
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24453
+#line 24473
             .ability = ABILITY_PSYCHIC_SURGE,
-#line 24452
+#line 24472
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24455
+#line 24475
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24456
+#line 24476
                 MOVE_PSYSHOCK,
                 MOVE_DAZZLING_GLEAM,
                 MOVE_SHADOW_BALL,
@@ -60864,23 +60910,23 @@
             },
             },
             {
-#line 24461
+#line 24481
             .species = SPECIES_GRUMPIG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24461
+#line 24481
             .heldItem = ITEM_LEFTOVERS,
-#line 24464
+#line 24484
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24463
+#line 24483
             .ability = ABILITY_OWN_TEMPO,
-#line 24462
+#line 24482
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24465
+#line 24485
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24466
+#line 24486
                 MOVE_PSYSHOCK,
                 MOVE_POWER_GEM,
                 MOVE_SHADOW_BALL,
@@ -60889,22 +60935,22 @@
             },
         },
     },
-#line 24471
+#line 24491
     [DIFFICULTY_NORMAL][TRAINER_MARCOS] =
     {
-#line 24472
+#line 24492
         .trainerName = _("MARCOS"),
-#line 24473
+#line 24493
         .trainerClass = TRAINER_CLASS_GUITARIST,
-#line 24474
+#line 24494
         .trainerPic = TRAINER_PIC_GUITARIST,
-#line 24475
+#line 24495
         .gender = TRAINER_GENDER_MALE,
-#line 24476
+#line 24496
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 24477
+#line 24497
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24478
+#line 24498
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -60912,23 +60958,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24480
+#line 24500
             .species = SPECIES_LAPRAS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24480
+#line 24500
             .heldItem = ITEM_THROAT_SPRAY,
-#line 24483
+#line 24503
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24482
+#line 24502
             .ability = ABILITY_SERENE_GRACE,
-#line 24481
+#line 24501
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24484
+#line 24504
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24485
+#line 24505
                 MOVE_SPARKLING_ARIA,
                 MOVE_ICE_BEAM,
                 MOVE_ALLURING_VOICE,
@@ -60936,23 +60982,23 @@
             },
             },
             {
-#line 24490
+#line 24510
             .species = SPECIES_ELECTRODE_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24490
+#line 24510
             .heldItem = ITEM_AIR_BALLOON,
-#line 24493
+#line 24513
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24492
+#line 24512
             .ability = ABILITY_AFTERMATH,
-#line 24491
+#line 24511
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24494
+#line 24514
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24495
+#line 24515
                 MOVE_THUNDERBOLT,
                 MOVE_SIGNAL_BEAM,
                 MOVE_ENERGY_BALL,
@@ -60960,23 +61006,23 @@
             },
             },
             {
-#line 24500
+#line 24520
             .species = SPECIES_BOUFFALANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24500
+#line 24520
             .heldItem = ITEM_EXPERT_BELT,
-#line 24503
+#line 24523
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24502
+#line 24522
             .ability = ABILITY_SOUNDPROOF,
-#line 24501
+#line 24521
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 24504
+#line 24524
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24505
+#line 24525
                 MOVE_TAKE_DOWN,
                 MOVE_ZEN_HEADBUTT,
                 MOVE_STOMPING_TANTRUM,
@@ -60985,22 +61031,22 @@
             },
         },
     },
-#line 24510
+#line 24530
     [DIFFICULTY_NORMAL][TRAINER_RHETT] =
     {
-#line 24511
+#line 24531
         .trainerName = _("RHETT"),
-#line 24512
+#line 24532
         .trainerClass = TRAINER_CLASS_BLACK_BELT,
-#line 24513
+#line 24533
         .trainerPic = TRAINER_PIC_BLACK_BELT,
-#line 24514
+#line 24534
         .gender = TRAINER_GENDER_MALE,
-#line 24515
+#line 24535
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 24516
+#line 24536
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24517
+#line 24537
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61008,63 +61054,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24519
+#line 24539
             .species = SPECIES_COMBUSKEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24519
+#line 24539
             .heldItem = ITEM_FOCUS_SASH,
-#line 24522
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24521
-            .ability = ABILITY_SPEED_BOOST,
-#line 24520
-            .lvl = 31,
-            .ball = POKEBALL_COUNT,
-#line 24523
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24524
-                MOVE_BLAZE_KICK,
-                MOVE_SKY_UPPERCUT,
-                MOVE_ROCK_SLIDE,
-                MOVE_DETECT,
-            },
-            },
-            {
-#line 24529
-            .species = SPECIES_MONFERNO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24529
-            .heldItem = ITEM_PUNCHING_GLOVE,
-#line 24532
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24531
-            .ability = ABILITY_IRON_FIST,
-#line 24530
-            .lvl = 31,
-            .ball = POKEBALL_COUNT,
-#line 24533
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24534
-                MOVE_FIRE_PUNCH,
-                MOVE_THUNDER_PUNCH,
-                MOVE_DRAIN_PUNCH,
-                MOVE_POWER_UP_PUNCH,
-            },
-            },
-            {
-#line 24539
-            .species = SPECIES_PIGNITE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24539
-            .heldItem = ITEM_EVIOLITE,
 #line 24542
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24541
-            .ability = ABILITY_BLAZE,
+            .ability = ABILITY_SPEED_BOOST,
 #line 24540
             .lvl = 31,
             .ball = POKEBALL_COUNT,
@@ -61073,6 +61071,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24544
+                MOVE_BLAZE_KICK,
+                MOVE_SKY_UPPERCUT,
+                MOVE_ROCK_SLIDE,
+                MOVE_DETECT,
+            },
+            },
+            {
+#line 24549
+            .species = SPECIES_MONFERNO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24549
+            .heldItem = ITEM_PUNCHING_GLOVE,
+#line 24552
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24551
+            .ability = ABILITY_IRON_FIST,
+#line 24550
+            .lvl = 31,
+            .ball = POKEBALL_COUNT,
+#line 24553
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24554
+                MOVE_FIRE_PUNCH,
+                MOVE_THUNDER_PUNCH,
+                MOVE_DRAIN_PUNCH,
+                MOVE_POWER_UP_PUNCH,
+            },
+            },
+            {
+#line 24559
+            .species = SPECIES_PIGNITE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24559
+            .heldItem = ITEM_EVIOLITE,
+#line 24562
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24561
+            .ability = ABILITY_BLAZE,
+#line 24560
+            .lvl = 31,
+            .ball = POKEBALL_COUNT,
+#line 24563
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24564
                 MOVE_FIRE_PUNCH,
                 MOVE_DRAIN_PUNCH,
                 MOVE_BULK_UP,
@@ -61081,22 +61127,22 @@
             },
         },
     },
-#line 24549
+#line 24569
     [DIFFICULTY_NORMAL][TRAINER_TYRON] =
     {
-#line 24550
+#line 24570
         .trainerName = _("TYRON"),
-#line 24551
+#line 24571
         .trainerClass = TRAINER_CLASS_CAMPER,
-#line 24552
+#line 24572
         .trainerPic = TRAINER_PIC_CAMPER,
-#line 24553
+#line 24573
         .gender = TRAINER_GENDER_MALE,
-#line 24554
+#line 24574
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 24555
+#line 24575
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24556
+#line 24576
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61104,23 +61150,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24558
+#line 24578
             .species = SPECIES_SAWSBUCK_SUMMER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24558
+#line 24578
             .heldItem = ITEM_LEFTOVERS,
-#line 24561
+#line 24581
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24560
+#line 24580
             .ability = ABILITY_SAP_SIPPER,
-#line 24559
+#line 24579
             .lvl = 38,
             .ball = POKEBALL_COUNT,
-#line 24562
+#line 24582
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24563
+#line 24583
                 MOVE_PETAL_BLIZZARD,
                 MOVE_WILD_CHARGE,
                 MOVE_PLAY_ROUGH,
@@ -61128,23 +61174,23 @@
             },
             },
             {
-#line 24568
+#line 24588
             .species = SPECIES_GOGOAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24568
+#line 24588
             .heldItem = ITEM_ASSAULT_VEST,
-#line 24571
+#line 24591
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24570
+#line 24590
             .ability = ABILITY_SAP_SIPPER,
-#line 24569
+#line 24589
             .lvl = 38,
             .ball = POKEBALL_COUNT,
-#line 24572
+#line 24592
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24573
+#line 24593
                 MOVE_PETAL_BLIZZARD,
                 MOVE_WILD_CHARGE,
                 MOVE_HORN_LEECH,
@@ -61153,22 +61199,22 @@
             },
         },
     },
-#line 24578
+#line 24598
     [DIFFICULTY_NORMAL][TRAINER_CELINA] =
     {
-#line 24579
+#line 24599
         .trainerName = _("CELINA"),
-#line 24580
+#line 24600
         .trainerClass = TRAINER_CLASS_AROMA_LADY,
-#line 24581
+#line 24601
         .trainerPic = TRAINER_PIC_AROMA_LADY,
-#line 24582
+#line 24602
         .gender = TRAINER_GENDER_FEMALE,
-#line 24583
+#line 24603
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 24584
+#line 24604
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24585
+#line 24605
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61176,23 +61222,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24587
+#line 24607
             .species = SPECIES_SAWSBUCK_WINTER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24587
+#line 24607
             .heldItem = ITEM_LEFTOVERS,
-#line 24590
+#line 24610
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24589
+#line 24609
             .ability = ABILITY_SAP_SIPPER,
-#line 24588
+#line 24608
             .lvl = 38,
             .ball = POKEBALL_COUNT,
-#line 24591
+#line 24611
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24592
+#line 24612
                 MOVE_PETAL_BLIZZARD,
                 MOVE_WILD_CHARGE,
                 MOVE_PLAY_ROUGH,
@@ -61200,23 +61246,23 @@
             },
             },
             {
-#line 24597
+#line 24617
             .species = SPECIES_VICTREEBEL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24597
+#line 24617
             .heldItem = ITEM_FOCUS_SASH,
-#line 24600
+#line 24620
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24599
+#line 24619
             .ability = ABILITY_SAP_SIPPER,
-#line 24598
+#line 24618
             .lvl = 38,
             .ball = POKEBALL_COUNT,
-#line 24601
+#line 24621
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24602
+#line 24622
                 MOVE_PETAL_BLIZZARD,
                 MOVE_POISON_JAB,
                 MOVE_KNOCK_OFF,
@@ -61225,22 +61271,22 @@
             },
         },
     },
-#line 24607
+#line 24627
     [DIFFICULTY_NORMAL][TRAINER_BIANCA] =
     {
-#line 24608
+#line 24628
         .trainerName = _("BIANCA"),
-#line 24609
+#line 24629
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 24610
+#line 24630
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 24611
+#line 24631
         .gender = TRAINER_GENDER_FEMALE,
-#line 24612
+#line 24632
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24613
+#line 24633
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24614
+#line 24634
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61248,23 +61294,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24616
+#line 24636
             .species = SPECIES_ARAQUANID,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24616
+#line 24636
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 24619
+#line 24639
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24618
+#line 24638
             .ability = ABILITY_WATER_BUBBLE,
-#line 24617
+#line 24637
             .lvl = 37,
             .ball = POKEBALL_COUNT,
-#line 24620
+#line 24640
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24621
+#line 24641
                 MOVE_LEECH_LIFE,
                 MOVE_LIQUIDATION,
                 MOVE_STICKY_WEB,
@@ -61272,63 +61318,15 @@
             },
             },
             {
-#line 24626
+#line 24646
             .species = SPECIES_DURANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24626
+#line 24646
             .heldItem = ITEM_LIECHI_BERRY,
-#line 24629
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24628
-            .ability = ABILITY_STURDY,
-#line 24627
-            .lvl = 37,
-            .ball = POKEBALL_COUNT,
-#line 24630
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24631
-                MOVE_X_SCISSOR,
-                MOVE_IRON_HEAD,
-                MOVE_STONE_EDGE,
-                MOVE_DRILL_RUN,
-            },
-            },
-            {
-#line 24636
-            .species = SPECIES_VANILLUXE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24636
-            .heldItem = ITEM_WATER_GEM,
-#line 24639
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24638
-            .ability = ABILITY_FILTER,
-#line 24637
-            .lvl = 37,
-            .ball = POKEBALL_COUNT,
-#line 24640
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24641
-                MOVE_ICE_BEAM,
-                MOVE_FREEZE_DRY,
-                MOVE_WATER_PULSE,
-                MOVE_MIRROR_COAT,
-            },
-            },
-            {
-#line 24646
-            .species = SPECIES_SLURPUFF,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24646
-            .heldItem = ITEM_SITRUS_BERRY,
 #line 24649
-            .iv = TRAINER_PARTY_IVS(30, 31, 31, 31, 31, 31),
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24648
-            .ability = ABILITY_UNBURDEN,
+            .ability = ABILITY_STURDY,
 #line 24647
             .lvl = 37,
             .ball = POKEBALL_COUNT,
@@ -61337,6 +61335,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24651
+                MOVE_X_SCISSOR,
+                MOVE_IRON_HEAD,
+                MOVE_STONE_EDGE,
+                MOVE_DRILL_RUN,
+            },
+            },
+            {
+#line 24656
+            .species = SPECIES_VANILLUXE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24656
+            .heldItem = ITEM_WATER_GEM,
+#line 24659
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24658
+            .ability = ABILITY_FILTER,
+#line 24657
+            .lvl = 37,
+            .ball = POKEBALL_COUNT,
+#line 24660
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24661
+                MOVE_ICE_BEAM,
+                MOVE_FREEZE_DRY,
+                MOVE_WATER_PULSE,
+                MOVE_MIRROR_COAT,
+            },
+            },
+            {
+#line 24666
+            .species = SPECIES_SLURPUFF,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24666
+            .heldItem = ITEM_SITRUS_BERRY,
+#line 24669
+            .iv = TRAINER_PARTY_IVS(30, 31, 31, 31, 31, 31),
+#line 24668
+            .ability = ABILITY_UNBURDEN,
+#line 24667
+            .lvl = 37,
+            .ball = POKEBALL_COUNT,
+#line 24670
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24671
                 MOVE_PLAY_ROUGH,
                 MOVE_DRAIN_PUNCH,
                 MOVE_BELLY_DRUM,
@@ -61345,22 +61391,22 @@
             },
         },
     },
-#line 24656
+#line 24676
     [DIFFICULTY_NORMAL][TRAINER_HAYDEN] =
     {
-#line 24657
+#line 24677
         .trainerName = _("HAYDEN"),
-#line 24658
+#line 24678
         .trainerClass = TRAINER_CLASS_KINDLER,
-#line 24659
+#line 24679
         .trainerPic = TRAINER_PIC_KINDLER,
-#line 24660
+#line 24680
         .gender = TRAINER_GENDER_MALE,
-#line 24661
+#line 24681
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 24662
+#line 24682
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24663
+#line 24683
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61368,23 +61414,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24665
+#line 24685
             .species = SPECIES_INCINEROAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24665
+#line 24685
             .heldItem = ITEM_LEFTOVERS,
-#line 24668
+#line 24688
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24667
+#line 24687
             .ability = ABILITY_INTIMIDATE,
-#line 24666
+#line 24686
             .lvl = 37,
             .ball = POKEBALL_COUNT,
-#line 24669
+#line 24689
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24670
+#line 24690
                 MOVE_FIRE_PUNCH,
                 MOVE_DARKEST_LARIAT,
                 MOVE_THUNDER_PUNCH,
@@ -61392,23 +61438,23 @@
             },
             },
             {
-#line 24675
+#line 24695
             .species = SPECIES_CHARIZARD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24675
+#line 24695
             .heldItem = ITEM_CHARTI_BERRY,
-#line 24678
+#line 24698
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24677
+#line 24697
             .ability = ABILITY_BLAZE,
-#line 24676
+#line 24696
             .lvl = 37,
             .ball = POKEBALL_COUNT,
-#line 24679
+#line 24699
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24680
+#line 24700
                 MOVE_FLAMETHROWER,
                 MOVE_AIR_SLASH,
                 MOVE_SCORCHING_SANDS,
@@ -61416,23 +61462,23 @@
             },
             },
             {
-#line 24685
+#line 24705
             .species = SPECIES_TYPHLOSION_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24685
+#line 24705
             .heldItem = ITEM_POWER_HERB,
-#line 24688
+#line 24708
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24687
+#line 24707
             .ability = ABILITY_BLAZE,
-#line 24686
+#line 24706
             .lvl = 37,
             .ball = POKEBALL_COUNT,
-#line 24689
+#line 24709
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24690
+#line 24710
                 MOVE_FLAMETHROWER,
                 MOVE_SHADOW_BALL,
                 MOVE_SCORCHING_SANDS,
@@ -61441,22 +61487,22 @@
             },
         },
     },
-#line 24695
+#line 24715
     [DIFFICULTY_NORMAL][TRAINER_SOPHIE] =
     {
-#line 24696
+#line 24716
         .trainerName = _("SOPHIE"),
-#line 24697
+#line 24717
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 24698
+#line 24718
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 24699
+#line 24719
         .gender = TRAINER_GENDER_FEMALE,
-#line 24700
+#line 24720
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24701
+#line 24721
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24702
+#line 24722
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61464,63 +61510,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24704
+#line 24724
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24704
+#line 24724
             .heldItem = ITEM_RED_CARD,
-#line 24707
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24706
-            .ability = ABILITY_STURDY,
-#line 24705
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24708
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24709
-                MOVE_DRILL_PECK,
-                MOVE_BODY_PRESS,
-                MOVE_SPIKES,
-                MOVE_STEALTH_ROCK,
-            },
-            },
-            {
-#line 24714
-            .species = SPECIES_MASQUERAIN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24714
-            .heldItem = ITEM_FOCUS_SASH,
-#line 24717
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24716
-            .ability = ABILITY_INTIMIDATE,
-#line 24715
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24718
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24719
-                MOVE_BUG_BUZZ,
-                MOVE_HYDRO_PUMP,
-                MOVE_AIR_SLASH,
-                MOVE_QUIVER_DANCE,
-            },
-            },
-            {
-#line 24724
-            .species = SPECIES_DUGTRIO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24724
-            .heldItem = ITEM_CHOICE_BAND,
 #line 24727
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24726
-            .ability = ABILITY_ARENA_TRAP,
+            .ability = ABILITY_STURDY,
 #line 24725
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -61529,28 +61527,76 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24729
+                MOVE_DRILL_PECK,
+                MOVE_BODY_PRESS,
+                MOVE_SPIKES,
+                MOVE_STEALTH_ROCK,
+            },
+            },
+            {
+#line 24734
+            .species = SPECIES_MASQUERAIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24734
+            .heldItem = ITEM_FOCUS_SASH,
+#line 24737
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24736
+            .ability = ABILITY_INTIMIDATE,
+#line 24735
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24738
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24739
+                MOVE_BUG_BUZZ,
+                MOVE_HYDRO_PUMP,
+                MOVE_AIR_SLASH,
+                MOVE_QUIVER_DANCE,
+            },
+            },
+            {
+#line 24744
+            .species = SPECIES_DUGTRIO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24744
+            .heldItem = ITEM_CHOICE_BAND,
+#line 24747
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24746
+            .ability = ABILITY_ARENA_TRAP,
+#line 24745
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24748
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24749
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
             },
             },
             {
-#line 24732
+#line 24752
             .species = SPECIES_LYCANROC_DUSK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24732
+#line 24752
             .heldItem = ITEM_LIFE_ORB,
-#line 24735
+#line 24755
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24734
+#line 24754
             .ability = ABILITY_TOUGH_CLAWS,
-#line 24733
+#line 24753
             .lvl = 40,
             .ball = POKEBALL_COUNT,
-#line 24736
+#line 24756
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24737
+#line 24757
                 MOVE_ACCELEROCK,
                 MOVE_CLOSE_COMBAT,
                 MOVE_PLAY_ROUGH,
@@ -61559,22 +61605,22 @@
             },
         },
     },
-#line 24742
+#line 24762
     [DIFFICULTY_NORMAL][TRAINER_COBY] =
     {
-#line 24743
+#line 24763
         .trainerName = _("COBY"),
-#line 24744
+#line 24764
         .trainerClass = TRAINER_CLASS_BIRD_KEEPER,
-#line 24745
+#line 24765
         .trainerPic = TRAINER_PIC_BIRD_KEEPER,
-#line 24746
+#line 24766
         .gender = TRAINER_GENDER_MALE,
-#line 24747
+#line 24767
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 24748
+#line 24768
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24749
+#line 24769
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61582,23 +61628,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24751
+#line 24771
             .species = SPECIES_GLISCOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24751
+#line 24771
             .heldItem = ITEM_YACHE_BERRY,
-#line 24754
+#line 24774
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24753
+#line 24773
             .ability = ABILITY_HYPER_CUTTER,
-#line 24752
+#line 24772
             .lvl = 40,
             .ball = POKEBALL_COUNT,
-#line 24755
+#line 24775
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24756
+#line 24776
                 MOVE_STONE_EDGE,
                 MOVE_DUAL_WINGBEAT,
                 MOVE_EARTHQUAKE,
@@ -61606,63 +61652,15 @@
             },
             },
             {
-#line 24761
+#line 24781
             .species = SPECIES_BOMBIRDIER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24761
+#line 24781
             .heldItem = ITEM_LIFE_ORB,
-#line 24764
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24763
-            .ability = ABILITY_ROCKY_PAYLOAD,
-#line 24762
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24765
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24766
-                MOVE_STONE_EDGE,
-                MOVE_DUAL_WINGBEAT,
-                MOVE_KNOCK_OFF,
-                MOVE_DRILL_RUN,
-            },
-            },
-            {
-#line 24771
-            .species = SPECIES_CORVIKNIGHT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24771
-            .heldItem = ITEM_LEFTOVERS,
-#line 24774
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24773
-            .ability = ABILITY_UNNERVE,
-#line 24772
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24775
-            .nature = NATURE_IMPISH,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24776
-                MOVE_DRILL_RUN,
-                MOVE_BULK_UP,
-                MOVE_ROOST,
-                MOVE_POWER_TRIP,
-            },
-            },
-            {
-#line 24781
-            .species = SPECIES_HAWLUCHA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24781
-            .heldItem = ITEM_MUSCLE_BAND,
 #line 24784
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24783
-            .ability = ABILITY_MOLD_BREAKER,
+            .ability = ABILITY_ROCKY_PAYLOAD,
 #line 24782
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -61671,6 +61669,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24786
+                MOVE_STONE_EDGE,
+                MOVE_DUAL_WINGBEAT,
+                MOVE_KNOCK_OFF,
+                MOVE_DRILL_RUN,
+            },
+            },
+            {
+#line 24791
+            .species = SPECIES_CORVIKNIGHT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24791
+            .heldItem = ITEM_LEFTOVERS,
+#line 24794
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24793
+            .ability = ABILITY_UNNERVE,
+#line 24792
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24795
+            .nature = NATURE_IMPISH,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24796
+                MOVE_DRILL_RUN,
+                MOVE_BULK_UP,
+                MOVE_ROOST,
+                MOVE_POWER_TRIP,
+            },
+            },
+            {
+#line 24801
+            .species = SPECIES_HAWLUCHA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24801
+            .heldItem = ITEM_MUSCLE_BAND,
+#line 24804
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24803
+            .ability = ABILITY_MOLD_BREAKER,
+#line 24802
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24805
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24806
                 MOVE_DRAIN_PUNCH,
                 MOVE_DUAL_WINGBEAT,
                 MOVE_FLYING_PRESS,
@@ -61679,22 +61725,22 @@
             },
         },
     },
-#line 24791
+#line 24811
     [DIFFICULTY_NORMAL][TRAINER_LAWRENCE] =
     {
-#line 24792
+#line 24812
         .trainerName = _("LAWRENCE"),
-#line 24793
+#line 24813
         .trainerClass = TRAINER_CLASS_CAMPER,
-#line 24794
+#line 24814
         .trainerPic = TRAINER_PIC_CAMPER,
-#line 24795
+#line 24815
         .gender = TRAINER_GENDER_MALE,
-#line 24796
+#line 24816
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 24797
+#line 24817
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24798
+#line 24818
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61702,63 +61748,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24800
+#line 24820
             .species = SPECIES_ELDEGOSS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24800
+#line 24820
             .heldItem = ITEM_FOCUS_SASH,
-#line 24803
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24802
-            .ability = ABILITY_COTTON_DOWN,
-#line 24801
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24804
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24805
-                MOVE_ENERGY_BALL,
-                MOVE_HYPER_VOICE,
-                MOVE_SLEEP_POWDER,
-                MOVE_ATTRACT,
-            },
-            },
-            {
-#line 24810
-            .species = SPECIES_NIDOQUEEN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24810
-            .heldItem = ITEM_LIFE_ORB,
-#line 24813
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24812
-            .ability = ABILITY_SHEER_FORCE,
-#line 24811
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24814
-            .nature = NATURE_HASTY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24815
-                MOVE_POISON_JAB,
-                MOVE_ICE_PUNCH,
-                MOVE_EARTH_POWER,
-                MOVE_FLAMETHROWER,
-            },
-            },
-            {
-#line 24820
-            .species = SPECIES_COFAGRIGUS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24820
-            .heldItem = ITEM_LEFTOVERS,
 #line 24823
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24822
-            .ability = ABILITY_MUMMY,
+            .ability = ABILITY_COTTON_DOWN,
 #line 24821
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -61767,6 +61765,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24825
+                MOVE_ENERGY_BALL,
+                MOVE_HYPER_VOICE,
+                MOVE_SLEEP_POWDER,
+                MOVE_ATTRACT,
+            },
+            },
+            {
+#line 24830
+            .species = SPECIES_NIDOQUEEN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24830
+            .heldItem = ITEM_LIFE_ORB,
+#line 24833
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24832
+            .ability = ABILITY_SHEER_FORCE,
+#line 24831
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24834
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24835
+                MOVE_POISON_JAB,
+                MOVE_ICE_PUNCH,
+                MOVE_EARTH_POWER,
+                MOVE_FLAMETHROWER,
+            },
+            },
+            {
+#line 24840
+            .species = SPECIES_COFAGRIGUS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24840
+            .heldItem = ITEM_LEFTOVERS,
+#line 24843
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24842
+            .ability = ABILITY_MUMMY,
+#line 24841
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24844
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24845
                 MOVE_SHADOW_BALL,
                 MOVE_BODY_PRESS,
                 MOVE_IRON_DEFENSE,
@@ -61774,23 +61820,23 @@
             },
             },
             {
-#line 24830
+#line 24850
             .species = SPECIES_DUBWOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24830
+#line 24850
             .heldItem = ITEM_ASSAULT_VEST,
-#line 24833
+#line 24853
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24832
+#line 24852
             .ability = ABILITY_FLUFFY,
-#line 24831
+#line 24851
             .lvl = 40,
             .ball = POKEBALL_COUNT,
-#line 24834
+#line 24854
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24835
+#line 24855
                 MOVE_DOUBLE_EDGE,
                 MOVE_HORN_LEECH,
                 MOVE_WILD_CHARGE,
@@ -61799,22 +61845,22 @@
             },
         },
     },
-#line 24840
+#line 24860
     [DIFFICULTY_NORMAL][TRAINER_WYATT] =
     {
-#line 24841
+#line 24861
         .trainerName = _("WYATT"),
-#line 24842
+#line 24862
         .trainerClass = TRAINER_CLASS_POKEMANIAC,
-#line 24843
+#line 24863
         .trainerPic = TRAINER_PIC_POKEMANIAC,
-#line 24844
+#line 24864
         .gender = TRAINER_GENDER_MALE,
-#line 24845
+#line 24865
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 24846
+#line 24866
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24847
+#line 24867
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61822,63 +61868,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24849
+#line 24869
             .species = SPECIES_TAUROS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24849
+#line 24869
             .heldItem = ITEM_CHOICE_BAND,
-#line 24852
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24851
-            .ability = ABILITY_INTIMIDATE,
-#line 24850
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24853
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24854
-                MOVE_RAGING_BULL,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_EARTHQUAKE,
-                MOVE_STONE_EDGE,
-            },
-            },
-            {
-#line 24859
-            .species = SPECIES_RHYDON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24859
-            .heldItem = ITEM_EVIOLITE,
-#line 24862
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24861
-            .ability = ABILITY_RECKLESS,
-#line 24860
-            .lvl = 40,
-            .ball = POKEBALL_COUNT,
-#line 24863
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 24864
-                MOVE_STONE_EDGE,
-                MOVE_MEGAHORN,
-                MOVE_EARTHQUAKE,
-                MOVE_SUPERCELL_SLAM,
-            },
-            },
-            {
-#line 24869
-            .species = SPECIES_KINGLER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24869
-            .heldItem = ITEM_LIFE_ORB,
 #line 24872
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 24871
-            .ability = ABILITY_SHEER_FORCE,
+            .ability = ABILITY_INTIMIDATE,
 #line 24870
             .lvl = 40,
             .ball = POKEBALL_COUNT,
@@ -61887,6 +61885,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 24874
+                MOVE_RAGING_BULL,
+                MOVE_ZEN_HEADBUTT,
+                MOVE_EARTHQUAKE,
+                MOVE_STONE_EDGE,
+            },
+            },
+            {
+#line 24879
+            .species = SPECIES_RHYDON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24879
+            .heldItem = ITEM_EVIOLITE,
+#line 24882
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24881
+            .ability = ABILITY_RECKLESS,
+#line 24880
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24883
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24884
+                MOVE_STONE_EDGE,
+                MOVE_MEGAHORN,
+                MOVE_EARTHQUAKE,
+                MOVE_SUPERCELL_SLAM,
+            },
+            },
+            {
+#line 24889
+            .species = SPECIES_KINGLER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 24889
+            .heldItem = ITEM_LIFE_ORB,
+#line 24892
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 24891
+            .ability = ABILITY_SHEER_FORCE,
+#line 24890
+            .lvl = 40,
+            .ball = POKEBALL_COUNT,
+#line 24893
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 24894
                 MOVE_LIQUIDATION,
                 MOVE_ROCK_SLIDE,
                 MOVE_ICICLE_CRASH,
@@ -61894,23 +61940,23 @@
             },
             },
             {
-#line 24879
+#line 24899
             .species = SPECIES_HYPNO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24879
+#line 24899
             .heldItem = ITEM_BLUNDER_POLICY,
-#line 24882
+#line 24902
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24881
+#line 24901
             .ability = ABILITY_INNER_FOCUS,
-#line 24880
+#line 24900
             .lvl = 40,
             .ball = POKEBALL_COUNT,
-#line 24883
+#line 24903
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24884
+#line 24904
                 MOVE_PSYSHOCK,
                 MOVE_HYPNOSIS,
                 MOVE_FOCUS_BLAST,
@@ -61919,22 +61965,22 @@
             },
         },
     },
-#line 24889
+#line 24909
     [DIFFICULTY_NORMAL][TRAINER_ANGELINA] =
     {
-#line 24890
+#line 24910
         .trainerName = _("ANGELINA"),
-#line 24891
+#line 24911
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 24892
+#line 24912
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 24893
+#line 24913
         .gender = TRAINER_GENDER_FEMALE,
-#line 24894
+#line 24914
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24895
+#line 24915
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24896
+#line 24916
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -61942,23 +61988,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24898
+#line 24918
             .species = SPECIES_STARMIE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24898
+#line 24918
             .heldItem = ITEM_ZOOM_LENS,
-#line 24901
+#line 24921
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 24900
+#line 24920
             .ability = ABILITY_ANALYTIC,
-#line 24899
+#line 24919
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 24902
+#line 24922
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24903
+#line 24923
                 MOVE_HYDRO_PUMP,
                 MOVE_THUNDER,
                 MOVE_BLIZZARD,
@@ -61966,23 +62012,23 @@
             },
             },
             {
-#line 24908
+#line 24928
             .species = SPECIES_BEHEEYEM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24908
+#line 24928
             .heldItem = ITEM_ZOOM_LENS,
-#line 24911
+#line 24931
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 24910
+#line 24930
             .ability = ABILITY_ANALYTIC,
-#line 24909
+#line 24929
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 24912
+#line 24932
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24913
+#line 24933
                 MOVE_PSYCHIC,
                 MOVE_THUNDER,
                 MOVE_FOCUS_BLAST,
@@ -61991,22 +62037,22 @@
             },
         },
     },
-#line 24918
+#line 24938
     [DIFFICULTY_NORMAL][TRAINER_KAI] =
     {
-#line 24919
+#line 24939
         .trainerName = _("KAI"),
-#line 24920
+#line 24940
         .trainerClass = TRAINER_CLASS_FISHERMAN,
-#line 24921
+#line 24941
         .trainerPic = TRAINER_PIC_FISHERMAN,
-#line 24922
+#line 24942
         .gender = TRAINER_GENDER_MALE,
-#line 24923
+#line 24943
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 24924
+#line 24944
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24925
+#line 24945
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62014,23 +62060,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24927
+#line 24947
             .species = SPECIES_INTELEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24927
+#line 24947
             .heldItem = ITEM_SCOPE_LENS,
-#line 24930
+#line 24950
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24929
+#line 24949
             .ability = ABILITY_SNIPER,
-#line 24928
+#line 24948
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 24931
+#line 24951
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24932
+#line 24952
                 MOVE_SNIPE_SHOT,
                 MOVE_ICE_BEAM,
                 MOVE_SHADOW_BALL,
@@ -62038,23 +62084,23 @@
             },
             },
             {
-#line 24937
+#line 24957
             .species = SPECIES_FERALIGATR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24937
+#line 24957
             .heldItem = ITEM_LIFE_ORB,
-#line 24940
+#line 24960
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24939
+#line 24959
             .ability = ABILITY_SHEER_FORCE,
-#line 24938
+#line 24958
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 24941
+#line 24961
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24942
+#line 24962
                 MOVE_LIQUIDATION,
                 MOVE_ICE_PUNCH,
                 MOVE_THUNDER_PUNCH,
@@ -62062,23 +62108,23 @@
             },
             },
             {
-#line 24947
+#line 24967
             .species = SPECIES_BLASTOISE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24947
+#line 24967
             .heldItem = ITEM_WHITE_HERB,
-#line 24950
+#line 24970
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24949
+#line 24969
             .ability = ABILITY_SHELL_ARMOR,
-#line 24948
+#line 24968
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 24951
+#line 24971
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24952
+#line 24972
                 MOVE_LIQUIDATION,
                 MOVE_ICE_PUNCH,
                 MOVE_EARTHQUAKE,
@@ -62087,22 +62133,22 @@
             },
         },
     },
-#line 24957
+#line 24977
     [DIFFICULTY_NORMAL][TRAINER_CHARLOTTE] =
     {
-#line 24958
+#line 24978
         .trainerName = _("CHARLOTTE"),
-#line 24959
+#line 24979
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 24960
+#line 24980
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 24961
+#line 24981
         .gender = TRAINER_GENDER_FEMALE,
-#line 24962
+#line 24982
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 24963
+#line 24983
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24964
+#line 24984
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62110,23 +62156,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24966
+#line 24986
             .species = SPECIES_SLOWKING,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24966
+#line 24986
             .heldItem = ITEM_ZOOM_LENS,
-#line 24969
+#line 24989
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 24968
+#line 24988
             .ability = ABILITY_ANALYTIC,
-#line 24967
+#line 24987
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 24970
+#line 24990
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24971
+#line 24991
                 MOVE_HYDRO_PUMP,
                 MOVE_FIRE_BLAST,
                 MOVE_FOCUS_BLAST,
@@ -62134,23 +62180,23 @@
             },
             },
             {
-#line 24976
+#line 24996
             .species = SPECIES_MAGNEZONE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24976
+#line 24996
             .heldItem = ITEM_ZOOM_LENS,
-#line 24979
+#line 24999
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 24978
+#line 24998
             .ability = ABILITY_ANALYTIC,
-#line 24977
+#line 24997
             .lvl = 43,
             .ball = POKEBALL_COUNT,
-#line 24980
+#line 25000
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 24981
+#line 25001
                 MOVE_FLASH_CANNON,
                 MOVE_THUNDER,
                 MOVE_MAGNET_RISE,
@@ -62159,22 +62205,22 @@
             },
         },
     },
-#line 24986
+#line 25006
     [DIFFICULTY_NORMAL][TRAINER_DEANDRE] =
     {
-#line 24987
+#line 25007
         .trainerName = _("DEANDRE"),
-#line 24988
+#line 25008
         .trainerClass = TRAINER_CLASS_YOUNGSTER,
-#line 24989
+#line 25009
         .trainerPic = TRAINER_PIC_YOUNGSTER,
-#line 24990
+#line 25010
         .gender = TRAINER_GENDER_MALE,
-#line 24991
+#line 25011
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 24992
+#line 25012
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 24993
+#line 25013
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62182,23 +62228,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 24995
+#line 25015
             .species = SPECIES_DREDNAW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 24995
+#line 25015
             .heldItem = ITEM_RINDO_BERRY,
-#line 24998
+#line 25018
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 24997
+#line 25017
             .ability = ABILITY_STRONG_JAW,
-#line 24996
+#line 25016
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 24999
+#line 25019
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25000
+#line 25020
                 MOVE_WATERFALL,
                 MOVE_ICE_FANG,
                 MOVE_ROCK_SLIDE,
@@ -62207,22 +62253,22 @@
             },
         },
     },
-#line 25005
+#line 25025
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_1] =
     {
-#line 25006
+#line 25026
         .trainerName = _("Grunt"),
-#line 25007
+#line 25027
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25008
+#line 25028
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25009
+#line 25029
         .gender = TRAINER_GENDER_MALE,
-#line 25010
+#line 25030
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25011
+#line 25031
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25012
+#line 25032
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62230,63 +62276,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25014
+#line 25034
             .species = SPECIES_FORRETRESS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25014
+#line 25034
             .heldItem = ITEM_RED_CARD,
-#line 25017
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25016
-            .ability = ABILITY_STURDY,
-#line 25015
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25018
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25019
-                MOVE_LEECH_LIFE,
-                MOVE_IRON_HEAD,
-                MOVE_EXPLOSION,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 25024
-            .species = SPECIES_KOMMO_O,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25024
-            .heldItem = ITEM_ROSELI_BERRY,
-#line 25027
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25026
-            .ability = ABILITY_SOUNDPROOF,
-#line 25025
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25028
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25029
-                MOVE_DRAGON_TAIL,
-                MOVE_CIRCLE_THROW,
-                MOVE_IRON_HEAD,
-                MOVE_DRAGON_RUSH,
-            },
-            },
-            {
-#line 25034
-            .species = SPECIES_HYPNO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25034
-            .heldItem = ITEM_BLUNDER_POLICY,
 #line 25037
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25036
-            .ability = ABILITY_INNER_FOCUS,
+            .ability = ABILITY_STURDY,
 #line 25035
             .lvl = 69,
             .ball = POKEBALL_COUNT,
@@ -62295,46 +62293,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25039
-                MOVE_HYPNOSIS,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_BULK_UP,
-                MOVE_DRAIN_PUNCH,
-            },
-            },
-            {
-#line 25044
-            .species = SPECIES_AVALUGG,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25044
-            .heldItem = ITEM_ROWAP_BERRY,
-#line 25047
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25046
-            .ability = ABILITY_STURDY,
-#line 25045
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25048
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25049
-                MOVE_CURSE,
-                MOVE_RECOVER,
-                MOVE_MOUNTAIN_GALE,
+                MOVE_LEECH_LIFE,
+                MOVE_IRON_HEAD,
+                MOVE_EXPLOSION,
                 MOVE_EARTHQUAKE,
             },
             },
             {
+#line 25044
+            .species = SPECIES_KOMMO_O,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25044
+            .heldItem = ITEM_ROSELI_BERRY,
+#line 25047
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25046
+            .ability = ABILITY_SOUNDPROOF,
+#line 25045
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25048
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25049
+                MOVE_DRAGON_TAIL,
+                MOVE_CIRCLE_THROW,
+                MOVE_IRON_HEAD,
+                MOVE_DRAGON_RUSH,
+            },
+            },
+            {
 #line 25054
-            .species = SPECIES_GLISCOR,
+            .species = SPECIES_HYPNO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 25054
-            .heldItem = ITEM_TOXIC_ORB,
+            .heldItem = ITEM_BLUNDER_POLICY,
 #line 25057
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25056
-            .ability = ABILITY_POISON_HEAL,
+            .ability = ABILITY_INNER_FOCUS,
 #line 25055
             .lvl = 69,
             .ball = POKEBALL_COUNT,
@@ -62343,6 +62341,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25059
+                MOVE_HYPNOSIS,
+                MOVE_ZEN_HEADBUTT,
+                MOVE_BULK_UP,
+                MOVE_DRAIN_PUNCH,
+            },
+            },
+            {
+#line 25064
+            .species = SPECIES_AVALUGG,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25064
+            .heldItem = ITEM_ROWAP_BERRY,
+#line 25067
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25066
+            .ability = ABILITY_STURDY,
+#line 25065
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25068
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25069
+                MOVE_CURSE,
+                MOVE_RECOVER,
+                MOVE_MOUNTAIN_GALE,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 25074
+            .species = SPECIES_GLISCOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25074
+            .heldItem = ITEM_TOXIC_ORB,
+#line 25077
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25076
+            .ability = ABILITY_POISON_HEAL,
+#line 25075
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25078
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25079
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_WHIRLWIND,
@@ -62351,22 +62397,22 @@
             },
         },
     },
-#line 25064
+#line 25084
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_2] =
     {
-#line 25065
+#line 25085
         .trainerName = _("Grunt"),
-#line 25066
+#line 25086
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25067
+#line 25087
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25068
+#line 25088
         .gender = TRAINER_GENDER_MALE,
-#line 25069
+#line 25089
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25070
+#line 25090
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25071
+#line 25091
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62374,23 +62420,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25073
+#line 25093
             .species = SPECIES_CYCLIZAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25073
+#line 25093
             .heldItem = ITEM_SITRUS_BERRY,
-#line 25076
+#line 25096
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25075
+#line 25095
             .ability = ABILITY_REGENERATOR,
-#line 25074
+#line 25094
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25077
+#line 25097
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25078
+#line 25098
                 MOVE_SHED_TAIL,
                 MOVE_DRAGON_RUSH,
                 MOVE_DOUBLE_EDGE,
@@ -62398,63 +62444,15 @@
             },
             },
             {
-#line 25083
+#line 25103
             .species = SPECIES_KLAWF,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25083
+#line 25103
             .heldItem = ITEM_WHITE_HERB,
-#line 25086
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25085
-            .ability = ABILITY_ANGER_SHELL,
-#line 25084
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25087
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25088
-                MOVE_SHELL_SMASH,
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_CRABHAMMER,
-            },
-            },
-            {
-#line 25093
-            .species = SPECIES_VOLCARONA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25093
-            .heldItem = ITEM_CHARTI_BERRY,
-#line 25096
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25095
-            .ability = ABILITY_FLAME_BODY,
-#line 25094
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25097
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25098
-                MOVE_QUIVER_DANCE,
-                MOVE_BUG_BUZZ,
-                MOVE_FIERY_DANCE,
-                MOVE_HURRICANE,
-            },
-            },
-            {
-#line 25103
-            .species = SPECIES_LICKILICKY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25103
-            .heldItem = ITEM_TOXIC_ORB,
 #line 25106
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25105
-            .ability = ABILITY_POISON_HEAL,
+            .ability = ABILITY_ANGER_SHELL,
 #line 25104
             .lvl = 70,
             .ball = POKEBALL_COUNT,
@@ -62463,6 +62461,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25108
+                MOVE_SHELL_SMASH,
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_CRABHAMMER,
+            },
+            },
+            {
+#line 25113
+            .species = SPECIES_VOLCARONA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25113
+            .heldItem = ITEM_CHARTI_BERRY,
+#line 25116
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25115
+            .ability = ABILITY_FLAME_BODY,
+#line 25114
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25117
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25118
+                MOVE_QUIVER_DANCE,
+                MOVE_BUG_BUZZ,
+                MOVE_FIERY_DANCE,
+                MOVE_HURRICANE,
+            },
+            },
+            {
+#line 25123
+            .species = SPECIES_LICKILICKY,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25123
+            .heldItem = ITEM_TOXIC_ORB,
+#line 25126
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25125
+            .ability = ABILITY_POISON_HEAL,
+#line 25124
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25127
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25128
                 MOVE_BELLY_DRUM,
                 MOVE_FACADE,
                 MOVE_ICE_PUNCH,
@@ -62471,22 +62517,22 @@
             },
         },
     },
-#line 25113
+#line 25133
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_3] =
     {
-#line 25114
+#line 25134
         .trainerName = _("Grunt"),
-#line 25115
+#line 25135
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25116
+#line 25136
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25117
+#line 25137
         .gender = TRAINER_GENDER_MALE,
-#line 25118
+#line 25138
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25119
+#line 25139
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25120
+#line 25140
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62494,23 +62540,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25122
+#line 25142
             .species = SPECIES_GENGAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25122
+#line 25142
             .heldItem = ITEM_FOCUS_SASH,
-#line 25125
+#line 25145
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25124
+#line 25144
             .ability = ABILITY_SHADOW_TAG,
-#line 25123
+#line 25143
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25126
+#line 25146
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25127
+#line 25147
                 MOVE_SLUDGE_BOMB,
                 MOVE_DESTINY_BOND,
                 MOVE_SHADOW_BALL,
@@ -62518,23 +62564,23 @@
             },
             },
             {
-#line 25132
+#line 25152
             .species = SPECIES_DELPHOX,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25132
+#line 25152
             .heldItem = ITEM_FOCUS_BAND,
-#line 25135
+#line 25155
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25134
+#line 25154
             .ability = ABILITY_MAGIC_GUARD,
-#line 25133
+#line 25153
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25136
+#line 25156
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25137
+#line 25157
                 MOVE_HEAT_WAVE,
                 MOVE_PSYSHOCK,
                 MOVE_SHADOW_BALL,
@@ -62542,23 +62588,23 @@
             },
             },
             {
-#line 25142
+#line 25162
             .species = SPECIES_STEELIX,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25142
+#line 25162
             .heldItem = ITEM_QUICK_CLAW,
-#line 25145
+#line 25165
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25144
+#line 25164
             .ability = ABILITY_STURDY,
-#line 25143
+#line 25163
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25146
+#line 25166
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25147
+#line 25167
                 MOVE_IRON_HEAD,
                 MOVE_CURSE,
                 MOVE_EXPLOSION,
@@ -62566,23 +62612,23 @@
             },
             },
             {
-#line 25152
+#line 25172
             .species = SPECIES_CACTURNE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25152
+#line 25172
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 25155
+#line 25175
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25154
+#line 25174
             .ability = ABILITY_ADAPTABILITY,
-#line 25153
+#line 25173
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25156
+#line 25176
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25157
+#line 25177
                 MOVE_PURSUIT,
                 MOVE_NEEDLE_ARM,
                 MOVE_THUNDERPUNCH,
@@ -62590,23 +62636,23 @@
             },
             },
             {
-#line 25162
+#line 25182
             .species = SPECIES_CRADILY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25162
+#line 25182
             .heldItem = ITEM_LEFTOVERS,
-#line 25165
+#line 25185
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25164
+#line 25184
             .ability = ABILITY_SOLID_ROCK,
-#line 25163
+#line 25183
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25166
+#line 25186
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25167
+#line 25187
                 MOVE_ANCIENTPOWER,
                 MOVE_STOCKPILE,
                 MOVE_GIGA_DRAIN,
@@ -62615,22 +62661,22 @@
             },
         },
     },
-#line 25172
+#line 25192
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_4] =
     {
-#line 25173
+#line 25193
         .trainerName = _("Grunt"),
-#line 25174
+#line 25194
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25175
+#line 25195
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25176
+#line 25196
         .gender = TRAINER_GENDER_MALE,
-#line 25177
+#line 25197
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25178
+#line 25198
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25179
+#line 25199
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62638,63 +62684,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25181
+#line 25201
             .species = SPECIES_TYRANITAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25181
+#line 25201
             .heldItem = ITEM_CHOPLE_BERRY,
-#line 25184
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25183
-            .ability = ABILITY_INTIMIDATE,
-#line 25182
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25185
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25186
-                MOVE_STONE_EDGE,
-                MOVE_PURSUIT,
-                MOVE_PSYCHIC_FANGS,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 25191
-            .species = SPECIES_ALAKAZAM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25191
-            .heldItem = ITEM_FOCUS_BAND,
-#line 25194
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25193
-            .ability = ABILITY_SYNCHRONIZE,
-#line 25192
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25195
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25196
-                MOVE_PSYCHIC,
-                MOVE_SHADOW_BALL,
-                MOVE_FOCUS_BLAST,
-                MOVE_THUNDERBOLT,
-            },
-            },
-            {
-#line 25201
-            .species = SPECIES_THROH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25201
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 25204
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25203
-            .ability = ABILITY_INNER_FOCUS,
+            .ability = ABILITY_INTIMIDATE,
 #line 25202
             .lvl = 69,
             .ball = POKEBALL_COUNT,
@@ -62703,46 +62701,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25206
-                MOVE_CIRCLE_THROW,
-                MOVE_BULK_UP,
-                MOVE_SLACK_OFF,
                 MOVE_STONE_EDGE,
-            },
-            },
-            {
-#line 25211
-            .species = SPECIES_GOODRA_HISUI,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25211
-            .heldItem = ITEM_ASSAULT_VEST,
-#line 25214
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25213
-            .ability = ABILITY_GOOEY,
-#line 25212
-            .lvl = 69,
-            .ball = POKEBALL_COUNT,
-#line 25215
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25216
-                MOVE_DRAGON_TAIL,
-                MOVE_IRON_HEAD,
-                MOVE_POWER_WHIP,
+                MOVE_PURSUIT,
+                MOVE_PSYCHIC_FANGS,
                 MOVE_EARTHQUAKE,
             },
             },
             {
+#line 25211
+            .species = SPECIES_ALAKAZAM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25211
+            .heldItem = ITEM_FOCUS_BAND,
+#line 25214
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25213
+            .ability = ABILITY_SYNCHRONIZE,
+#line 25212
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25215
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25216
+                MOVE_PSYCHIC,
+                MOVE_SHADOW_BALL,
+                MOVE_FOCUS_BLAST,
+                MOVE_THUNDERBOLT,
+            },
+            },
+            {
 #line 25221
-            .species = SPECIES_MABOSSTIFF,
+            .species = SPECIES_THROH,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 25221
-            .heldItem = ITEM_RED_CARD,
+            .heldItem = ITEM_BRIGHTPOWDER,
 #line 25224
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25223
-            .ability = ABILITY_STAKEOUT,
+            .ability = ABILITY_INNER_FOCUS,
 #line 25222
             .lvl = 69,
             .ball = POKEBALL_COUNT,
@@ -62751,6 +62749,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25226
+                MOVE_CIRCLE_THROW,
+                MOVE_BULK_UP,
+                MOVE_SLACK_OFF,
+                MOVE_STONE_EDGE,
+            },
+            },
+            {
+#line 25231
+            .species = SPECIES_GOODRA_HISUI,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25231
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 25234
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25233
+            .ability = ABILITY_GOOEY,
+#line 25232
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25235
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25236
+                MOVE_DRAGON_TAIL,
+                MOVE_IRON_HEAD,
+                MOVE_POWER_WHIP,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 25241
+            .species = SPECIES_MABOSSTIFF,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25241
+            .heldItem = ITEM_RED_CARD,
+#line 25244
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25243
+            .ability = ABILITY_STAKEOUT,
+#line 25242
+            .lvl = 69,
+            .ball = POKEBALL_COUNT,
+#line 25245
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25246
                 MOVE_ROAR,
                 MOVE_PURSUIT,
                 MOVE_PLAY_ROUGH,
@@ -62759,22 +62805,22 @@
             },
         },
     },
-#line 25232
+#line 25252
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_5] =
     {
-#line 25233
+#line 25253
         .trainerName = _("Grunt"),
-#line 25234
+#line 25254
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25235
+#line 25255
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25236
+#line 25256
         .gender = TRAINER_GENDER_MALE,
-#line 25237
+#line 25257
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25238
+#line 25258
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25239
+#line 25259
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62782,23 +62828,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25241
+#line 25261
             .species = SPECIES_RAMPARDOS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25241
+#line 25261
             .heldItem = ITEM_FOCUS_BAND,
-#line 25244
+#line 25264
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25243
+#line 25263
             .ability = ABILITY_ROCK_HEAD,
-#line 25242
+#line 25262
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25245
+#line 25265
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25246
+#line 25266
                 MOVE_HEAD_SMASH,
                 MOVE_SUBMISSION,
                 MOVE_DRAGON_TAIL,
@@ -62806,63 +62852,15 @@
             },
             },
             {
-#line 25251
+#line 25271
             .species = SPECIES_DARMANITAN_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25251
+#line 25271
             .heldItem = ITEM_SITRUS_BERRY,
-#line 25254
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25253
-            .ability = ABILITY_ZEN_MODE,
-#line 25252
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25255
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25256
-                MOVE_BELLY_DRUM,
-                MOVE_FLARE_BLITZ,
-                MOVE_ICICLE_CRASH,
-                MOVE_THUNDERPUNCH,
-            },
-            },
-            {
-#line 25261
-            .species = SPECIES_URSALUNA_BLOODMOON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25261
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 25264
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25263
-            .ability = ABILITY_MINDS_EYE,
-#line 25262
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25265
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25266
-                MOVE_BOOMBURST,
-                MOVE_EARTH_POWER,
-                MOVE_MOONBLAST,
-                MOVE_CALM_MIND,
-            },
-            },
-            {
-#line 25271
-            .species = SPECIES_SIRFETCHD,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25271
-            .heldItem = ITEM_SCOPE_LENS,
 #line 25274
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25273
-            .ability = ABILITY_SNIPER,
+            .ability = ABILITY_ZEN_MODE,
 #line 25272
             .lvl = 70,
             .ball = POKEBALL_COUNT,
@@ -62871,6 +62869,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25276
+                MOVE_BELLY_DRUM,
+                MOVE_FLARE_BLITZ,
+                MOVE_ICICLE_CRASH,
+                MOVE_THUNDERPUNCH,
+            },
+            },
+            {
+#line 25281
+            .species = SPECIES_URSALUNA_BLOODMOON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25281
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 25284
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25283
+            .ability = ABILITY_MINDS_EYE,
+#line 25282
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25285
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25286
+                MOVE_BOOMBURST,
+                MOVE_EARTH_POWER,
+                MOVE_MOONBLAST,
+                MOVE_CALM_MIND,
+            },
+            },
+            {
+#line 25291
+            .species = SPECIES_SIRFETCHD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25291
+            .heldItem = ITEM_SCOPE_LENS,
+#line 25294
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25293
+            .ability = ABILITY_SNIPER,
+#line 25292
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25295
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25296
                 MOVE_STONE_EDGE,
                 MOVE_CROSS_CHOP,
                 MOVE_LEAF_BLADE,
@@ -62879,22 +62925,22 @@
             },
         },
     },
-#line 25281
+#line 25301
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_6] =
     {
-#line 25282
+#line 25302
         .trainerName = _("Grunt"),
-#line 25283
+#line 25303
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25284
+#line 25304
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25285
+#line 25305
         .gender = TRAINER_GENDER_MALE,
-#line 25286
+#line 25306
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25287
+#line 25307
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25288
+#line 25308
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -62902,23 +62948,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25290
+#line 25310
             .species = SPECIES_EXEGGUTOR_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25290
+#line 25310
             .heldItem = ITEM_FOCUS_BAND,
-#line 25293
+#line 25313
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25292
+#line 25312
             .ability = ABILITY_CHLOROPHYLL,
-#line 25291
+#line 25311
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25294
+#line 25314
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25295
+#line 25315
                 MOVE_DRAGON_PULSE,
                 MOVE_SOLARBEAM,
                 MOVE_FLAMETHROWER,
@@ -62926,23 +62972,23 @@
             },
             },
             {
-#line 25300
+#line 25320
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25300
+#line 25320
             .heldItem = ITEM_QUICK_CLAW,
-#line 25303
+#line 25323
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25302
+#line 25322
             .ability = ABILITY_SOLID_ROCK,
-#line 25301
+#line 25321
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25304
+#line 25324
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25305
+#line 25325
                 MOVE_FLARE_BLITZ,
                 MOVE_EARTHQUAKE,
                 MOVE_EXPLOSION,
@@ -62950,23 +62996,23 @@
             },
             },
             {
-#line 25310
+#line 25330
             .species = SPECIES_CRUSTLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25310
+#line 25330
             .heldItem = ITEM_COVERT_CLOAK,
-#line 25313
+#line 25333
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25312
+#line 25332
             .ability = ABILITY_STURDY,
-#line 25311
+#line 25331
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25314
+#line 25334
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25315
+#line 25335
                 MOVE_SOLAR_BLADE,
                 MOVE_ROCK_SLIDE,
                 MOVE_X_SCISSOR,
@@ -62974,23 +63020,23 @@
             },
             },
             {
-#line 25320
+#line 25340
             .species = SPECIES_XATU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25320
+#line 25340
             .heldItem = ITEM_LIFE_ORB,
-#line 25323
+#line 25343
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25322
+#line 25342
             .ability = ABILITY_MAGIC_GUARD,
-#line 25321
+#line 25341
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25324
+#line 25344
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25325
+#line 25345
                 MOVE_SOLARBEAM,
                 MOVE_HEAT_WAVE,
                 MOVE_AIR_SLASH,
@@ -62998,23 +63044,23 @@
             },
             },
             {
-#line 25330
+#line 25350
             .species = SPECIES_EXPLOUD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25330
+#line 25350
             .heldItem = ITEM_THROAT_SPRAY,
-#line 25333
+#line 25353
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25332
+#line 25352
             .ability = ABILITY_SCRAPPY,
-#line 25331
+#line 25351
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25334
+#line 25354
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25335
+#line 25355
                 MOVE_SOLARBEAM,
                 MOVE_FLAMETHROWER,
                 MOVE_BOOMBURST,
@@ -63023,22 +63069,22 @@
             },
         },
     },
-#line 25340
+#line 25360
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_7] =
     {
-#line 25341
+#line 25361
         .trainerName = _("Grunt"),
-#line 25342
+#line 25362
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25343
+#line 25363
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25344
+#line 25364
         .gender = TRAINER_GENDER_MALE,
-#line 25345
+#line 25365
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25346
+#line 25366
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25347
+#line 25367
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63046,23 +63092,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25349
+#line 25369
             .species = SPECIES_JOLTEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25349
+#line 25369
             .heldItem = ITEM_AIR_BALLOON,
-#line 25352
+#line 25372
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25351
+#line 25371
             .ability = ABILITY_STATIC,
-#line 25350
+#line 25370
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25353
+#line 25373
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25354
+#line 25374
                 MOVE_THUNDERBOLT,
                 MOVE_SHADOW_BALL,
                 MOVE_WEATHER_BALL,
@@ -63070,23 +63116,23 @@
             },
             },
             {
-#line 25359
+#line 25379
             .species = SPECIES_UMBREON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25359
+#line 25379
             .heldItem = ITEM_LEFTOVERS,
-#line 25362
+#line 25382
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25361
+#line 25381
             .ability = ABILITY_SYNCHRONIZE,
-#line 25360
+#line 25380
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25363
+#line 25383
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25364
+#line 25384
                 MOVE_PURSUIT,
                 MOVE_MOONLIGHT,
                 MOVE_TOXIC,
@@ -63094,23 +63140,23 @@
             },
             },
             {
-#line 25369
+#line 25389
             .species = SPECIES_LEAFEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25369
+#line 25389
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 25372
+#line 25392
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25371
+#line 25391
             .ability = ABILITY_SHARPNESS,
-#line 25370
+#line 25390
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25373
+#line 25393
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25374
+#line 25394
                 MOVE_SOLAR_BLADE,
                 MOVE_SWORDS_DANCE,
                 MOVE_X_SCISSOR,
@@ -63118,23 +63164,23 @@
             },
             },
             {
-#line 25379
+#line 25399
             .species = SPECIES_FLAREON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25379
+#line 25399
             .heldItem = ITEM_TOXIC_ORB,
-#line 25382
+#line 25402
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25381
+#line 25401
             .ability = ABILITY_GUTS,
-#line 25380
+#line 25400
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25383
+#line 25403
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25384
+#line 25404
                 MOVE_SOLAR_BLADE,
                 MOVE_FLARE_BLITZ,
                 MOVE_FACADE,
@@ -63142,23 +63188,23 @@
             },
             },
             {
-#line 25389
+#line 25409
             .species = SPECIES_ESPEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25389
+#line 25409
             .heldItem = ITEM_FOCUS_BAND,
-#line 25392
+#line 25412
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25391
+#line 25411
             .ability = ABILITY_MAGIC_GUARD,
-#line 25390
+#line 25410
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 25393
+#line 25413
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25394
+#line 25414
                 MOVE_PSYSHOCK,
                 MOVE_MORNING_SUN,
                 MOVE_WEATHER_BALL,
@@ -63167,22 +63213,22 @@
             },
         },
     },
-#line 25399
+#line 25419
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_8] =
     {
-#line 25400
+#line 25420
         .trainerName = _("Grunt"),
-#line 25401
+#line 25421
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25402
+#line 25422
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25403
+#line 25423
         .gender = TRAINER_GENDER_MALE,
-#line 25404
+#line 25424
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25405
+#line 25425
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25406
+#line 25426
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63190,63 +63236,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25408
+#line 25428
             .species = SPECIES_GIGALITH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25408
+#line 25428
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 25411
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25410
-            .ability = ABILITY_STURDY,
-#line 25409
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25412
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25413
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_EXPLOSION,
-                MOVE_HEAT_CRASH,
-            },
-            },
-            {
-#line 25418
-            .species = SPECIES_YANMEGA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25418
-            .heldItem = ITEM_FOCUS_BAND,
-#line 25421
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25420
-            .ability = ABILITY_SPEED_BOOST,
-#line 25419
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25422
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25423
-                MOVE_SOLARBEAM,
-                MOVE_HEAT_WAVE,
-                MOVE_AIR_SLASH,
-                MOVE_BUG_BUZZ,
-            },
-            },
-            {
-#line 25428
-            .species = SPECIES_MEOWSCARADA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25428
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 25431
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25430
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_STURDY,
 #line 25429
             .lvl = 70,
             .ball = POKEBALL_COUNT,
@@ -63255,6 +63253,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25433
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_EXPLOSION,
+                MOVE_HEAT_CRASH,
+            },
+            },
+            {
+#line 25438
+            .species = SPECIES_YANMEGA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25438
+            .heldItem = ITEM_FOCUS_BAND,
+#line 25441
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25440
+            .ability = ABILITY_SPEED_BOOST,
+#line 25439
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25442
+            .nature = NATURE_MODEST,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25443
+                MOVE_SOLARBEAM,
+                MOVE_HEAT_WAVE,
+                MOVE_AIR_SLASH,
+                MOVE_BUG_BUZZ,
+            },
+            },
+            {
+#line 25448
+            .species = SPECIES_MEOWSCARADA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25448
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 25451
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25450
+            .ability = ABILITY_CHLOROPHYLL,
+#line 25449
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25452
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25453
                 MOVE_SOLAR_BLADE,
                 MOVE_KNOCK_OFF,
                 MOVE_TRIPLE_AXEL,
@@ -63262,23 +63308,23 @@
             },
             },
             {
-#line 25438
+#line 25458
             .species = SPECIES_HELIOLISK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25438
+#line 25458
             .heldItem = ITEM_SHELL_BELL,
-#line 25441
+#line 25461
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25440
+#line 25460
             .ability = ABILITY_SOLAR_POWER,
-#line 25439
+#line 25459
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25442
+#line 25462
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25443
+#line 25463
                 MOVE_SOLARBEAM,
                 MOVE_WEATHER_BALL,
                 MOVE_HYPER_VOICE,
@@ -63287,22 +63333,22 @@
             },
         },
     },
-#line 25448
+#line 25468
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_9] =
     {
-#line 25449
+#line 25469
         .trainerName = _("Grunt"),
-#line 25450
+#line 25470
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25451
+#line 25471
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25452
+#line 25472
         .gender = TRAINER_GENDER_MALE,
-#line 25453
+#line 25473
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25454
+#line 25474
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25455
+#line 25475
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63310,23 +63356,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25457
+#line 25477
             .species = SPECIES_BRUXISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25457
+#line 25477
             .heldItem = ITEM_BRIGHT_POWDER,
-#line 25460
+#line 25480
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25459
+#line 25479
             .ability = ABILITY_DAZZLING,
-#line 25458
+#line 25478
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25461
+#line 25481
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25462
+#line 25482
                 MOVE_ICE_FANG,
                 MOVE_AQUA_JET,
                 MOVE_PSYCHIC_FANGS,
@@ -63334,23 +63380,23 @@
             },
             },
             {
-#line 25467
+#line 25487
             .species = SPECIES_DRAGONITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25467
+#line 25487
             .heldItem = ITEM_YACHE_BERRY,
-#line 25470
+#line 25490
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25469
+#line 25489
             .ability = ABILITY_MULTISCALE,
-#line 25468
+#line 25488
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25471
+#line 25491
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25472
+#line 25492
                 MOVE_DRAGON_CLAW,
                 MOVE_AQUA_JET,
                 MOVE_DUAL_WINGBEAT,
@@ -63359,22 +63405,22 @@
             },
         },
     },
-#line 25477
+#line 25497
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_10] =
     {
-#line 25478
+#line 25498
         .trainerName = _("Grunt"),
-#line 25479
+#line 25499
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25480
+#line 25500
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25481
+#line 25501
         .gender = TRAINER_GENDER_MALE,
-#line 25482
+#line 25502
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25483
+#line 25503
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25484
+#line 25504
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63382,23 +63428,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25486
+#line 25506
             .species = SPECIES_SMEARGLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25486
+#line 25506
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 25489
+#line 25509
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25488
+#line 25508
             .ability = ABILITY_OWN_TEMPO,
-#line 25487
+#line 25507
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25490
+#line 25510
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25491
+#line 25511
                 MOVE_REVIVAL_BLESSING,
                 MOVE_METRONOME,
                 MOVE_BANEFUL_BUNKER,
@@ -63406,92 +63452,92 @@
             },
             },
             {
-#line 25496
-            .species = SPECIES_LIEPARD,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25496
-            .heldItem = ITEM_ROCKY_HELMET,
-#line 25499
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25498
-            .ability = ABILITY_PRANKSTER,
-#line 25497
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25500
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25501
-                MOVE_ASSIST,
-                MOVE_THIEF,
-                MOVE_METRONOME,
-            },
-            },
-            {
-#line 25505
-            .species = SPECIES_LIEPARD,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25505
-            .heldItem = ITEM_FOCUS_BAND,
-#line 25508
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25507
-            .ability = ABILITY_PRANKSTER,
-#line 25506
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25509
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25510
-                MOVE_ASSIST,
-                MOVE_THIEF,
-                MOVE_METRONOME,
-            },
-            },
-            {
-#line 25514
-            .species = SPECIES_LIEPARD,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25514
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 25517
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25516
+            .species = SPECIES_LIEPARD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25516
+            .heldItem = ITEM_ROCKY_HELMET,
+#line 25519
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25518
             .ability = ABILITY_PRANKSTER,
-#line 25515
+#line 25517
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25518
+#line 25520
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25519
+#line 25521
                 MOVE_ASSIST,
                 MOVE_THIEF,
                 MOVE_METRONOME,
             },
             },
             {
-#line 25523
+#line 25525
+            .species = SPECIES_LIEPARD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25525
+            .heldItem = ITEM_FOCUS_BAND,
+#line 25528
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25527
+            .ability = ABILITY_PRANKSTER,
+#line 25526
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25529
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25530
+                MOVE_ASSIST,
+                MOVE_THIEF,
+                MOVE_METRONOME,
+            },
+            },
+            {
+#line 25534
+            .species = SPECIES_LIEPARD,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25534
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 25537
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25536
+            .ability = ABILITY_PRANKSTER,
+#line 25535
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25538
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25539
+                MOVE_ASSIST,
+                MOVE_THIEF,
+                MOVE_METRONOME,
+            },
+            },
+            {
+#line 25543
             .species = SPECIES_WOBBUFFET,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25523
+#line 25543
             .heldItem = ITEM_LEFTOVERS,
-#line 25526
+#line 25546
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25525
+#line 25545
             .ability = ABILITY_SHADOW_TAG,
-#line 25524
+#line 25544
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25527
+#line 25547
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25528
+#line 25548
                 MOVE_COUNTER,
                 MOVE_MIRROR_COAT,
                 MOVE_DESTINY_BOND,
@@ -63499,22 +63545,22 @@
             },
         },
     },
-#line 25532
+#line 25552
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_11] =
     {
-#line 25533
+#line 25553
         .trainerName = _("Grunt"),
-#line 25534
+#line 25554
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25535
+#line 25555
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25536
+#line 25556
         .gender = TRAINER_GENDER_MALE,
-#line 25537
+#line 25557
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25538
+#line 25558
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25539
+#line 25559
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63522,59 +63568,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25541
+#line 25561
             .species = SPECIES_TAUROS_PALDEA_BLAZE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25541
+#line 25561
             .heldItem = ITEM_FOCUS_BAND,
-#line 25544
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25543
-            .ability = ABILITY_INTIMIDATE,
-#line 25542
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25545
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25546
-                MOVE_RAGING_BULL,
-                MOVE_CLOSE_COMBAT,
-                MOVE_STONE_EDGE,
-                MOVE_SOLAR_BLADE,
-            },
-            },
-            {
-#line 25551
-            .species = SPECIES_SUNFLORA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25551
-            .heldItem = ITEM_QUICK_CLAW,
-#line 25554
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25553
-            .ability = ABILITY_SOLAR_POWER,
-#line 25552
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25555
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25556
-                MOVE_SOLARBEAM,
-                MOVE_WEATHER_BALL,
-                MOVE_EARTH_POWER,
-                MOVE_SLEEP_POWDER,
-            },
-            },
-            {
-#line 25561
-            .species = SPECIES_ARCANINE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25561
-            .heldItem = ITEM_QUICK_CLAW,
 #line 25564
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25563
@@ -63583,10 +63581,58 @@
             .lvl = 70,
             .ball = POKEBALL_COUNT,
 #line 25565
-            .nature = NATURE_CAREFUL,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25566
+                MOVE_RAGING_BULL,
+                MOVE_CLOSE_COMBAT,
+                MOVE_STONE_EDGE,
+                MOVE_SOLAR_BLADE,
+            },
+            },
+            {
+#line 25571
+            .species = SPECIES_SUNFLORA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25571
+            .heldItem = ITEM_QUICK_CLAW,
+#line 25574
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25573
+            .ability = ABILITY_SOLAR_POWER,
+#line 25572
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25575
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25576
+                MOVE_SOLARBEAM,
+                MOVE_WEATHER_BALL,
+                MOVE_EARTH_POWER,
+                MOVE_SLEEP_POWDER,
+            },
+            },
+            {
+#line 25581
+            .species = SPECIES_ARCANINE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25581
+            .heldItem = ITEM_QUICK_CLAW,
+#line 25584
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25583
+            .ability = ABILITY_INTIMIDATE,
+#line 25582
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25585
+            .nature = NATURE_CAREFUL,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25586
                 MOVE_CURSE,
                 MOVE_FLARE_BLITZ,
                 MOVE_MORNING_SUN,
@@ -63594,23 +63640,23 @@
             },
             },
             {
-#line 25571
+#line 25591
             .species = SPECIES_EXEGGUTOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25571
+#line 25591
             .heldItem = ITEM_LIFE_ORB,
-#line 25574
+#line 25594
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25573
+#line 25593
             .ability = ABILITY_CHLOROPHYLL,
-#line 25572
+#line 25592
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25575
+#line 25595
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25576
+#line 25596
                 MOVE_SOLARBEAM,
                 MOVE_PSYCHIC,
                 MOVE_WEATHER_BALL,
@@ -63618,23 +63664,23 @@
             },
             },
             {
-#line 25581
+#line 25601
             .species = SPECIES_BRUTE_BONNET,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25581
+#line 25601
             .heldItem = ITEM_OCCA_BERRY,
-#line 25584
+#line 25604
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25583
+#line 25603
             .ability = ABILITY_PROTOSYNTHESIS,
-#line 25582
+#line 25602
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25585
+#line 25605
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25586
+#line 25606
                 MOVE_SOLAR_BLADE,
                 MOVE_GUNK_SHOT,
                 MOVE_SUCKER_PUNCH,
@@ -63643,22 +63689,22 @@
             },
         },
     },
-#line 25591
+#line 25611
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_12] =
     {
-#line 25592
+#line 25612
         .trainerName = _("Grunt"),
-#line 25593
+#line 25613
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25594
+#line 25614
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25595
+#line 25615
         .gender = TRAINER_GENDER_MALE,
-#line 25596
+#line 25616
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25597
+#line 25617
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25598
+#line 25618
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63666,86 +63712,86 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25600
+#line 25620
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25600
+#line 25620
             .heldItem = ITEM_CHOICE_SPECS,
-#line 25603
+#line 25623
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25602
+#line 25622
             .ability = ABILITY_SOLID_ROCK,
-#line 25601
+#line 25621
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25604
+#line 25624
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25605
+#line 25625
                 MOVE_ERUPTION,
             },
             },
             {
-#line 25607
+#line 25627
             .species = SPECIES_TYPHLOSION_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25607
+#line 25627
             .heldItem = ITEM_CHOICE_SPECS,
-#line 25610
+#line 25630
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25609
+#line 25629
             .ability = ABILITY_FLASH_FIRE,
-#line 25608
+#line 25628
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25611
+#line 25631
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25612
+#line 25632
                 MOVE_ERUPTION,
             },
             },
             {
-#line 25614
+#line 25634
             .species = SPECIES_TORKOAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25614
+#line 25634
             .heldItem = ITEM_CHOICE_SPECS,
-#line 25617
+#line 25637
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25616
+#line 25636
             .ability = ABILITY_WHITE_SMOKE,
-#line 25615
+#line 25635
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25618
+#line 25638
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25619
+#line 25639
                 MOVE_ERUPTION,
             },
             },
         },
     },
-#line 25621
+#line 25641
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_13] =
     {
-#line 25622
+#line 25642
         .trainerName = _("Grunt"),
-#line 25623
+#line 25643
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25624
+#line 25644
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 25625
+#line 25645
         .gender = TRAINER_GENDER_MALE,
-#line 25626
+#line 25646
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25627
+#line 25647
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25628
+#line 25648
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63753,23 +63799,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25630
+#line 25650
             .species = SPECIES_JUMPLUFF,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25630
+#line 25650
             .heldItem = ITEM_COVERT_CLOAK,
-#line 25633
+#line 25653
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25632
+#line 25652
             .ability = ABILITY_CHLOROPHYLL,
-#line 25631
+#line 25651
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25634
+#line 25654
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25635
+#line 25655
                 MOVE_AFTER_YOU,
                 MOVE_SOLAR_BEAM,
                 MOVE_SYNTHESIS,
@@ -63777,23 +63823,23 @@
             },
             },
             {
-#line 25640
+#line 25660
             .species = SPECIES_LILLIGANT_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25640
+#line 25660
             .heldItem = ITEM_FOCUS_SASH,
-#line 25643
+#line 25663
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25642
+#line 25662
             .ability = ABILITY_CHLOROPHYLL,
-#line 25641
+#line 25661
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25644
+#line 25664
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25645
+#line 25665
                 MOVE_AFTER_YOU,
                 MOVE_SOLAR_BLADE,
                 MOVE_SYNTHESIS,
@@ -63801,23 +63847,23 @@
             },
             },
             {
-#line 25650
+#line 25670
             .species = SPECIES_GRIMMSNARL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25650
+#line 25670
             .heldItem = ITEM_LEFTOVERS,
-#line 25653
+#line 25673
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25652
+#line 25672
             .ability = ABILITY_PRANKSTER,
-#line 25651
+#line 25671
             .lvl = 71,
             .ball = POKEBALL_COUNT,
-#line 25654
+#line 25674
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25655
+#line 25675
                 MOVE_AFTER_YOU,
                 MOVE_PLAY_ROUGH,
                 MOVE_FIRE_PUNCH,
@@ -63826,22 +63872,22 @@
             },
         },
     },
-#line 25660
+#line 25680
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_14] =
     {
-#line 25661
+#line 25681
         .trainerName = _("Grunt"),
-#line 25662
+#line 25682
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25663
+#line 25683
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 25664
+#line 25684
         .gender = TRAINER_GENDER_FEMALE,
-#line 25665
+#line 25685
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25666
+#line 25686
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25667
+#line 25687
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63849,23 +63895,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25669
+#line 25689
             .species = SPECIES_INCINEROAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25669
+#line 25689
             .heldItem = ITEM_RED_CARD,
-#line 25672
+#line 25692
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25671
+#line 25691
             .ability = ABILITY_INTIMIDATE,
-#line 25670
+#line 25690
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25673
+#line 25693
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25674
+#line 25694
                 MOVE_FLARE_BLITZ,
                 MOVE_PURSUIT,
                 MOVE_U_TURN,
@@ -63873,63 +63919,15 @@
             },
             },
             {
-#line 25679
+#line 25699
             .species = SPECIES_CLAYDOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25679
+#line 25699
             .heldItem = ITEM_QUICK_CLAW,
-#line 25682
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25681
-            .ability = ABILITY_LEVITATE,
-#line 25680
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25683
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25684
-                MOVE_LUMINA_CRASH,
-                MOVE_EARTH_POWER,
-                MOVE_ANCIENTPOWER,
-                MOVE_BODY_PRESS,
-            },
-            },
-            {
-#line 25689
-            .species = SPECIES_CHANDELURE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25689
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 25692
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25691
-            .ability = ABILITY_SHADOW_TAG,
-#line 25690
-            .lvl = 70,
-            .ball = POKEBALL_COUNT,
-#line 25693
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25694
-                MOVE_SHADOW_BALL,
-                MOVE_HEAT_WAVE,
-                MOVE_ENERGY_BALL,
-                MOVE_CALM_MIND,
-            },
-            },
-            {
-#line 25699
-            .species = SPECIES_VENUSAUR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25699
-            .heldItem = ITEM_WEAKNESS_POLICY,
 #line 25702
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25701
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_LEVITATE,
 #line 25700
             .lvl = 70,
             .ball = POKEBALL_COUNT,
@@ -63938,6 +63936,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25704
+                MOVE_LUMINA_CRASH,
+                MOVE_EARTH_POWER,
+                MOVE_ANCIENTPOWER,
+                MOVE_BODY_PRESS,
+            },
+            },
+            {
+#line 25709
+            .species = SPECIES_CHANDELURE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25709
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 25712
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25711
+            .ability = ABILITY_SHADOW_TAG,
+#line 25710
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25713
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25714
+                MOVE_SHADOW_BALL,
+                MOVE_HEAT_WAVE,
+                MOVE_ENERGY_BALL,
+                MOVE_CALM_MIND,
+            },
+            },
+            {
+#line 25719
+            .species = SPECIES_VENUSAUR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25719
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 25722
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25721
+            .ability = ABILITY_CHLOROPHYLL,
+#line 25720
+            .lvl = 70,
+            .ball = POKEBALL_COUNT,
+#line 25723
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25724
                 MOVE_GIGA_DRAIN,
                 MOVE_SLUDGE_BOMB,
                 MOVE_ANCIENTPOWER,
@@ -63946,22 +63992,22 @@
             },
         },
     },
-#line 25709
+#line 25729
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_15] =
     {
-#line 25710
+#line 25730
         .trainerName = _("Grunt"),
-#line 25711
+#line 25731
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25712
+#line 25732
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 25713
+#line 25733
         .gender = TRAINER_GENDER_FEMALE,
-#line 25714
+#line 25734
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25715
+#line 25735
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25716
+#line 25736
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -63969,23 +64015,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25718
+#line 25738
             .species = SPECIES_NIDOQUEEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25718
+#line 25738
             .heldItem = ITEM_LIFE_ORB,
-#line 25721
+#line 25741
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25720
+#line 25740
             .ability = ABILITY_SHEER_FORCE,
-#line 25719
+#line 25739
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25722
+#line 25742
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25723
+#line 25743
                 MOVE_FLAMETHROWER,
                 MOVE_SLUDGE_WAVE,
                 MOVE_EARTH_POWER,
@@ -63993,23 +64039,23 @@
             },
             },
             {
-#line 25728
+#line 25748
             .species = SPECIES_TANGROWTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25728
+#line 25748
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 25731
+#line 25751
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25730
+#line 25750
             .ability = ABILITY_CHLOROPHYLL,
-#line 25729
+#line 25749
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25732
+#line 25752
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25733
+#line 25753
                 MOVE_SOLARBEAM,
                 MOVE_WEATHER_BALL,
                 MOVE_EARTH_POWER,
@@ -64017,23 +64063,23 @@
             },
             },
             {
-#line 25738
+#line 25758
             .species = SPECIES_MAGCARGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25738
+#line 25758
             .heldItem = ITEM_AIR_BALLOON,
-#line 25741
+#line 25761
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25740
+#line 25760
             .ability = ABILITY_MAGMA_ARMOR,
-#line 25739
+#line 25759
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25742
+#line 25762
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25743
+#line 25763
                 MOVE_STOCKPILE,
                 MOVE_RECOVER,
                 MOVE_HEAT_WAVE,
@@ -64041,23 +64087,23 @@
             },
             },
             {
-#line 25748
+#line 25768
             .species = SPECIES_APPLETUN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25748
+#line 25768
             .heldItem = ITEM_YACHE_BERRY,
-#line 25751
+#line 25771
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25750
+#line 25770
             .ability = ABILITY_RIPEN,
-#line 25749
+#line 25769
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25752
+#line 25772
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25753
+#line 25773
                 MOVE_SOLARBEAM,
                 MOVE_FLAMETHROWER,
                 MOVE_DRAGON_PULSE,
@@ -64065,23 +64111,23 @@
             },
             },
             {
-#line 25758
+#line 25778
             .species = SPECIES_CASTFORM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25758
+#line 25778
             .heldItem = ITEM_FOCUS_BAND,
-#line 25761
+#line 25781
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25760
+#line 25780
             .ability = ABILITY_FORECAST,
-#line 25759
+#line 25779
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25762
+#line 25782
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25763
+#line 25783
                 MOVE_SOLARBEAM,
                 MOVE_WEATHER_BALL,
                 MOVE_ICE_BEAM,
@@ -64090,22 +64136,22 @@
             },
         },
     },
-#line 25768
+#line 25788
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_MAGMA_HIDEOUT_16] =
     {
-#line 25769
+#line 25789
         .trainerName = _("Grunt"),
-#line 25770
+#line 25790
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 25771
+#line 25791
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 25772
+#line 25792
         .gender = TRAINER_GENDER_FEMALE,
-#line 25773
+#line 25793
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25774
+#line 25794
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25775
+#line 25795
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64113,23 +64159,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25777
+#line 25797
             .species = SPECIES_COALOSSAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25777
+#line 25797
             .heldItem = ITEM_WEAKNESS_POLICY,
-#line 25780
+#line 25800
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25779
+#line 25799
             .ability = ABILITY_STEAM_ENGINE,
-#line 25778
+#line 25798
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25781
+#line 25801
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25782
+#line 25802
                 MOVE_HEAT_WAVE,
                 MOVE_SOLAR_BEAM,
                 MOVE_POWER_GEM,
@@ -64137,23 +64183,23 @@
             },
             },
             {
-#line 25787
+#line 25807
             .species = SPECIES_CHARIZARD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25787
+#line 25807
             .heldItem = ITEM_WEAKNESS_POLICY,
-#line 25790
+#line 25810
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25789
+#line 25809
             .ability = ABILITY_SOLAR_POWER,
-#line 25788
+#line 25808
             .lvl = 70,
             .ball = POKEBALL_COUNT,
-#line 25791
+#line 25811
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25792
+#line 25812
                 MOVE_HEAT_WAVE,
                 MOVE_SOLAR_BEAM,
                 MOVE_FLAMETHROWER,
@@ -64162,22 +64208,22 @@
             },
         },
     },
-#line 25797
+#line 25817
     [DIFFICULTY_NORMAL][TRAINER_TABITHA_MAGMA_HIDEOUT] =
     {
-#line 25798
+#line 25818
         .trainerName = _("Courtney"),
-#line 25799
+#line 25819
         .trainerClass = TRAINER_CLASS_MAGMA_ADMIN,
-#line 25800
+#line 25820
         .trainerPic = TRAINER_PIC_COURTNEY,
-#line 25801
+#line 25821
         .gender = TRAINER_GENDER_FEMALE,
-#line 25802
+#line 25822
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 25803
+#line 25823
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25804
+#line 25824
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64185,23 +64231,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25806
+#line 25826
             .species = SPECIES_HO_OH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25806
+#line 25826
             .heldItem = ITEM_CHARTI_BERRY,
-#line 25809
+#line 25829
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25808
+#line 25828
             .ability = ABILITY_MULTISCALE,
-#line 25807
+#line 25827
             .lvl = 72,
             .ball = POKEBALL_COUNT,
-#line 25810
+#line 25830
             .nature = NATURE_NAUGHTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25811
+#line 25831
                 MOVE_SACRED_FIRE,
                 MOVE_DUAL_WINGBEAT,
                 MOVE_SOLARBEAM,
@@ -64209,23 +64255,23 @@
             },
             },
             {
-#line 25816
+#line 25836
             .species = SPECIES_OGERPON_HEARTHFLAME,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25816
+#line 25836
             .heldItem = ITEM_HEARTHFLAME_MASK,
-#line 25819
+#line 25839
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25818
+#line 25838
             .ability = ABILITY_MOLD_BREAKER,
-#line 25817
+#line 25837
             .lvl = 72,
             .ball = POKEBALL_COUNT,
-#line 25820
+#line 25840
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25821
+#line 25841
                 MOVE_IVY_CUDGEL,
                 MOVE_SOLAR_BLADE,
                 MOVE_PLAY_ROUGH,
@@ -64233,23 +64279,23 @@
             },
             },
             {
-#line 25826
+#line 25846
             .species = SPECIES_CHANDELURE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25826
+#line 25846
             .heldItem = ITEM_CHANDELURITE,
-#line 25829
+#line 25849
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25828
+#line 25848
             .ability = ABILITY_SHADOW_TAG,
-#line 25827
+#line 25847
             .lvl = 72,
             .ball = POKEBALL_COUNT,
-#line 25830
+#line 25850
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25831
+#line 25851
                 MOVE_FIRE_BLAST,
                 MOVE_SHADOW_BALL,
                 MOVE_SOLARBEAM,
@@ -64258,46 +64304,46 @@
             },
         },
     },
-#line 25836
+#line 25856
     [DIFFICULTY_NORMAL][TRAINER_CYRUS_DOUBLE] =
     {
-#line 25837
+#line 25857
         .trainerName = _("Cyrus"),
-#line 25838
+#line 25858
         .trainerClass = TRAINER_CLASS_TEAM_GALACTIC,
-#line 25839
+#line 25859
         .trainerPic = TRAINER_PIC_CYRUS,
-#line 25840
+#line 25860
         .gender = TRAINER_GENDER_MALE,
-#line 25841
+#line 25861
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 25842
+#line 25862
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 25843
+#line 25863
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 25844
+#line 25864
         .multiTeamSize = MULTI_TEAM_SIZE_HALF,
         .partySize = 6,
         .party = (const struct TrainerMon[])
         {
             {
-#line 25846
+#line 25866
             .species = SPECIES_SNEASLER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25846
+#line 25866
             .heldItem = ITEM_FOCUS_SASH,
-#line 25849
+#line 25869
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25848
+#line 25868
             .ability = ABILITY_POISON_TOUCH,
-#line 25847
+#line 25867
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 25850
+#line 25870
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25851
+#line 25871
                 MOVE_CLOSE_COMBAT,
                 MOVE_DIRE_CLAW,
                 MOVE_FAKE_OUT,
@@ -64305,23 +64351,23 @@
             },
             },
             {
-#line 25856
+#line 25876
             .species = SPECIES_URSALUNA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25856
+#line 25876
             .heldItem = ITEM_FLAME_ORB,
-#line 25859
+#line 25879
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25858
+#line 25878
             .ability = ABILITY_GUTS,
-#line 25857
+#line 25877
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 25860
+#line 25880
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25861
+#line 25881
                 MOVE_FACADE,
                 MOVE_HIGH_HORSEPOWER,
                 MOVE_PLAY_ROUGH,
@@ -64329,23 +64375,23 @@
             },
             },
             {
-#line 25866
+#line 25886
             .species = SPECIES_DIALGA_ORIGIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25866
+#line 25886
             .heldItem = ITEM_ADAMANT_CRYSTAL,
-#line 25869
+#line 25889
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25868
+#line 25888
             .ability = ABILITY_PRESSURE,
-#line 25867
+#line 25887
             .lvl = 94,
             .ball = POKEBALL_COUNT,
-#line 25870
+#line 25890
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25871
+#line 25891
                 MOVE_ROAR_OF_TIME,
                 MOVE_FLASH_CANNON,
                 MOVE_ICE_BEAM,
@@ -64353,63 +64399,15 @@
             },
             },
             {
-#line 25876
+#line 25896
             .species = SPECIES_PALKIA_ORIGIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25876
+#line 25896
             .heldItem = ITEM_LUSTROUS_GLOBE,
-#line 25879
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25878
-            .ability = ABILITY_PRESSURE,
-#line 25877
-            .lvl = 94,
-            .ball = POKEBALL_COUNT,
-#line 25880
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25881
-                MOVE_SPACIAL_REND,
-                MOVE_HYDRO_PUMP,
-                MOVE_AURA_SPHERE,
-                MOVE_THUNDERBOLT,
-            },
-            },
-            {
-#line 25886
-            .species = SPECIES_GIRATINA_ORIGIN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25886
-            .heldItem = ITEM_GRISEOUS_CORE,
-#line 25889
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25888
-            .ability = ABILITY_LEVITATE,
-#line 25887
-            .lvl = 94,
-            .ball = POKEBALL_COUNT,
-#line 25890
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 25891
-                MOVE_SHADOW_FORCE,
-                MOVE_DRAGON_RUSH,
-                MOVE_DRAGON_DANCE,
-                MOVE_AQUA_TAIL,
-            },
-            },
-            {
-#line 25896
-            .species = SPECIES_DARKRAI,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25896
-            .heldItem = ITEM_DARKRANITE,
 #line 25899
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 25898
-            .ability = ABILITY_BAD_DREAMS,
+            .ability = ABILITY_PRESSURE,
 #line 25897
             .lvl = 94,
             .ball = POKEBALL_COUNT,
@@ -64418,6 +64416,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 25901
+                MOVE_SPACIAL_REND,
+                MOVE_HYDRO_PUMP,
+                MOVE_AURA_SPHERE,
+                MOVE_THUNDERBOLT,
+            },
+            },
+            {
+#line 25906
+            .species = SPECIES_GIRATINA_ORIGIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25906
+            .heldItem = ITEM_GRISEOUS_CORE,
+#line 25909
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25908
+            .ability = ABILITY_LEVITATE,
+#line 25907
+            .lvl = 94,
+            .ball = POKEBALL_COUNT,
+#line 25910
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25911
+                MOVE_SHADOW_FORCE,
+                MOVE_DRAGON_RUSH,
+                MOVE_DRAGON_DANCE,
+                MOVE_AQUA_TAIL,
+            },
+            },
+            {
+#line 25916
+            .species = SPECIES_DARKRAI,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 25916
+            .heldItem = ITEM_DARKRANITE,
+#line 25919
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 25918
+            .ability = ABILITY_BAD_DREAMS,
+#line 25917
+            .lvl = 94,
+            .ball = POKEBALL_COUNT,
+#line 25920
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 25921
                 MOVE_DARK_VOID,
                 MOVE_DARK_PULSE,
                 MOVE_FOCUS_BLAST,
@@ -64426,48 +64472,48 @@
             },
         },
     },
-#line 25906
+#line 25926
     [DIFFICULTY_NORMAL][TRAINER_ARIANA_MOSSDEEP] =
     {
-#line 25907
+#line 25927
         .trainerName = _("Ariana"),
-#line 25908
+#line 25928
         .trainerClass = TRAINER_CLASS_ROCKET_ADMIN,
-#line 25909
+#line 25929
         .trainerPic = TRAINER_PIC_ARIANA,
-#line 25910
+#line 25930
         .gender = TRAINER_GENDER_MALE,
-#line 25911
+#line 25931
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 25912
+#line 25932
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25913
+#line 25933
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 25915
+#line 25935
         .startingStatus = { .startGravity = TRUE, },
-#line 25914
+#line 25934
         .multiTeamSize = MULTI_TEAM_SIZE_HALF,
         .partySize = 3,
         .party = (const struct TrainerMon[])
         {
             {
-#line 25917
+#line 25937
             .species = SPECIES_MOLTRES,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25917
+#line 25937
             .heldItem = ITEM_FOCUS_SASH,
-#line 25920
+#line 25940
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25919
+#line 25939
             .ability = ABILITY_FLAME_BODY,
-#line 25918
+#line 25938
             .lvl = 82,
             .ball = POKEBALL_COUNT,
-#line 25921
+#line 25941
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25922
+#line 25942
                 MOVE_FIRE_BLAST,
                 MOVE_HURRICANE,
                 MOVE_TAILWIND,
@@ -64475,23 +64521,23 @@
             },
             },
             {
-#line 25927
+#line 25947
             .species = SPECIES_KELDEO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25927
+#line 25947
             .heldItem = ITEM_LIFE_ORB,
-#line 25930
+#line 25950
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25929
+#line 25949
             .ability = ABILITY_JUSTIFIED,
-#line 25928
+#line 25948
             .lvl = 82,
             .ball = POKEBALL_COUNT,
-#line 25931
+#line 25951
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25932
+#line 25952
                 MOVE_HYDRO_PUMP,
                 MOVE_BLIZZARD,
                 MOVE_CALM_MIND,
@@ -64499,23 +64545,23 @@
             },
             },
             {
-#line 25937
+#line 25957
             .species = SPECIES_EXCADRILL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25937
+#line 25957
             .heldItem = ITEM_EXCADRITE,
-#line 25940
+#line 25960
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25939
+#line 25959
             .ability = ABILITY_SAND_FORCE,
-#line 25938
+#line 25958
             .lvl = 82,
             .ball = POKEBALL_COUNT,
-#line 25941
+#line 25961
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25942
+#line 25962
                 MOVE_HIGH_HORSEPOWER,
                 MOVE_STONE_EDGE,
                 MOVE_IRON_TAIL,
@@ -64524,22 +64570,22 @@
             },
         },
     },
-#line 25947
+#line 25967
     [DIFFICULTY_NORMAL][TRAINER_PETE] =
     {
-#line 25948
+#line 25968
         .trainerName = _("Ena & Pete"),
-#line 25949
+#line 25969
         .trainerClass = TRAINER_CLASS_SIS_AND_BRO,
-#line 25950
+#line 25970
         .trainerPic = TRAINER_PIC_SIS_AND_BRO,
-#line 25951
+#line 25971
         .gender = TRAINER_GENDER_MALE,
-#line 25952
+#line 25972
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 25953
+#line 25973
         .battleType = TRAINER_BATTLE_TYPE_DOUBLES,
-#line 25954
+#line 25974
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64547,23 +64593,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25956
+#line 25976
             .species = SPECIES_TATSUGIRI_CURLY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25956
+#line 25976
             .heldItem = ITEM_WISE_GLASSES,
-#line 25959
+#line 25979
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25958
+#line 25978
             .ability = ABILITY_COMMANDER,
-#line 25957
+#line 25977
             .lvl = 57,
             .ball = POKEBALL_COUNT,
-#line 25960
+#line 25980
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25961
+#line 25981
                 MOVE_HYDRO_PUMP,
                 MOVE_DRAGON_PULSE,
                 MOVE_ICE_BEAM,
@@ -64571,23 +64617,23 @@
             },
             },
             {
-#line 25966
+#line 25986
             .species = SPECIES_DONDOZO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25966
+#line 25986
             .heldItem = ITEM_LEFTOVERS,
-#line 25969
+#line 25989
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 25968
+#line 25988
             .ability = ABILITY_OBLIVIOUS,
-#line 25967
+#line 25987
             .lvl = 57,
             .ball = POKEBALL_COUNT,
-#line 25970
+#line 25990
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 25971
+#line 25991
                 MOVE_ORDER_UP,
                 MOVE_AQUA_TAIL,
                 MOVE_EARTHQUAKE,
@@ -64596,22 +64642,22 @@
             },
         },
     },
-#line 25976
+#line 25996
     [DIFFICULTY_NORMAL][TRAINER_PLACEHOLDER] =
     {
-#line 25977
+#line 25997
         .trainerName = _("Isabelle"),
-#line 25978
+#line 25998
         .trainerClass = TRAINER_CLASS_SWIMMER_F,
-#line 25979
+#line 25999
         .trainerPic = TRAINER_PIC_SWIMMER_F,
-#line 25980
+#line 26000
         .gender = TRAINER_GENDER_FEMALE,
-#line 25981
+#line 26001
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 25982
+#line 26002
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25983
+#line 26003
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64619,36 +64665,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25985
+#line 26005
             .species = SPECIES_SANDSHREW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 25987
+#line 26007
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 25986
+#line 26006
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 25988
+#line 26008
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 25990
+#line 26010
     [DIFFICULTY_NORMAL][TRAINER_ANDRES_1] =
     {
-#line 25991
+#line 26011
         .trainerName = _("ANDRES"),
-#line 25992
+#line 26012
         .trainerClass = TRAINER_CLASS_RUIN_MANIAC,
-#line 25993
+#line 26013
         .trainerPic = TRAINER_PIC_RUIN_MANIAC,
-#line 25994
+#line 26014
         .gender = TRAINER_GENDER_MALE,
-#line 25995
+#line 26015
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 25996
+#line 26016
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 25997
+#line 26017
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64656,49 +64702,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 25999
+#line 26019
             .species = SPECIES_SANDSHREW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26001
+#line 26021
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 26000
+#line 26020
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 26002
+#line 26022
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26004
+#line 26024
             .species = SPECIES_SANDSHREW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26006
+#line 26026
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 26005
+#line 26025
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 26007
+#line 26027
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26009
+#line 26029
     [DIFFICULTY_NORMAL][TRAINER_JOSUE] =
     {
-#line 26010
+#line 26030
         .trainerName = _("JOSUE"),
-#line 26011
+#line 26031
         .trainerClass = TRAINER_CLASS_BIRD_KEEPER,
-#line 26012
+#line 26032
         .trainerPic = TRAINER_PIC_BIRD_KEEPER,
-#line 26013
+#line 26033
         .gender = TRAINER_GENDER_MALE,
-#line 26014
+#line 26034
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 26015
+#line 26035
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26016
+#line 26036
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64706,63 +64752,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26018
-            .species = SPECIES_PIDGEY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26018
-            .heldItem = ITEM_BERRY_JUICE,
-#line 26021
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26020
-            .ability = ABILITY_BIG_PECKS,
-#line 26019
-            .lvl = 8,
-            .ball = POKEBALL_COUNT,
-#line 26022
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26023
-                MOVE_TWISTER,
-                MOVE_AIR_CUTTER,
-                MOVE_HEAT_WAVE,
-                MOVE_OMINOUS_WIND,
-            },
-            },
-            {
-#line 26028
-            .species = SPECIES_HOOTHOOT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26028
-            .heldItem = ITEM_BERRY_JUICE,
-#line 26031
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26030
-            .ability = ABILITY_KEEN_EYE,
-#line 26029
-            .lvl = 8,
-            .ball = POKEBALL_COUNT,
-#line 26032
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26033
-                MOVE_HYPNOSIS,
-                MOVE_AIR_CUTTER,
-                MOVE_PSYBEAM,
-                MOVE_OMINOUS_WIND,
-            },
-            },
-            {
 #line 26038
-            .species = SPECIES_HOOTHOOT,
+            .species = SPECIES_PIDGEY,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 26038
             .heldItem = ITEM_BERRY_JUICE,
 #line 26041
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26040
-            .ability = ABILITY_KEEN_EYE,
+            .ability = ABILITY_BIG_PECKS,
 #line 26039
             .lvl = 8,
             .ball = POKEBALL_COUNT,
@@ -64771,6 +64769,30 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26043
+                MOVE_TWISTER,
+                MOVE_AIR_CUTTER,
+                MOVE_HEAT_WAVE,
+                MOVE_OMINOUS_WIND,
+            },
+            },
+            {
+#line 26048
+            .species = SPECIES_HOOTHOOT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26048
+            .heldItem = ITEM_BERRY_JUICE,
+#line 26051
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26050
+            .ability = ABILITY_KEEN_EYE,
+#line 26049
+            .lvl = 8,
+            .ball = POKEBALL_COUNT,
+#line 26052
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26053
                 MOVE_HYPNOSIS,
                 MOVE_AIR_CUTTER,
                 MOVE_PSYBEAM,
@@ -64778,32 +64800,8 @@
             },
             },
             {
-#line 26048
-            .species = SPECIES_FLETCHLING,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26048
-            .heldItem = ITEM_BERRY_JUICE,
-#line 26051
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26050
-            .ability = ABILITY_GALE_WINGS,
-#line 26049
-            .lvl = 8,
-            .ball = POKEBALL_COUNT,
-#line 26052
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26053
-                MOVE_PLUCK,
-                MOVE_FLAME_CHARGE,
-                MOVE_STEEL_WING,
-                MOVE_ROOST,
-            },
-            },
-            {
 #line 26058
-            .species = SPECIES_ROOKIDEE,
+            .species = SPECIES_HOOTHOOT,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 26058
             .heldItem = ITEM_BERRY_JUICE,
@@ -64815,10 +64813,58 @@
             .lvl = 8,
             .ball = POKEBALL_COUNT,
 #line 26062
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26063
+                MOVE_HYPNOSIS,
+                MOVE_AIR_CUTTER,
+                MOVE_PSYBEAM,
+                MOVE_OMINOUS_WIND,
+            },
+            },
+            {
+#line 26068
+            .species = SPECIES_FLETCHLING,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26068
+            .heldItem = ITEM_BERRY_JUICE,
+#line 26071
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26070
+            .ability = ABILITY_GALE_WINGS,
+#line 26069
+            .lvl = 8,
+            .ball = POKEBALL_COUNT,
+#line 26072
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26073
+                MOVE_PLUCK,
+                MOVE_FLAME_CHARGE,
+                MOVE_STEEL_WING,
+                MOVE_ROOST,
+            },
+            },
+            {
+#line 26078
+            .species = SPECIES_ROOKIDEE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26078
+            .heldItem = ITEM_BERRY_JUICE,
+#line 26081
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26080
+            .ability = ABILITY_KEEN_EYE,
+#line 26079
+            .lvl = 8,
+            .ball = POKEBALL_COUNT,
+#line 26082
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26083
                 MOVE_PLUCK,
                 MOVE_ROCK_SMASH,
                 MOVE_PURSUIT,
@@ -64826,23 +64872,23 @@
             },
             },
             {
-#line 26068
+#line 26088
             .species = SPECIES_WATTREL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26068
+#line 26088
             .heldItem = ITEM_BERRY_JUICE,
-#line 26071
+#line 26091
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26070
+#line 26090
             .ability = ABILITY_COMPETITIVE,
-#line 26069
+#line 26089
             .lvl = 8,
             .ball = POKEBALL_COUNT,
-#line 26072
+#line 26092
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26073
+#line 26093
                 MOVE_AIR_CUTTER,
                 MOVE_CHARGE_BEAM,
                 MOVE_THUNDER_WAVE,
@@ -64851,22 +64897,22 @@
             },
         },
     },
-#line 26078
+#line 26098
     [DIFFICULTY_NORMAL][TRAINER_CAMRON] =
     {
-#line 26079
+#line 26099
         .trainerName = _("CAMRON"),
-#line 26080
+#line 26100
         .trainerClass = TRAINER_CLASS_TRIATHLETE,
-#line 26081
+#line 26101
         .trainerPic = TRAINER_PIC_SWIMMING_TRIATHLETE_M,
-#line 26082
+#line 26102
         .gender = TRAINER_GENDER_MALE,
-#line 26083
+#line 26103
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SWIMMER,
-#line 26084
+#line 26104
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26085
+#line 26105
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64874,36 +64920,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26087
+#line 26107
             .species = SPECIES_STARYU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26089
+#line 26109
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26088
+#line 26108
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26090
+#line 26110
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26092
+#line 26112
     [DIFFICULTY_NORMAL][TRAINER_CORY_1] =
     {
-#line 26093
+#line 26113
         .trainerName = _("CORY"),
-#line 26094
+#line 26114
         .trainerClass = TRAINER_CLASS_SAILOR,
-#line 26095
+#line 26115
         .trainerPic = TRAINER_PIC_SAILOR,
-#line 26096
+#line 26116
         .gender = TRAINER_GENDER_MALE,
-#line 26097
+#line 26117
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 26098
+#line 26118
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26099
+#line 26119
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64911,62 +64957,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26101
+#line 26121
             .species = SPECIES_WINGULL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26103
+#line 26123
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26102
+#line 26122
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26104
+#line 26124
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26106
+#line 26126
             .species = SPECIES_MACHOP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26108
+#line 26128
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26107
+#line 26127
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26109
+#line 26129
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26111
+#line 26131
             .species = SPECIES_TENTACOOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26113
+#line 26133
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26112
+#line 26132
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26114
+#line 26134
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26116
+#line 26136
     [DIFFICULTY_NORMAL][TRAINER_CAROLINA] =
     {
-#line 26117
+#line 26137
         .trainerName = _("CAROLINA"),
-#line 26118
+#line 26138
         .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 26119
+#line 26139
         .trainerPic = TRAINER_PIC_COOLTRAINER_F,
-#line 26120
+#line 26140
         .gender = TRAINER_GENDER_FEMALE,
-#line 26121
+#line 26141
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 26122
+#line 26142
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26123
+#line 26143
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -64974,62 +65020,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26125
+#line 26145
             .species = SPECIES_MANECTRIC,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26127
+#line 26147
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 26126
+#line 26146
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26128
+#line 26148
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26130
+#line 26150
             .species = SPECIES_SWELLOW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26132
+#line 26152
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 26131
+#line 26151
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26133
+#line 26153
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26135
+#line 26155
             .species = SPECIES_MANECTRIC,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26137
+#line 26157
             .iv = TRAINER_PARTY_IVS(6, 6, 6, 6, 6, 6),
-#line 26136
+#line 26156
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 26138
+#line 26158
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26140
+#line 26160
     [DIFFICULTY_NORMAL][TRAINER_ELIJAH] =
     {
-#line 26141
+#line 26161
         .trainerName = _("ELIJAH"),
-#line 26142
+#line 26162
         .trainerClass = TRAINER_CLASS_BIRD_KEEPER,
-#line 26143
+#line 26163
         .trainerPic = TRAINER_PIC_BIRD_KEEPER,
-#line 26144
+#line 26164
         .gender = TRAINER_GENDER_MALE,
-#line 26145
+#line 26165
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 26146
+#line 26166
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26147
+#line 26167
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65037,49 +65083,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26149
+#line 26169
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26151
+#line 26171
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26150
+#line 26170
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 26152
+#line 26172
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26154
+#line 26174
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26156
+#line 26176
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26155
+#line 26175
             .lvl = 25,
             .ball = POKEBALL_COUNT,
-#line 26157
+#line 26177
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26159
+#line 26179
     [DIFFICULTY_NORMAL][TRAINER_CELIA] =
     {
-#line 26160
+#line 26180
         .trainerName = _("CELIA"),
-#line 26161
+#line 26181
         .trainerClass = TRAINER_CLASS_PICNICKER,
-#line 26162
+#line 26182
         .trainerPic = TRAINER_PIC_PICNICKER,
-#line 26163
+#line 26183
         .gender = TRAINER_GENDER_FEMALE,
-#line 26164
+#line 26184
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_GIRL,
-#line 26165
+#line 26185
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26166
+#line 26186
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65087,23 +65133,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26168
+#line 26188
             .species = SPECIES_STUNFISK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26168
+#line 26188
             .heldItem = ITEM_EXPERT_BELT,
-#line 26171
+#line 26191
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26170
+#line 26190
             .ability = ABILITY_SAND_VEIL,
-#line 26169
+#line 26189
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26172
+#line 26192
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26173
+#line 26193
                 MOVE_EARTH_POWER,
                 MOVE_DISCHARGE,
                 MOVE_MUDDY_WATER,
@@ -65111,23 +65157,23 @@
             },
             },
             {
-#line 26178
+#line 26198
             .species = SPECIES_BASTIODON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26178
+#line 26198
             .heldItem = ITEM_CHOPLE_BERRY,
-#line 26181
+#line 26201
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26180
+#line 26200
             .ability = ABILITY_STURDY,
-#line 26179
+#line 26199
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26182
+#line 26202
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26183
+#line 26203
                 MOVE_BODY_PRESS,
                 MOVE_STONE_EDGE,
                 MOVE_SHORE_UP,
@@ -65135,23 +65181,23 @@
             },
             },
             {
-#line 26188
+#line 26208
             .species = SPECIES_EXCADRILL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26188
+#line 26208
             .heldItem = ITEM_ASSAULT_VEST,
-#line 26191
+#line 26211
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26190
+#line 26210
             .ability = ABILITY_SAND_FORCE,
-#line 26189
+#line 26209
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26192
+#line 26212
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26193
+#line 26213
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_IRON_HEAD,
@@ -65159,23 +65205,23 @@
             },
             },
             {
-#line 26198
+#line 26218
             .species = SPECIES_SANDACONDA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26198
+#line 26218
             .heldItem = ITEM_LOADED_DICE,
-#line 26201
+#line 26221
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26200
+#line 26220
             .ability = ABILITY_SAND_VEIL,
-#line 26199
+#line 26219
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26202
+#line 26222
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26203
+#line 26223
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_COIL,
@@ -65183,23 +65229,23 @@
             },
             },
             {
-#line 26208
+#line 26228
             .species = SPECIES_SANDSLASH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26208
+#line 26228
             .heldItem = ITEM_SCOPE_LENS,
-#line 26211
+#line 26231
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26210
+#line 26230
             .ability = ABILITY_SAND_RUSH,
-#line 26209
+#line 26229
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26212
+#line 26232
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26213
+#line 26233
                 MOVE_DRILL_RUN,
                 MOVE_STONE_EDGE,
                 MOVE_X_SCISSOR,
@@ -65208,22 +65254,22 @@
             },
         },
     },
-#line 26218
+#line 26238
     [DIFFICULTY_NORMAL][TRAINER_BRYAN] =
     {
-#line 26219
+#line 26239
         .trainerName = _("BRYAN"),
-#line 26220
+#line 26240
         .trainerClass = TRAINER_CLASS_RUIN_MANIAC,
-#line 26221
+#line 26241
         .trainerPic = TRAINER_PIC_RUIN_MANIAC,
-#line 26222
+#line 26242
         .gender = TRAINER_GENDER_MALE,
-#line 26223
+#line 26243
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 26224
+#line 26244
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26225
+#line 26245
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65231,23 +65277,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26227
+#line 26247
             .species = SPECIES_RELICANTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26227
+#line 26247
             .heldItem = ITEM_RINDO_BERRY,
-#line 26230
+#line 26250
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26229
+#line 26249
             .ability = ABILITY_ROCK_HEAD,
-#line 26228
+#line 26248
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26231
+#line 26251
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26232
+#line 26252
                 MOVE_HEAD_SMASH,
                 MOVE_WAVE_CRASH,
                 MOVE_EARTHQUAKE,
@@ -65255,23 +65301,23 @@
             },
             },
             {
-#line 26237
+#line 26257
             .species = SPECIES_RAMPARDOS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26237
+#line 26257
             .heldItem = ITEM_LIFE_ORB,
-#line 26240
+#line 26260
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26239
+#line 26259
             .ability = ABILITY_SHEER_FORCE,
-#line 26238
+#line 26258
             .lvl = 48,
             .ball = POKEBALL_COUNT,
-#line 26241
+#line 26261
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26242
+#line 26262
                 MOVE_HEAD_SMASH,
                 MOVE_ZEN_HEADBUTT,
                 MOVE_ICE_PUNCH,
@@ -65279,23 +65325,23 @@
             },
             },
             {
-#line 26247
+#line 26267
             .species = SPECIES_DRACOZOLT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26247
+#line 26267
             .heldItem = ITEM_ELECTRIC_GEM,
-#line 26250
+#line 26270
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26249
+#line 26269
             .ability = ABILITY_SAND_RUSH,
-#line 26248
+#line 26268
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 26251
+#line 26271
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26252
+#line 26272
                 MOVE_BOLT_BEAK,
                 MOVE_DRAGON_RUSH,
                 MOVE_EARTHQUAKE,
@@ -65303,23 +65349,23 @@
             },
             },
             {
-#line 26257
+#line 26277
             .species = SPECIES_PALOSSAND,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26257
+#line 26277
             .heldItem = ITEM_LEFTOVERS,
-#line 26260
+#line 26280
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26259
+#line 26279
             .ability = ABILITY_SAND_VEIL,
-#line 26258
+#line 26278
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 26261
+#line 26281
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26262
+#line 26282
                 MOVE_EARTH_POWER,
                 MOVE_SHADOW_BALL,
                 MOVE_SHORE_UP,
@@ -65327,23 +65373,23 @@
             },
             },
             {
-#line 26267
+#line 26287
             .species = SPECIES_SIGILYPH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26267
+#line 26287
             .heldItem = ITEM_LIFE_ORB,
-#line 26270
+#line 26290
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26269
+#line 26289
             .ability = ABILITY_MAGIC_GUARD,
-#line 26268
+#line 26288
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 26271
+#line 26291
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26272
+#line 26292
                 MOVE_LUMINA_CRASH,
                 MOVE_WEATHER_BALL,
                 MOVE_AIR_SLASH,
@@ -65352,22 +65398,22 @@
             },
         },
     },
-#line 26277
+#line 26297
     [DIFFICULTY_NORMAL][TRAINER_BRANDEN] =
     {
-#line 26278
+#line 26298
         .trainerName = _("BRANDEN"),
-#line 26279
+#line 26299
         .trainerClass = TRAINER_CLASS_CAMPER,
-#line 26280
+#line 26300
         .trainerPic = TRAINER_PIC_CAMPER,
-#line 26281
+#line 26301
         .gender = TRAINER_GENDER_MALE,
-#line 26282
+#line 26302
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 26283
+#line 26303
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26284
+#line 26304
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65375,23 +65421,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26286
+#line 26306
             .species = SPECIES_HELIOLISK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26286
+#line 26306
             .heldItem = ITEM_WISE_GLASSES,
-#line 26289
+#line 26309
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26288
+#line 26308
             .ability = ABILITY_SAND_VEIL,
-#line 26287
+#line 26307
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 26290
+#line 26310
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26291
+#line 26311
                 MOVE_THUNDERBOLT,
                 MOVE_HYPER_VOICE,
                 MOVE_WEATHER_BALL,
@@ -65399,59 +65445,11 @@
             },
             },
             {
-#line 26296
+#line 26316
             .species = SPECIES_DRACOVISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26296
+#line 26316
             .heldItem = ITEM_WATER_GEM,
-#line 26299
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26298
-            .ability = ABILITY_SAND_RUSH,
-#line 26297
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 26300
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26301
-                MOVE_FISHIOUS_REND,
-                MOVE_DRAGON_CLAW,
-                MOVE_STONE_EDGE,
-                MOVE_PSYCHIC_FANGS,
-            },
-            },
-            {
-#line 26306
-            .species = SPECIES_PROBOPASS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26306
-            .heldItem = ITEM_WISE_GLASSES,
-#line 26309
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26308
-            .ability = ABILITY_SAND_FORCE,
-#line 26307
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 26310
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26311
-                MOVE_FLASH_CANNON,
-                MOVE_POWER_GEM,
-                MOVE_EARTH_POWER,
-                MOVE_DISCHARGE,
-            },
-            },
-            {
-#line 26316
-            .species = SPECIES_HOUNDSTONE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26316
-            .heldItem = ITEM_LEFTOVERS,
 #line 26319
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26318
@@ -65464,6 +65462,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26321
+                MOVE_FISHIOUS_REND,
+                MOVE_DRAGON_CLAW,
+                MOVE_STONE_EDGE,
+                MOVE_PSYCHIC_FANGS,
+            },
+            },
+            {
+#line 26326
+            .species = SPECIES_PROBOPASS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26326
+            .heldItem = ITEM_WISE_GLASSES,
+#line 26329
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26328
+            .ability = ABILITY_SAND_FORCE,
+#line 26327
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 26330
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26331
+                MOVE_FLASH_CANNON,
+                MOVE_POWER_GEM,
+                MOVE_EARTH_POWER,
+                MOVE_DISCHARGE,
+            },
+            },
+            {
+#line 26336
+            .species = SPECIES_HOUNDSTONE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26336
+            .heldItem = ITEM_LEFTOVERS,
+#line 26339
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26338
+            .ability = ABILITY_SAND_RUSH,
+#line 26337
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 26340
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26341
                 MOVE_LAST_RESPECTS,
                 MOVE_PLAY_ROUGH,
                 MOVE_BODY_PRESS,
@@ -65472,22 +65518,22 @@
             },
         },
     },
-#line 26326
+#line 26346
     [DIFFICULTY_NORMAL][TRAINER_BRYANT] =
     {
-#line 26327
+#line 26347
         .trainerName = _("BRYANT"),
-#line 26328
+#line 26348
         .trainerClass = TRAINER_CLASS_KINDLER,
-#line 26329
+#line 26349
         .trainerPic = TRAINER_PIC_KINDLER,
-#line 26330
+#line 26350
         .gender = TRAINER_GENDER_MALE,
-#line 26331
+#line 26351
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 26332
+#line 26352
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26333
+#line 26353
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65495,63 +65541,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26335
+#line 26355
             .species = SPECIES_LANTURN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26335
+#line 26355
             .heldItem = ITEM_LEFTOVERS,
-#line 26338
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26337
-            .ability = ABILITY_VOLT_ABSORB,
-#line 26336
-            .lvl = 36,
-            .ball = POKEBALL_COUNT,
-#line 26339
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26340
-                MOVE_DISCHARGE,
-                MOVE_SURF,
-                MOVE_ICE_BEAM,
-                MOVE_THUNDERBOLT,
-            },
-            },
-            {
-#line 26345
-            .species = SPECIES_RAICHU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26345
-            .heldItem = ITEM_AIR_BALLOON,
-#line 26348
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26347
-            .ability = ABILITY_LIGHTNING_ROD,
-#line 26346
-            .lvl = 36,
-            .ball = POKEBALL_COUNT,
-#line 26349
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26350
-                MOVE_DISCHARGE,
-                MOVE_SURF,
-                MOVE_THUNDERBOLT,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-            {
-#line 26355
-            .species = SPECIES_RAICHU_ALOLA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26355
-            .heldItem = ITEM_FOCUS_SASH,
 #line 26358
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26357
-            .ability = ABILITY_LIGHTNING_ROD,
+            .ability = ABILITY_VOLT_ABSORB,
 #line 26356
             .lvl = 36,
             .ball = POKEBALL_COUNT,
@@ -65562,28 +65560,76 @@
 #line 26360
                 MOVE_DISCHARGE,
                 MOVE_SURF,
+                MOVE_ICE_BEAM,
+                MOVE_THUNDERBOLT,
+            },
+            },
+            {
+#line 26365
+            .species = SPECIES_RAICHU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26365
+            .heldItem = ITEM_AIR_BALLOON,
+#line 26368
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26367
+            .ability = ABILITY_LIGHTNING_ROD,
+#line 26366
+            .lvl = 36,
+            .ball = POKEBALL_COUNT,
+#line 26369
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26370
+                MOVE_DISCHARGE,
+                MOVE_SURF,
+                MOVE_THUNDERBOLT,
+                MOVE_FOCUS_BLAST,
+            },
+            },
+            {
+#line 26375
+            .species = SPECIES_RAICHU_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26375
+            .heldItem = ITEM_FOCUS_SASH,
+#line 26378
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26377
+            .ability = ABILITY_LIGHTNING_ROD,
+#line 26376
+            .lvl = 36,
+            .ball = POKEBALL_COUNT,
+#line 26379
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26380
+                MOVE_DISCHARGE,
+                MOVE_SURF,
                 MOVE_PSYCHIC,
                 MOVE_THUNDERBOLT,
             },
             },
         },
     },
-#line 26365
+#line 26385
     [DIFFICULTY_NORMAL][TRAINER_SHAYLA] =
     {
-#line 26366
+#line 26386
         .trainerName = _("SHAYLA"),
-#line 26367
+#line 26387
         .trainerClass = TRAINER_CLASS_AROMA_LADY,
-#line 26368
+#line 26388
         .trainerPic = TRAINER_PIC_AROMA_LADY,
-#line 26369
+#line 26389
         .gender = TRAINER_GENDER_FEMALE,
-#line 26370
+#line 26390
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 26371
+#line 26391
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26372
+#line 26392
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65591,23 +65637,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26374
+#line 26394
             .species = SPECIES_ELECTABUZZ,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26374
+#line 26394
             .heldItem = ITEM_CELL_BATTERY,
-#line 26377
+#line 26397
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26376
+#line 26396
             .ability = ABILITY_STATIC,
-#line 26375
+#line 26395
             .lvl = 36,
             .ball = POKEBALL_COUNT,
-#line 26378
+#line 26398
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26379
+#line 26399
                 MOVE_THUNDER_PUNCH,
                 MOVE_ICE_PUNCH,
                 MOVE_FIRE_PUNCH,
@@ -65615,23 +65661,23 @@
             },
             },
             {
-#line 26384
+#line 26404
             .species = SPECIES_STARMIE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26384
+#line 26404
             .heldItem = ITEM_ABSORB_BULB,
-#line 26387
+#line 26407
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26386
+#line 26406
             .ability = ABILITY_ANALYTIC,
-#line 26385
+#line 26405
             .lvl = 36,
             .ball = POKEBALL_COUNT,
-#line 26388
+#line 26408
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26389
+#line 26409
                 MOVE_SCALD,
                 MOVE_ICE_BEAM,
                 MOVE_PSYCHIC,
@@ -65639,23 +65685,23 @@
             },
             },
             {
-#line 26394
+#line 26414
             .species = SPECIES_LUDICOLO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26394
+#line 26414
             .heldItem = ITEM_ABSORB_BULB,
-#line 26397
+#line 26417
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26396
+#line 26416
             .ability = ABILITY_OWN_TEMPO,
-#line 26395
+#line 26415
             .lvl = 36,
             .ball = POKEBALL_COUNT,
-#line 26398
+#line 26418
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26399
+#line 26419
                 MOVE_SCALD,
                 MOVE_ICE_BEAM,
                 MOVE_FAKE_OUT,
@@ -65664,22 +65710,22 @@
             },
         },
     },
-#line 26404
+#line 26424
     [DIFFICULTY_NORMAL][TRAINER_KYRA] =
     {
-#line 26405
+#line 26425
         .trainerName = _("KYRA"),
-#line 26406
+#line 26426
         .trainerClass = TRAINER_CLASS_TRIATHLETE,
-#line 26407
+#line 26427
         .trainerPic = TRAINER_PIC_RUNNING_TRIATHLETE_F,
-#line 26408
+#line 26428
         .gender = TRAINER_GENDER_FEMALE,
-#line 26409
+#line 26429
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 26410
+#line 26430
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26411
+#line 26431
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65687,49 +65733,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26413
+#line 26433
             .species = SPECIES_DODUO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26415
+#line 26435
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26414
+#line 26434
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26416
+#line 26436
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26418
+#line 26438
             .species = SPECIES_DODRIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26420
+#line 26440
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26419
+#line 26439
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26421
+#line 26441
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26423
+#line 26443
     [DIFFICULTY_NORMAL][TRAINER_JAIDEN] =
     {
-#line 26424
+#line 26444
         .trainerName = _("JAIDEN"),
-#line 26425
+#line 26445
         .trainerClass = TRAINER_CLASS_NINJA_BOY,
-#line 26426
+#line 26446
         .trainerPic = TRAINER_PIC_NINJA_BOY,
-#line 26427
+#line 26447
         .gender = TRAINER_GENDER_MALE,
-#line 26428
+#line 26448
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 26429
+#line 26449
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26430
+#line 26450
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65737,49 +65783,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26432
+#line 26452
             .species = SPECIES_NINJASK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26434
+#line 26454
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26433
+#line 26453
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26435
+#line 26455
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26437
+#line 26457
             .species = SPECIES_GULPIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26439
+#line 26459
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26438
+#line 26458
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26440
+#line 26460
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26442
+#line 26462
     [DIFFICULTY_NORMAL][TRAINER_ALIX] =
     {
-#line 26443
+#line 26463
         .trainerName = _("ALIX"),
-#line 26444
+#line 26464
         .trainerClass = TRAINER_CLASS_PSYCHIC,
-#line 26445
+#line 26465
         .trainerPic = TRAINER_PIC_PSYCHIC_F,
-#line 26446
+#line 26466
         .gender = TRAINER_GENDER_FEMALE,
-#line 26447
+#line 26467
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26448
+#line 26468
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26449
+#line 26469
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65787,49 +65833,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26451
+#line 26471
             .species = SPECIES_KADABRA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26453
+#line 26473
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26452
+#line 26472
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26454
+#line 26474
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26456
+#line 26476
             .species = SPECIES_KIRLIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26458
+#line 26478
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26457
+#line 26477
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26459
+#line 26479
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26461
+#line 26481
     [DIFFICULTY_NORMAL][TRAINER_HELENE] =
     {
-#line 26462
+#line 26482
         .trainerName = _("HELENE"),
-#line 26463
+#line 26483
         .trainerClass = TRAINER_CLASS_BATTLE_GIRL,
-#line 26464
+#line 26484
         .trainerPic = TRAINER_PIC_BATTLE_GIRL,
-#line 26465
+#line 26485
         .gender = TRAINER_GENDER_FEMALE,
-#line 26466
+#line 26486
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26467
+#line 26487
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26468
+#line 26488
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65837,49 +65883,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26470
+#line 26490
             .species = SPECIES_MEDITITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26472
+#line 26492
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26471
+#line 26491
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26473
+#line 26493
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26475
+#line 26495
             .species = SPECIES_MAKUHITA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26477
+#line 26497
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26476
+#line 26496
             .lvl = 26,
             .ball = POKEBALL_COUNT,
-#line 26478
+#line 26498
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26480
+#line 26500
     [DIFFICULTY_NORMAL][TRAINER_MARLENE] =
     {
-#line 26481
+#line 26501
         .trainerName = _("MARLENE"),
-#line 26482
+#line 26502
         .trainerClass = TRAINER_CLASS_PSYCHIC,
-#line 26483
+#line 26503
         .trainerPic = TRAINER_PIC_PSYCHIC_F,
-#line 26484
+#line 26504
         .gender = TRAINER_GENDER_FEMALE,
-#line 26485
+#line 26505
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26486
+#line 26506
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26487
+#line 26507
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65887,49 +65933,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26489
+#line 26509
             .species = SPECIES_MEDITITE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26491
+#line 26511
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26490
+#line 26510
             .lvl = 18,
             .ball = POKEBALL_COUNT,
-#line 26492
+#line 26512
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26494
+#line 26514
             .species = SPECIES_SPOINK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26496
+#line 26516
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26495
+#line 26515
             .lvl = 18,
             .ball = POKEBALL_COUNT,
-#line 26497
+#line 26517
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26499
+#line 26519
     [DIFFICULTY_NORMAL][TRAINER_DEVAN] =
     {
-#line 26500
+#line 26520
         .trainerName = _("DEVAN"),
-#line 26501
+#line 26521
         .trainerClass = TRAINER_CLASS_HIKER,
-#line 26502
+#line 26522
         .trainerPic = TRAINER_PIC_HIKER,
-#line 26503
+#line 26523
         .gender = TRAINER_GENDER_MALE,
-#line 26504
+#line 26524
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 26505
+#line 26525
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26506
+#line 26526
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -65937,23 +65983,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26508
+#line 26528
             .species = SPECIES_TYRUNT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26508
+#line 26528
             .heldItem = ITEM_EXPERT_BELT,
-#line 26511
+#line 26531
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26510
+#line 26530
             .ability = ABILITY_STRONG_JAW,
-#line 26509
+#line 26529
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26512
+#line 26532
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26513
+#line 26533
                 MOVE_BREAKING_SWIPE,
                 MOVE_ROCK_THROW,
                 MOVE_POISON_FANG,
@@ -65961,23 +66007,23 @@
             },
             },
             {
-#line 26518
+#line 26538
             .species = SPECIES_LILEEP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26518
+#line 26538
             .heldItem = ITEM_LEFTOVERS,
-#line 26521
+#line 26541
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26520
+#line 26540
             .ability = ABILITY_STORM_DRAIN,
-#line 26519
+#line 26539
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26522
+#line 26542
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26523
+#line 26543
                 MOVE_ANCIENTPOWER,
                 MOVE_MEGA_DRAIN,
                 MOVE_LEECH_SEED,
@@ -65985,23 +66031,23 @@
             },
             },
             {
-#line 26528
+#line 26548
             .species = SPECIES_TIRTOUGA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26528
+#line 26548
             .heldItem = ITEM_RINDO_BERRY,
-#line 26531
+#line 26551
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26530
+#line 26550
             .ability = ABILITY_SOLID_ROCK,
-#line 26529
+#line 26549
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26532
+#line 26552
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26533
+#line 26553
                 MOVE_AQUA_JET,
                 MOVE_ROCK_BLAST,
                 MOVE_ICE_FANG,
@@ -66009,23 +66055,23 @@
             },
             },
             {
-#line 26538
+#line 26558
             .species = SPECIES_OMANYTE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26538
+#line 26558
             .heldItem = ITEM_ICE_GEM,
-#line 26541
+#line 26561
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26540
+#line 26560
             .ability = ABILITY_WEAK_ARMOR,
-#line 26539
+#line 26559
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26542
+#line 26562
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26543
+#line 26563
                 MOVE_ANCIENTPOWER,
                 MOVE_BUBBLE_BEAM,
                 MOVE_AURORA_BEAM,
@@ -66034,22 +66080,22 @@
             },
         },
     },
-#line 26548
+#line 26568
     [DIFFICULTY_NORMAL][TRAINER_JOHNSON] =
     {
-#line 26549
+#line 26569
         .trainerName = _("JOHNSON"),
-#line 26550
+#line 26570
         .trainerClass = TRAINER_CLASS_YOUNGSTER,
-#line 26551
+#line 26571
         .trainerPic = TRAINER_PIC_YOUNGSTER,
-#line 26552
+#line 26572
         .gender = TRAINER_GENDER_MALE,
-#line 26553
+#line 26573
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 26554
+#line 26574
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26555
+#line 26575
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66057,23 +66103,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26557
+#line 26577
             .species = SPECIES_NIDORINO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26557
+#line 26577
             .heldItem = ITEM_BLACK_SLUDGE,
-#line 26560
+#line 26580
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26559
+#line 26579
             .ability = ABILITY_HUSTLE,
-#line 26558
+#line 26578
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26561
+#line 26581
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26562
+#line 26582
                 MOVE_POISON_FANG,
                 MOVE_SHADOW_CLAW,
                 MOVE_SMART_STRIKE,
@@ -66081,23 +66127,23 @@
             },
             },
             {
-#line 26567
+#line 26587
             .species = SPECIES_LOMBRE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26567
+#line 26587
             .heldItem = ITEM_BERRY_JUICE,
-#line 26570
+#line 26590
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26569
+#line 26589
             .ability = ABILITY_OWN_TEMPO,
-#line 26568
+#line 26588
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26571
+#line 26591
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26572
+#line 26592
                 MOVE_BUBBLE_BEAM,
                 MOVE_MEGA_DRAIN,
                 MOVE_AURORA_BEAM,
@@ -66105,23 +66151,23 @@
             },
             },
             {
-#line 26577
+#line 26597
             .species = SPECIES_HOUNDOUR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26577
+#line 26597
             .heldItem = ITEM_CHARTI_BERRY,
-#line 26580
+#line 26600
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26579
+#line 26599
             .ability = ABILITY_UNNERVE,
-#line 26578
+#line 26598
             .lvl = 15,
             .ball = POKEBALL_COUNT,
-#line 26581
+#line 26601
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26582
+#line 26602
                 MOVE_BURNING_JEALOUSY,
                 MOVE_SNARL,
                 MOVE_MUD_SHOT,
@@ -66130,22 +66176,22 @@
             },
         },
     },
-#line 26587
+#line 26607
     [DIFFICULTY_NORMAL][TRAINER_MELINA] =
     {
-#line 26588
+#line 26608
         .trainerName = _("MELINA"),
-#line 26589
+#line 26609
         .trainerClass = TRAINER_CLASS_TRIATHLETE,
-#line 26590
+#line 26610
         .trainerPic = TRAINER_PIC_RUNNING_TRIATHLETE_F,
-#line 26591
+#line 26611
         .gender = TRAINER_GENDER_FEMALE,
-#line 26592
+#line 26612
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 26593
+#line 26613
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26594
+#line 26614
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66153,63 +66199,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26596
+#line 26616
             .species = SPECIES_FEAROW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26596
+#line 26616
             .heldItem = ITEM_SCOPE_LENS,
-#line 26599
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26598
-            .ability = ABILITY_SNIPER,
-#line 26597
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26600
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26601
-                MOVE_DRILL_PECK,
-                MOVE_DRILL_RUN,
-                MOVE_U_TURN,
-                MOVE_QUICK_ATTACK,
-            },
-            },
-            {
-#line 26606
-            .species = SPECIES_EMOLGA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26606
-            .heldItem = ITEM_BERRY_JUICE,
-#line 26609
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26608
-            .ability = ABILITY_MOTOR_DRIVE,
-#line 26607
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26610
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26611
-                MOVE_VOLT_SWITCH,
-                MOVE_AIR_SLASH,
-                MOVE_ENERGY_BALL,
-                MOVE_CHARGE_BEAM,
-            },
-            },
-            {
-#line 26616
-            .species = SPECIES_GLIGAR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26616
-            .heldItem = ITEM_YACHE_BERRY,
 #line 26619
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26618
-            .ability = ABILITY_HYPER_CUTTER,
+            .ability = ABILITY_SNIPER,
 #line 26617
             .lvl = 21,
             .ball = POKEBALL_COUNT,
@@ -66218,6 +66216,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26621
+                MOVE_DRILL_PECK,
+                MOVE_DRILL_RUN,
+                MOVE_U_TURN,
+                MOVE_QUICK_ATTACK,
+            },
+            },
+            {
+#line 26626
+            .species = SPECIES_EMOLGA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26626
+            .heldItem = ITEM_BERRY_JUICE,
+#line 26629
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26628
+            .ability = ABILITY_MOTOR_DRIVE,
+#line 26627
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26630
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26631
+                MOVE_VOLT_SWITCH,
+                MOVE_AIR_SLASH,
+                MOVE_ENERGY_BALL,
+                MOVE_CHARGE_BEAM,
+            },
+            },
+            {
+#line 26636
+            .species = SPECIES_GLIGAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26636
+            .heldItem = ITEM_YACHE_BERRY,
+#line 26639
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26638
+            .ability = ABILITY_HYPER_CUTTER,
+#line 26637
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26640
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26641
                 MOVE_ACROBATICS,
                 MOVE_BULLDOZE,
                 MOVE_ROCK_SLIDE,
@@ -66226,22 +66272,22 @@
             },
         },
     },
-#line 26626
+#line 26646
     [DIFFICULTY_NORMAL][TRAINER_BRANDI] =
     {
-#line 26627
+#line 26647
         .trainerName = _("BRANDI"),
-#line 26628
+#line 26648
         .trainerClass = TRAINER_CLASS_PSYCHIC,
-#line 26629
+#line 26649
         .trainerPic = TRAINER_PIC_PSYCHIC_F,
-#line 26630
+#line 26650
         .gender = TRAINER_GENDER_FEMALE,
-#line 26631
+#line 26651
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26632
+#line 26652
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26633
+#line 26653
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66249,63 +66295,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26635
+#line 26655
             .species = SPECIES_KADABRA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26635
+#line 26655
             .heldItem = ITEM_EXPERT_BELT,
-#line 26638
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26637
-            .ability = ABILITY_MAGIC_GUARD,
-#line 26636
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26639
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26640
-                MOVE_PSYBEAM,
-                MOVE_DAZZLING_GLEAM,
-                MOVE_SHADOW_BALL,
-                MOVE_SHOCK_WAVE,
-            },
-            },
-            {
-#line 26645
-            .species = SPECIES_METANG,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26645
-            .heldItem = ITEM_SALAC_BERRY,
-#line 26648
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26647
-            .ability = ABILITY_CLEAR_BODY,
-#line 26646
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26649
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26650
-                MOVE_PSYCHO_CUT,
-                MOVE_IRON_HEAD,
-                MOVE_ICE_PUNCH,
-                MOVE_ROCK_SLIDE,
-            },
-            },
-            {
-#line 26655
-            .species = SPECIES_GOTHORITA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26655
-            .heldItem = ITEM_BERRY_JUICE,
 #line 26658
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26657
-            .ability = ABILITY_SHADOW_TAG,
+            .ability = ABILITY_MAGIC_GUARD,
 #line 26656
             .lvl = 21,
             .ball = POKEBALL_COUNT,
@@ -66315,21 +66313,21 @@
             .moves = {
 #line 26660
                 MOVE_PSYBEAM,
-                MOVE_THUNDERBOLT,
-                MOVE_CALM_MIND,
-                MOVE_RECOVER,
+                MOVE_DAZZLING_GLEAM,
+                MOVE_SHADOW_BALL,
+                MOVE_SHOCK_WAVE,
             },
             },
             {
 #line 26665
-            .species = SPECIES_SOLROCK,
+            .species = SPECIES_METANG,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 26665
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_SALAC_BERRY,
 #line 26668
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26667
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_CLEAR_BODY,
 #line 26666
             .lvl = 21,
             .ball = POKEBALL_COUNT,
@@ -66339,6 +66337,54 @@
             .moves = {
 #line 26670
                 MOVE_PSYCHO_CUT,
+                MOVE_IRON_HEAD,
+                MOVE_ICE_PUNCH,
+                MOVE_ROCK_SLIDE,
+            },
+            },
+            {
+#line 26675
+            .species = SPECIES_GOTHORITA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26675
+            .heldItem = ITEM_BERRY_JUICE,
+#line 26678
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26677
+            .ability = ABILITY_SHADOW_TAG,
+#line 26676
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26679
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26680
+                MOVE_PSYBEAM,
+                MOVE_THUNDERBOLT,
+                MOVE_CALM_MIND,
+                MOVE_RECOVER,
+            },
+            },
+            {
+#line 26685
+            .species = SPECIES_SOLROCK,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26685
+            .heldItem = ITEM_LEFTOVERS,
+#line 26688
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26687
+            .ability = ABILITY_LEVITATE,
+#line 26686
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26689
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26690
+                MOVE_PSYCHO_CUT,
                 MOVE_ROCK_SLIDE,
                 MOVE_HYPNOSIS,
                 MOVE_STOMPING_TANTRUM,
@@ -66346,22 +66392,22 @@
             },
         },
     },
-#line 26675
+#line 26695
     [DIFFICULTY_NORMAL][TRAINER_AISHA] =
     {
-#line 26676
+#line 26696
         .trainerName = _("AISHA"),
-#line 26677
+#line 26697
         .trainerClass = TRAINER_CLASS_BATTLE_GIRL,
-#line 26678
+#line 26698
         .trainerPic = TRAINER_PIC_BATTLE_GIRL,
-#line 26679
+#line 26699
         .gender = TRAINER_GENDER_FEMALE,
-#line 26680
+#line 26700
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26681
+#line 26701
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26682
+#line 26702
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66369,63 +66415,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26684
+#line 26704
             .species = SPECIES_HITMONTOP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26684
+#line 26704
             .heldItem = ITEM_PUNCHING_GLOVE,
-#line 26687
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26686
-            .ability = ABILITY_TECHNICIAN,
-#line 26685
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26688
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26689
-                MOVE_MACH_PUNCH,
-                MOVE_ROCK_TOMB,
-                MOVE_BULLET_PUNCH,
-                MOVE_AERIAL_ACE,
-            },
-            },
-            {
-#line 26694
-            .species = SPECIES_FARFETCHD_GALAR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26694
-            .heldItem = ITEM_STICK,
-#line 26697
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26696
-            .ability = ABILITY_SNIPER,
-#line 26695
-            .lvl = 21,
-            .ball = POKEBALL_COUNT,
-#line 26698
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26699
-                MOVE_DRAIN_PUNCH,
-                MOVE_NIGHT_SLASH,
-                MOVE_LEAF_BLADE,
-                MOVE_AGILITY,
-            },
-            },
-            {
-#line 26704
-            .species = SPECIES_PAWMO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26704
-            .heldItem = ITEM_AIR_BALLOON,
 #line 26707
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26706
-            .ability = ABILITY_IRON_FIST,
+            .ability = ABILITY_TECHNICIAN,
 #line 26705
             .lvl = 21,
             .ball = POKEBALL_COUNT,
@@ -66435,6 +66433,54 @@
             .moves = {
 #line 26709
                 MOVE_MACH_PUNCH,
+                MOVE_ROCK_TOMB,
+                MOVE_BULLET_PUNCH,
+                MOVE_AERIAL_ACE,
+            },
+            },
+            {
+#line 26714
+            .species = SPECIES_FARFETCHD_GALAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26714
+            .heldItem = ITEM_STICK,
+#line 26717
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26716
+            .ability = ABILITY_SNIPER,
+#line 26715
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26718
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26719
+                MOVE_DRAIN_PUNCH,
+                MOVE_NIGHT_SLASH,
+                MOVE_LEAF_BLADE,
+                MOVE_AGILITY,
+            },
+            },
+            {
+#line 26724
+            .species = SPECIES_PAWMO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26724
+            .heldItem = ITEM_AIR_BALLOON,
+#line 26727
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26726
+            .ability = ABILITY_IRON_FIST,
+#line 26725
+            .lvl = 21,
+            .ball = POKEBALL_COUNT,
+#line 26728
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26729
+                MOVE_MACH_PUNCH,
                 MOVE_DIZZY_PUNCH,
                 MOVE_FIRE_PUNCH,
                 MOVE_THUNDER_PUNCH,
@@ -66442,22 +66488,22 @@
             },
         },
     },
-#line 26714
+#line 26734
     [DIFFICULTY_NORMAL][TRAINER_MAKAYLA] =
     {
-#line 26715
+#line 26735
         .trainerName = _("MAKAYLA"),
-#line 26716
+#line 26736
         .trainerClass = TRAINER_CLASS_EXPERT,
-#line 26717
+#line 26737
         .trainerPic = TRAINER_PIC_EXPERT_F,
-#line 26718
+#line 26738
         .gender = TRAINER_GENDER_FEMALE,
-#line 26719
+#line 26739
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26720
+#line 26740
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26721
+#line 26741
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66465,49 +66511,49 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26723
+#line 26743
             .species = SPECIES_ROSELIA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26725
+#line 26745
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26724
+#line 26744
             .lvl = 33,
             .ball = POKEBALL_COUNT,
-#line 26726
+#line 26746
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 26728
+#line 26748
             .species = SPECIES_MEDICHAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26730
+#line 26750
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 26729
+#line 26749
             .lvl = 33,
             .ball = POKEBALL_COUNT,
-#line 26731
+#line 26751
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 26733
+#line 26753
     [DIFFICULTY_NORMAL][TRAINER_FABIAN] =
     {
-#line 26734
+#line 26754
         .trainerName = _("FABIAN"),
-#line 26735
+#line 26755
         .trainerClass = TRAINER_CLASS_GUITARIST,
-#line 26736
+#line 26756
         .trainerPic = TRAINER_PIC_GUITARIST,
-#line 26737
+#line 26757
         .gender = TRAINER_GENDER_MALE,
-#line 26738
+#line 26758
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26739
+#line 26759
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26740
+#line 26760
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66515,59 +66561,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26742
+#line 26762
             .species = SPECIES_GOREBYSS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26742
+#line 26762
             .heldItem = ITEM_LIGHT_CLAY,
-#line 26745
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26744
-            .ability = ABILITY_SWIFT_SWIM,
-#line 26743
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 26746
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26747
-                MOVE_HYDRO_PUMP,
-                MOVE_REFLECT,
-                MOVE_LIGHT_SCREEN,
-                MOVE_ICE_BEAM,
-            },
-            },
-            {
-#line 26752
-            .species = SPECIES_TOXTRICITY_LOW_KEY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26752
-            .heldItem = ITEM_AIR_BALLOON,
-#line 26755
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26754
-            .ability = ABILITY_PUNK_ROCK,
-#line 26753
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 26756
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26757
-                MOVE_OVERDRIVE,
-                MOVE_BOOMBURST,
-                MOVE_SLUDGE_WAVE,
-                MOVE_PSYCHIC_NOISE,
-            },
-            },
-            {
-#line 26762
-            .species = SPECIES_PRIMARINA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26762
-            .heldItem = ITEM_THROAT_SPRAY,
 #line 26765
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26764
@@ -66580,22 +66578,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26767
-                MOVE_SPARKLING_ARIA,
-                MOVE_ALLURING_VOICE,
+                MOVE_HYDRO_PUMP,
+                MOVE_REFLECT,
+                MOVE_LIGHT_SCREEN,
                 MOVE_ICE_BEAM,
-                MOVE_NATURE_POWER,
             },
             },
             {
 #line 26772
-            .species = SPECIES_PORYGON_Z,
+            .species = SPECIES_TOXTRICITY_LOW_KEY,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 26772
-            .heldItem = ITEM_WISE_GLASSES,
+            .heldItem = ITEM_AIR_BALLOON,
 #line 26775
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26774
-            .ability = ABILITY_SURGE_SURFER,
+            .ability = ABILITY_PUNK_ROCK,
 #line 26773
             .lvl = 59,
             .ball = POKEBALL_COUNT,
@@ -66604,6 +66602,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26777
+                MOVE_OVERDRIVE,
+                MOVE_BOOMBURST,
+                MOVE_SLUDGE_WAVE,
+                MOVE_PSYCHIC_NOISE,
+            },
+            },
+            {
+#line 26782
+            .species = SPECIES_PRIMARINA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26782
+            .heldItem = ITEM_THROAT_SPRAY,
+#line 26785
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26784
+            .ability = ABILITY_SWIFT_SWIM,
+#line 26783
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 26786
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26787
+                MOVE_SPARKLING_ARIA,
+                MOVE_ALLURING_VOICE,
+                MOVE_ICE_BEAM,
+                MOVE_NATURE_POWER,
+            },
+            },
+            {
+#line 26792
+            .species = SPECIES_PORYGON_Z,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26792
+            .heldItem = ITEM_WISE_GLASSES,
+#line 26795
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26794
+            .ability = ABILITY_SURGE_SURFER,
+#line 26793
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 26796
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26797
                 MOVE_RISING_VOLTAGE,
                 MOVE_BOOMBURST,
                 MOVE_ICE_BEAM,
@@ -66612,22 +66658,22 @@
             },
         },
     },
-#line 26782
+#line 26802
     [DIFFICULTY_NORMAL][TRAINER_DAYTON] =
     {
-#line 26783
+#line 26803
         .trainerName = _("Dayton"),
-#line 26784
+#line 26804
         .trainerClass = TRAINER_CLASS_KINDLER,
-#line 26785
+#line 26805
         .trainerPic = TRAINER_PIC_KINDLER,
-#line 26786
+#line 26806
         .gender = TRAINER_GENDER_MALE,
-#line 26787
+#line 26807
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_HIKER,
-#line 26788
+#line 26808
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26789
+#line 26809
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66635,59 +66681,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26791
+#line 26811
             .species = SPECIES_PINCURCHIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26791
+#line 26811
             .heldItem = ITEM_AIR_BALLOON,
-#line 26794
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26793
-            .ability = ABILITY_LIGHTNING_ROD,
-#line 26792
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 26795
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26796
-                MOVE_ZING_ZAP,
-                MOVE_LIQUIDATION,
-                MOVE_SPIKES,
-                MOVE_SUCKER_PUNCH,
-            },
-            },
-            {
-#line 26801
-            .species = SPECIES_RHYPERIOR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26801
-            .heldItem = ITEM_FOCUS_SASH,
-#line 26804
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26803
-            .ability = ABILITY_LIGHTNING_ROD,
-#line 26802
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 26805
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26806
-                MOVE_EARTHQUAKE,
-                MOVE_STONE_EDGE,
-                MOVE_MEGAHORN,
-                MOVE_THUNDERPUNCH,
-            },
-            },
-            {
-#line 26811
-            .species = SPECIES_RAICHU_ALOLA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26811
-            .heldItem = ITEM_ELECTRIC_GEM,
 #line 26814
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26813
@@ -66696,10 +66694,58 @@
             .lvl = 57,
             .ball = POKEBALL_COUNT,
 #line 26815
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26816
+                MOVE_ZING_ZAP,
+                MOVE_LIQUIDATION,
+                MOVE_SPIKES,
+                MOVE_SUCKER_PUNCH,
+            },
+            },
+            {
+#line 26821
+            .species = SPECIES_RHYPERIOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26821
+            .heldItem = ITEM_FOCUS_SASH,
+#line 26824
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26823
+            .ability = ABILITY_LIGHTNING_ROD,
+#line 26822
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 26825
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26826
+                MOVE_EARTHQUAKE,
+                MOVE_STONE_EDGE,
+                MOVE_MEGAHORN,
+                MOVE_THUNDERPUNCH,
+            },
+            },
+            {
+#line 26831
+            .species = SPECIES_RAICHU_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26831
+            .heldItem = ITEM_ELECTRIC_GEM,
+#line 26834
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26833
+            .ability = ABILITY_LIGHTNING_ROD,
+#line 26832
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 26835
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26836
                 MOVE_RISING_VOLTAGE,
                 MOVE_PSYCHIC,
                 MOVE_GRASS_KNOT,
@@ -66708,22 +66754,22 @@
             },
         },
     },
-#line 26821
+#line 26841
     [DIFFICULTY_NORMAL][TRAINER_RACHEL] =
     {
-#line 26822
+#line 26842
         .trainerName = _("Rachel"),
-#line 26823
+#line 26843
         .trainerClass = TRAINER_CLASS_PARASOL_LADY,
-#line 26824
+#line 26844
         .trainerPic = TRAINER_PIC_PARASOL_LADY,
-#line 26825
+#line 26845
         .gender = TRAINER_GENDER_FEMALE,
-#line 26826
+#line 26846
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 26827
+#line 26847
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26828
+#line 26848
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66731,23 +66777,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26830
+#line 26850
             .species = SPECIES_QWILFISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26830
+#line 26850
             .heldItem = ITEM_FOCUS_SASH,
-#line 26833
+#line 26853
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26832
+#line 26852
             .ability = ABILITY_SWIFT_SWIM,
-#line 26831
+#line 26851
             .lvl = 57,
             .ball = POKEBALL_COUNT,
-#line 26834
+#line 26854
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26835
+#line 26855
                 MOVE_AQUA_TAIL,
                 MOVE_POISON_JAB,
                 MOVE_SPIKES,
@@ -66755,63 +66801,15 @@
             },
             },
             {
-#line 26840
+#line 26860
             .species = SPECIES_ELECTRODE_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26840
+#line 26860
             .heldItem = ITEM_PETAYA_BERRY,
-#line 26843
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26842
-            .ability = ABILITY_AFTERMATH,
-#line 26841
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 26844
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26845
-                MOVE_RISING_VOLTAGE,
-                MOVE_ENERGY_BALL,
-                MOVE_WEATHER_BALL,
-                MOVE_CHARGE_BEAM,
-            },
-            },
-            {
-#line 26850
-            .species = SPECIES_VANILLUXE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26850
-            .heldItem = ITEM_ASSAULT_VEST,
-#line 26853
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26852
-            .ability = ABILITY_FILTER,
-#line 26851
-            .lvl = 57,
-            .ball = POKEBALL_COUNT,
-#line 26854
-            .nature = NATURE_NAIVE,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26855
-                MOVE_ICE_BEAM,
-                MOVE_FREEZE_DRY,
-                MOVE_WEATHER_BALL,
-                MOVE_EXPLOSION,
-            },
-            },
-            {
-#line 26860
-            .species = SPECIES_DRAMPA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26860
-            .heldItem = ITEM_ELECTRIC_SEED,
 #line 26863
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 26862
-            .ability = ABILITY_SURGE_SURFER,
+            .ability = ABILITY_AFTERMATH,
 #line 26861
             .lvl = 57,
             .ball = POKEBALL_COUNT,
@@ -66820,6 +66818,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 26865
+                MOVE_RISING_VOLTAGE,
+                MOVE_ENERGY_BALL,
+                MOVE_WEATHER_BALL,
+                MOVE_CHARGE_BEAM,
+            },
+            },
+            {
+#line 26870
+            .species = SPECIES_VANILLUXE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26870
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 26873
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26872
+            .ability = ABILITY_FILTER,
+#line 26871
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 26874
+            .nature = NATURE_NAIVE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26875
+                MOVE_ICE_BEAM,
+                MOVE_FREEZE_DRY,
+                MOVE_WEATHER_BALL,
+                MOVE_EXPLOSION,
+            },
+            },
+            {
+#line 26880
+            .species = SPECIES_DRAMPA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 26880
+            .heldItem = ITEM_ELECTRIC_SEED,
+#line 26883
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 26882
+            .ability = ABILITY_SURGE_SURFER,
+#line 26881
+            .lvl = 57,
+            .ball = POKEBALL_COUNT,
+#line 26884
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 26885
                 MOVE_DRAGON_PULSE,
                 MOVE_HURRICANE,
                 MOVE_WEATHER_BALL,
@@ -66828,22 +66874,22 @@
             },
         },
     },
-#line 26870
+#line 26890
     [DIFFICULTY_NORMAL][TRAINER_LEONEL] =
     {
-#line 26871
+#line 26891
         .trainerName = _("LEONEL"),
-#line 26872
+#line 26892
         .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 26873
+#line 26893
         .trainerPic = TRAINER_PIC_COOLTRAINER_M,
-#line 26874
+#line 26894
         .gender = TRAINER_GENDER_MALE,
-#line 26875
+#line 26895
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 26876
+#line 26896
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26877
+#line 26897
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66851,23 +66897,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26879
+#line 26899
             .species = SPECIES_AGGRON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26879
+#line 26899
             .heldItem = ITEM_COVERT_CLOAK,
-#line 26882
+#line 26902
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26881
+#line 26901
             .ability = ABILITY_STURDY,
-#line 26880
+#line 26900
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26883
+#line 26903
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26884
+#line 26904
                 MOVE_METAL_BURST,
                 MOVE_STEALTH_ROCK,
                 MOVE_IRON_TAIL,
@@ -66875,23 +66921,23 @@
             },
             },
             {
-#line 26889
+#line 26909
             .species = SPECIES_FURFROU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26889
+#line 26909
             .heldItem = ITEM_MISTY_SEED,
-#line 26892
+#line 26912
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26891
+#line 26911
             .ability = ABILITY_FUR_COAT,
-#line 26890
+#line 26910
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26893
+#line 26913
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26894
+#line 26914
                 MOVE_SWORDS_DANCE,
                 MOVE_PLAY_ROUGH,
                 MOVE_DOUBLE_EDGE,
@@ -66899,23 +66945,23 @@
             },
             },
             {
-#line 26899
+#line 26919
             .species = SPECIES_ESPEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26899
+#line 26919
             .heldItem = ITEM_LIFE_ORB,
-#line 26902
+#line 26922
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26901
+#line 26921
             .ability = ABILITY_MAGIC_GUARD,
-#line 26900
+#line 26920
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26903
+#line 26923
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26904
+#line 26924
                 MOVE_PSYSHOCK,
                 MOVE_POWER_GEM,
                 MOVE_ALLURING_VOICE,
@@ -66923,23 +66969,23 @@
             },
             },
             {
-#line 26909
+#line 26929
             .species = SPECIES_SLOWBRO_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26909
+#line 26929
             .heldItem = ITEM_QUICK_CLAW,
-#line 26912
+#line 26932
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26911
+#line 26931
             .ability = ABILITY_QUICK_DRAW,
-#line 26910
+#line 26930
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26913
+#line 26933
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26914
+#line 26934
                 MOVE_CURSE,
                 MOVE_SLACK_OFF,
                 MOVE_SHELL_SIDE_ARM,
@@ -66948,22 +66994,22 @@
             },
         },
     },
-#line 26919
+#line 26939
     [DIFFICULTY_NORMAL][TRAINER_CALLIE] =
     {
-#line 26920
+#line 26940
         .trainerName = _("CALLIE"),
-#line 26921
+#line 26941
         .trainerClass = TRAINER_CLASS_BATTLE_GIRL,
-#line 26922
+#line 26942
         .trainerPic = TRAINER_PIC_BATTLE_GIRL,
-#line 26923
+#line 26943
         .gender = TRAINER_GENDER_FEMALE,
-#line 26924
+#line 26944
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-#line 26925
+#line 26945
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26926
+#line 26946
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -66971,23 +67017,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26928
+#line 26948
             .species = SPECIES_DURANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26928
+#line 26948
             .heldItem = ITEM_COVERT_CLOAK,
-#line 26931
+#line 26951
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26930
+#line 26950
             .ability = ABILITY_STURDY,
-#line 26929
+#line 26949
             .lvl = 64,
             .ball = POKEBALL_COUNT,
-#line 26932
+#line 26952
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26933
+#line 26953
                 MOVE_X_SCISSOR,
                 MOVE_IRON_HEAD,
                 MOVE_ENTRAINMENT,
@@ -66995,23 +67041,23 @@
             },
             },
             {
-#line 26938
+#line 26958
             .species = SPECIES_FLAMIGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26938
+#line 26958
             .heldItem = ITEM_LEFTOVERS,
-#line 26941
+#line 26961
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26940
+#line 26960
             .ability = ABILITY_COSTAR,
-#line 26939
+#line 26959
             .lvl = 64,
             .ball = POKEBALL_COUNT,
-#line 26942
+#line 26962
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26943
+#line 26963
                 MOVE_BRAVE_BIRD,
                 MOVE_TRIPLE_KICK,
                 MOVE_THROAT_CHOP,
@@ -67020,22 +67066,22 @@
             },
         },
     },
-#line 26948
+#line 26968
     [DIFFICULTY_NORMAL][TRAINER_CALE] =
     {
-#line 26949
+#line 26969
         .trainerName = _("CALE"),
-#line 26950
+#line 26970
         .trainerClass = TRAINER_CLASS_BUG_MANIAC,
-#line 26951
+#line 26971
         .trainerPic = TRAINER_PIC_BUG_MANIAC,
-#line 26952
+#line 26972
         .gender = TRAINER_GENDER_MALE,
-#line 26953
+#line 26973
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 26954
+#line 26974
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26955
+#line 26975
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67043,23 +67089,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26957
+#line 26977
             .species = SPECIES_CHANDELURE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26957
+#line 26977
             .heldItem = ITEM_FOCUS_SASH,
-#line 26960
+#line 26980
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26959
+#line 26979
             .ability = ABILITY_SHADOW_TAG,
-#line 26958
+#line 26978
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26961
+#line 26981
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26962
+#line 26982
                 MOVE_SHADOW_BALL,
                 MOVE_FLAMETHROWER,
                 MOVE_ENERGY_BALL,
@@ -67067,23 +67113,23 @@
             },
             },
             {
-#line 26967
+#line 26987
             .species = SPECIES_GENGAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26967
+#line 26987
             .heldItem = ITEM_FOCUS_SASH,
-#line 26970
+#line 26990
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26969
+#line 26989
             .ability = ABILITY_SHADOW_TAG,
-#line 26968
+#line 26988
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 26971
+#line 26991
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 26972
+#line 26992
                 MOVE_SHADOW_BALL,
                 MOVE_MYSTICAL_FIRE,
                 MOVE_SLUDGE_BOMB,
@@ -67092,22 +67138,22 @@
             },
         },
     },
-#line 26977
+#line 26997
     [DIFFICULTY_NORMAL][TRAINER_MYLES] =
     {
-#line 26978
+#line 26998
         .trainerName = _("Myles"),
-#line 26979
+#line 26999
         .trainerClass = TRAINER_CLASS_PKMN_BREEDER,
-#line 26980
+#line 27000
         .trainerPic = TRAINER_PIC_POKEMON_BREEDER_M,
-#line 26981
+#line 27001
         .gender = TRAINER_GENDER_MALE,
-#line 26982
+#line 27002
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 26983
+#line 27003
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 26984
+#line 27004
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67115,63 +67161,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 26986
+#line 27006
             .species = SPECIES_GOLISOPOD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26986
+#line 27006
             .heldItem = ITEM_COVERT_CLOAK,
-#line 26989
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26988
-            .ability = ABILITY_EMERGENCY_EXIT,
-#line 26987
-            .lvl = 62,
-            .ball = POKEBALL_COUNT,
-#line 26990
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 26991
-                MOVE_FIRST_IMPRESSION,
-                MOVE_SPIKES,
-                MOVE_WAVE_CRASH,
-                MOVE_LEECH_LIFE,
-            },
-            },
-            {
-#line 26996
-            .species = SPECIES_DUSKNOIR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 26996
-            .heldItem = ITEM_ASSAULT_VEST,
-#line 26999
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 26998
-            .ability = ABILITY_SHADOW_TAG,
-#line 26997
-            .lvl = 62,
-            .ball = POKEBALL_COUNT,
-#line 27000
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27001
-                MOVE_SPIRIT_SHACKLE,
-                MOVE_DRAIN_PUNCH,
-                MOVE_EARTHQUAKE,
-                MOVE_PURSUIT,
-            },
-            },
-            {
-#line 27006
-            .species = SPECIES_RAICHU,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27006
-            .heldItem = ITEM_AIR_BALLOON,
 #line 27009
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27008
-            .ability = ABILITY_STATIC,
+            .ability = ABILITY_EMERGENCY_EXIT,
 #line 27007
             .lvl = 62,
             .ball = POKEBALL_COUNT,
@@ -67180,6 +67178,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27011
+                MOVE_FIRST_IMPRESSION,
+                MOVE_SPIKES,
+                MOVE_WAVE_CRASH,
+                MOVE_LEECH_LIFE,
+            },
+            },
+            {
+#line 27016
+            .species = SPECIES_DUSKNOIR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27016
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 27019
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27018
+            .ability = ABILITY_SHADOW_TAG,
+#line 27017
+            .lvl = 62,
+            .ball = POKEBALL_COUNT,
+#line 27020
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27021
+                MOVE_SPIRIT_SHACKLE,
+                MOVE_DRAIN_PUNCH,
+                MOVE_EARTHQUAKE,
+                MOVE_PURSUIT,
+            },
+            },
+            {
+#line 27026
+            .species = SPECIES_RAICHU,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27026
+            .heldItem = ITEM_AIR_BALLOON,
+#line 27029
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27028
+            .ability = ABILITY_STATIC,
+#line 27027
+            .lvl = 62,
+            .ball = POKEBALL_COUNT,
+#line 27030
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27031
                 MOVE_VOLT_TACKLE,
                 MOVE_ICE_PUNCH,
                 MOVE_PLAY_ROUGH,
@@ -67187,44 +67233,44 @@
             },
             },
             {
-#line 27016
+#line 27036
             .species = SPECIES_DITTO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27016
+#line 27036
             .heldItem = ITEM_QUICK_POWDER,
-#line 27019
+#line 27039
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27018
+#line 27038
             .ability = ABILITY_IMPOSTER,
-#line 27017
+#line 27037
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 27020
+#line 27040
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27021
+#line 27041
                 MOVE_TRANSFORM,
             },
             },
             {
-#line 27023
+#line 27043
             .species = SPECIES_HITMONTOP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27023
+#line 27043
             .heldItem = ITEM_LIFE_ORB,
-#line 27026
+#line 27046
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27025
+#line 27045
             .ability = ABILITY_TECHNICIAN,
-#line 27024
+#line 27044
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 27027
+#line 27047
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27028
+#line 27048
                 MOVE_TRIPLE_AXEL,
                 MOVE_TRIPLE_KICK,
                 MOVE_PURSUIT,
@@ -67232,23 +67278,23 @@
             },
             },
             {
-#line 27033
+#line 27053
             .species = SPECIES_WALREIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27033
+#line 27053
             .heldItem = ITEM_LEFTOVERS,
-#line 27036
+#line 27056
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27035
+#line 27055
             .ability = ABILITY_OBLIVIOUS,
-#line 27034
+#line 27054
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 27037
+#line 27057
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27038
+#line 27058
                 MOVE_TRIPLE_AXEL,
                 MOVE_CURSE,
                 MOVE_SLACK_OFF,
@@ -67257,22 +67303,22 @@
             },
         },
     },
-#line 27043
+#line 27063
     [DIFFICULTY_NORMAL][TRAINER_PAT] =
     {
-#line 27044
+#line 27064
         .trainerName = _("PAT"),
-#line 27045
+#line 27065
         .trainerClass = TRAINER_CLASS_PKMN_BREEDER,
-#line 27046
+#line 27066
         .trainerPic = TRAINER_PIC_POKEMON_BREEDER_F,
-#line 27047
+#line 27067
         .gender = TRAINER_GENDER_FEMALE,
-#line 27048
+#line 27068
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 27049
+#line 27069
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27050
+#line 27070
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67280,63 +67326,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27052
+#line 27072
             .species = SPECIES_VIVILLON_OCEAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27052
+#line 27072
             .heldItem = ITEM_FOCUS_SASH,
-#line 27055
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27054
-            .ability = ABILITY_FRIEND_GUARD,
-#line 27053
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 27056
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27057
-                MOVE_RAGE_POWDER,
-                MOVE_HURRICANE,
-                MOVE_BUG_BUZZ,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 27062
-            .species = SPECIES_SINISTCHA_MASTERPIECE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27062
-            .heldItem = ITEM_COLBUR_BERRY,
-#line 27065
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27064
-            .ability = ABILITY_HOSPITALITY,
-#line 27063
-            .lvl = 66,
-            .ball = POKEBALL_COUNT,
-#line 27066
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27067
-                MOVE_RAGE_POWDER,
-                MOVE_SHADOW_BALL,
-                MOVE_MATCHA_GOTCHA,
-                MOVE_SCALD,
-            },
-            },
-            {
-#line 27072
-            .species = SPECIES_SCOVILLAIN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27072
-            .heldItem = ITEM_SCOVILLAINITE,
 #line 27075
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27074
-            .ability = ABILITY_MOODY,
+            .ability = ABILITY_FRIEND_GUARD,
 #line 27073
             .lvl = 66,
             .ball = POKEBALL_COUNT,
@@ -67346,6 +67344,54 @@
             .moves = {
 #line 27077
                 MOVE_RAGE_POWDER,
+                MOVE_HURRICANE,
+                MOVE_BUG_BUZZ,
+                MOVE_TAILWIND,
+            },
+            },
+            {
+#line 27082
+            .species = SPECIES_SINISTCHA_MASTERPIECE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27082
+            .heldItem = ITEM_COLBUR_BERRY,
+#line 27085
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27084
+            .ability = ABILITY_HOSPITALITY,
+#line 27083
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 27086
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27087
+                MOVE_RAGE_POWDER,
+                MOVE_SHADOW_BALL,
+                MOVE_MATCHA_GOTCHA,
+                MOVE_SCALD,
+            },
+            },
+            {
+#line 27092
+            .species = SPECIES_SCOVILLAIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27092
+            .heldItem = ITEM_SCOVILLAINITE,
+#line 27095
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27094
+            .ability = ABILITY_MOODY,
+#line 27093
+            .lvl = 66,
+            .ball = POKEBALL_COUNT,
+#line 27096
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27097
+                MOVE_RAGE_POWDER,
                 MOVE_GIGA_DRAIN,
                 MOVE_FLAMETHROWER,
                 MOVE_EARTH_POWER,
@@ -67353,22 +67399,22 @@
             },
         },
     },
-#line 27082
+#line 27102
     [DIFFICULTY_NORMAL][TRAINER_CRISTIN_1] =
     {
-#line 27083
+#line 27103
         .trainerName = _("Cristin"),
-#line 27084
+#line 27104
         .trainerClass = TRAINER_CLASS_COOLTRAINER,
-#line 27085
+#line 27105
         .trainerPic = TRAINER_PIC_COOLTRAINER_F,
-#line 27086
+#line 27106
         .gender = TRAINER_GENDER_FEMALE,
-#line 27087
+#line 27107
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 27088
+#line 27108
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27089
+#line 27109
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67376,63 +67422,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27091
+#line 27111
             .species = SPECIES_SAWK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27091
+#line 27111
             .heldItem = ITEM_RED_CARD,
-#line 27094
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27093
-            .ability = ABILITY_STURDY,
-#line 27092
-            .lvl = 62,
-            .ball = POKEBALL_COUNT,
-#line 27095
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27096
-                MOVE_CLOSE_COMBAT,
-                MOVE_STEALTH_ROCK,
-                MOVE_STONE_EDGE,
-                MOVE_PURSUIT,
-            },
-            },
-            {
-#line 27101
-            .species = SPECIES_LEAVANNY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27101
-            .heldItem = ITEM_FOCUS_SASH,
-#line 27104
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27103
-            .ability = ABILITY_SWARM,
-#line 27102
-            .lvl = 62,
-            .ball = POKEBALL_COUNT,
-#line 27105
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27106
-                MOVE_LEAF_BLADE,
-                MOVE_X_SCISSOR,
-                MOVE_TRIPLE_AXEL,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 27111
-            .species = SPECIES_KINGLER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27111
-            .heldItem = ITEM_WHITE_HERB,
 #line 27114
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27113
-            .ability = ABILITY_HYPER_CUTTER,
+            .ability = ABILITY_STURDY,
 #line 27112
             .lvl = 62,
             .ball = POKEBALL_COUNT,
@@ -67441,22 +67439,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27116
-                MOVE_CRABHAMMER,
-                MOVE_ICE_HAMMER,
-                MOVE_SHELL_SMASH,
-                MOVE_EARTHQUAKE,
+                MOVE_CLOSE_COMBAT,
+                MOVE_STEALTH_ROCK,
+                MOVE_STONE_EDGE,
+                MOVE_PURSUIT,
             },
             },
             {
 #line 27121
-            .species = SPECIES_DUGTRIO,
+            .species = SPECIES_LEAVANNY,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27121
-            .heldItem = ITEM_CHOICE_BAND,
+            .heldItem = ITEM_FOCUS_SASH,
 #line 27124
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27123
-            .ability = ABILITY_ARENA_TRAP,
+            .ability = ABILITY_SWARM,
 #line 27122
             .lvl = 62,
             .ball = POKEBALL_COUNT,
@@ -67465,29 +67463,77 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27126
+                MOVE_LEAF_BLADE,
+                MOVE_X_SCISSOR,
+                MOVE_TRIPLE_AXEL,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 27131
+            .species = SPECIES_KINGLER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27131
+            .heldItem = ITEM_WHITE_HERB,
+#line 27134
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27133
+            .ability = ABILITY_HYPER_CUTTER,
+#line 27132
+            .lvl = 62,
+            .ball = POKEBALL_COUNT,
+#line 27135
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27136
+                MOVE_CRABHAMMER,
+                MOVE_ICE_HAMMER,
+                MOVE_SHELL_SMASH,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 27141
+            .species = SPECIES_DUGTRIO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27141
+            .heldItem = ITEM_CHOICE_BAND,
+#line 27144
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27143
+            .ability = ABILITY_ARENA_TRAP,
+#line 27142
+            .lvl = 62,
+            .ball = POKEBALL_COUNT,
+#line 27145
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27146
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_PURSUIT,
             },
             },
             {
-#line 27130
+#line 27150
             .species = SPECIES_ZEBSTRIKA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27130
+#line 27150
             .heldItem = ITEM_SITRUS_BERRY,
-#line 27133
+#line 27153
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27132
+#line 27152
             .ability = ABILITY_SAP_SIPPER,
-#line 27131
+#line 27151
             .lvl = 62,
             .ball = POKEBALL_COUNT,
-#line 27134
+#line 27154
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27135
+#line 27155
                 MOVE_VOLT_TACKLE,
                 MOVE_HIGH_HORSEPOWER,
                 MOVE_TRAILBLAZE,
@@ -67496,22 +67542,22 @@
             },
         },
     },
-#line 27140
+#line 27160
     [DIFFICULTY_NORMAL][TRAINER_MAY_RUSTBORO_TREECKO] =
     {
-#line 27141
+#line 27161
         .trainerName = _("MAY"),
-#line 27142
+#line 27162
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 27143
+#line 27163
         .trainerPic = TRAINER_PIC_MAY,
-#line 27144
+#line 27164
         .gender = TRAINER_GENDER_FEMALE,
-#line 27145
+#line 27165
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 27146
+#line 27166
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27147
+#line 27167
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67519,63 +67565,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27149
+#line 27169
             .species = SPECIES_SABLEYE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27149
+#line 27169
             .heldItem = ITEM_ROSELI_BERRY,
-#line 27152
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27151
-            .ability = ABILITY_PRANKSTER,
-#line 27150
-            .lvl = 24,
-            .ball = POKEBALL_COUNT,
-#line 27153
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27154
-                MOVE_SHADOW_CLAW,
-                MOVE_BRICK_BREAK,
-                MOVE_RECOVER,
-                MOVE_WILL_O_WISP,
-            },
-            },
-            {
-#line 27159
-            .species = SPECIES_BEAUTIFLY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27159
-            .heldItem = ITEM_FOCUS_SASH,
-#line 27162
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27161
-            .ability = ABILITY_SWARM,
-#line 27160
-            .lvl = 24,
-            .ball = POKEBALL_COUNT,
-#line 27163
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27164
-                MOVE_QUIVER_DANCE,
-                MOVE_AIR_CUTTER,
-                MOVE_SILVER_WIND,
-                MOVE_GIGA_DRAIN,
-            },
-            },
-            {
-#line 27169
-            .species = SPECIES_QUAGSIRE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27169
-            .heldItem = ITEM_RINDO_BERRY,
 #line 27172
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27171
-            .ability = ABILITY_WATER_ABSORB,
+            .ability = ABILITY_PRANKSTER,
 #line 27170
             .lvl = 24,
             .ball = POKEBALL_COUNT,
@@ -67584,6 +67582,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27174
+                MOVE_SHADOW_CLAW,
+                MOVE_BRICK_BREAK,
+                MOVE_RECOVER,
+                MOVE_WILL_O_WISP,
+            },
+            },
+            {
+#line 27179
+            .species = SPECIES_BEAUTIFLY,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27179
+            .heldItem = ITEM_FOCUS_SASH,
+#line 27182
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27181
+            .ability = ABILITY_SWARM,
+#line 27180
+            .lvl = 24,
+            .ball = POKEBALL_COUNT,
+#line 27183
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27184
+                MOVE_QUIVER_DANCE,
+                MOVE_AIR_CUTTER,
+                MOVE_SILVER_WIND,
+                MOVE_GIGA_DRAIN,
+            },
+            },
+            {
+#line 27189
+            .species = SPECIES_QUAGSIRE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27189
+            .heldItem = ITEM_RINDO_BERRY,
+#line 27192
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27191
+            .ability = ABILITY_WATER_ABSORB,
+#line 27190
+            .lvl = 24,
+            .ball = POKEBALL_COUNT,
+#line 27193
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27194
                 MOVE_ROCK_SLIDE,
                 MOVE_STOMPING_TANTRUM,
                 MOVE_ICE_PUNCH,
@@ -67591,23 +67637,23 @@
             },
             },
             {
-#line 27179
+#line 27199
             .species = SPECIES_MAWILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27179
+#line 27199
             .heldItem = ITEM_LIFE_ORB,
-#line 27182
+#line 27202
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27181
+#line 27201
             .ability = ABILITY_SHEER_FORCE,
-#line 27180
+#line 27200
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 27183
+#line 27203
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27184
+#line 27204
                 MOVE_ICE_FANG,
                 MOVE_ROCK_TOMB,
                 MOVE_COVET,
@@ -67615,23 +67661,23 @@
             },
             },
             {
-#line 27189
+#line 27209
             .species = SPECIES_CHERRIM_OVERCAST,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27189
+#line 27209
             .heldItem = ITEM_BIG_ROOT,
-#line 27192
+#line 27212
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 30, 30, 31),
-#line 27191
+#line 27211
             .ability = ABILITY_FLOWER_GIFT,
-#line 27190
+#line 27210
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 27193
+#line 27213
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27194
+#line 27214
                 MOVE_GIGA_DRAIN,
                 MOVE_DAZZLING_GLEAM,
                 MOVE_POLLEN_PUFF,
@@ -67639,23 +67685,23 @@
             },
             },
             {
-#line 27199
+#line 27219
             .species = SPECIES_COMBUSKEN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27199
+#line 27219
             .heldItem = ITEM_SITRUS_BERRY,
-#line 27202
+#line 27222
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27201
+#line 27221
             .ability = ABILITY_SPEED_BOOST,
-#line 27200
+#line 27220
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 27203
+#line 27223
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27204
+#line 27224
                 MOVE_THUNDERPUNCH,
                 MOVE_FIRE_PUNCH,
                 MOVE_SWORDS_DANCE,
@@ -67664,22 +67710,22 @@
             },
         },
     },
-#line 27209
+#line 27229
     [DIFFICULTY_NORMAL][TRAINER_MAY_RUSTBORO_TORCHIC] =
     {
-#line 27210
+#line 27230
         .trainerName = _("MAY"),
-#line 27211
+#line 27231
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 27212
+#line 27232
         .trainerPic = TRAINER_PIC_MAY,
-#line 27213
+#line 27233
         .gender = TRAINER_GENDER_FEMALE,
-#line 27214
+#line 27234
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 27215
+#line 27235
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27216
+#line 27236
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67687,23 +67733,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27218
+#line 27238
             .species = SPECIES_SABLEYE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27218
+#line 27238
             .heldItem = ITEM_ROSELI_BERRY,
-#line 27221
+#line 27241
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27220
+#line 27240
             .ability = ABILITY_PRANKSTER,
-#line 27219
+#line 27239
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 27222
+#line 27242
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27223
+#line 27243
                 MOVE_SHADOW_CLAW,
                 MOVE_BRICK_BREAK,
                 MOVE_RECOVER,
@@ -67711,23 +67757,23 @@
             },
             },
             {
-#line 27228
+#line 27248
             .species = SPECIES_BEAUTIFLY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27228
+#line 27248
             .heldItem = ITEM_FOCUS_SASH,
-#line 27231
+#line 27251
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27230
+#line 27250
             .ability = ABILITY_SWARM,
-#line 27229
+#line 27249
             .lvl = 24,
             .ball = POKEBALL_COUNT,
-#line 27232
+#line 27252
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27233
+#line 27253
                 MOVE_QUIVER_DANCE,
                 MOVE_AIR_CUTTER,
                 MOVE_SILVER_WIND,
@@ -67735,63 +67781,15 @@
             },
             },
             {
-#line 27238
+#line 27258
             .species = SPECIES_MAGCARGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27238
+#line 27258
             .heldItem = ITEM_WEAKNESS_POLICY,
-#line 27241
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27240
-            .ability = ABILITY_STURDY,
-#line 27239
-            .lvl = 24,
-            .ball = POKEBALL_COUNT,
-#line 27242
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27243
-                MOVE_ANCIENTPOWER,
-                MOVE_BURNING_JEALOUSY,
-                MOVE_SCORCHING_SANDS,
-                MOVE_SHELL_SMASH,
-            },
-            },
-            {
-#line 27248
-            .species = SPECIES_MAWILE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27248
-            .heldItem = ITEM_LIFE_ORB,
-#line 27251
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27250
-            .ability = ABILITY_SHEER_FORCE,
-#line 27249
-            .lvl = 24,
-            .ball = POKEBALL_COUNT,
-#line 27252
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27253
-                MOVE_ICE_FANG,
-                MOVE_ROCK_TOMB,
-                MOVE_COVET,
-                MOVE_METAL_CLAW,
-            },
-            },
-            {
-#line 27258
-            .species = SPECIES_CHERRIM_OVERCAST,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27258
-            .heldItem = ITEM_BIG_ROOT,
 #line 27261
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 30, 30, 31),
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27260
-            .ability = ABILITY_FLOWER_GIFT,
+            .ability = ABILITY_STURDY,
 #line 27259
             .lvl = 24,
             .ball = POKEBALL_COUNT,
@@ -67800,22 +67798,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27263
-                MOVE_GIGA_DRAIN,
-                MOVE_DAZZLING_GLEAM,
-                MOVE_POLLEN_PUFF,
-                MOVE_HIDDEN_POWER,
+                MOVE_ANCIENTPOWER,
+                MOVE_BURNING_JEALOUSY,
+                MOVE_SCORCHING_SANDS,
+                MOVE_SHELL_SMASH,
             },
             },
             {
 #line 27268
-            .species = SPECIES_MARSHTOMP,
+            .species = SPECIES_MAWILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27268
-            .heldItem = ITEM_RINDO_BERRY,
+            .heldItem = ITEM_LIFE_ORB,
 #line 27271
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27270
-            .ability = ABILITY_TORRENT,
+            .ability = ABILITY_SHEER_FORCE,
 #line 27269
             .lvl = 24,
             .ball = POKEBALL_COUNT,
@@ -67824,6 +67822,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27273
+                MOVE_ICE_FANG,
+                MOVE_ROCK_TOMB,
+                MOVE_COVET,
+                MOVE_METAL_CLAW,
+            },
+            },
+            {
+#line 27278
+            .species = SPECIES_CHERRIM_OVERCAST,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27278
+            .heldItem = ITEM_BIG_ROOT,
+#line 27281
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 30, 30, 31),
+#line 27280
+            .ability = ABILITY_FLOWER_GIFT,
+#line 27279
+            .lvl = 24,
+            .ball = POKEBALL_COUNT,
+#line 27282
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27283
+                MOVE_GIGA_DRAIN,
+                MOVE_DAZZLING_GLEAM,
+                MOVE_POLLEN_PUFF,
+                MOVE_HIDDEN_POWER,
+            },
+            },
+            {
+#line 27288
+            .species = SPECIES_MARSHTOMP,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27288
+            .heldItem = ITEM_RINDO_BERRY,
+#line 27291
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27290
+            .ability = ABILITY_TORRENT,
+#line 27289
+            .lvl = 24,
+            .ball = POKEBALL_COUNT,
+#line 27292
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27293
                 MOVE_ICE_PUNCH,
                 MOVE_ROCK_SLIDE,
                 MOVE_BULLDOZE,
@@ -67832,22 +67878,22 @@
             },
         },
     },
-#line 27278
+#line 27298
     [DIFFICULTY_NORMAL][TRAINER_GIOVANNI_1] =
     {
-#line 27279
+#line 27299
         .trainerName = _("Giovanni"),
-#line 27280
+#line 27300
         .trainerClass = TRAINER_CLASS_ROCKET_LEADER,
-#line 27281
+#line 27301
         .trainerPic = TRAINER_PIC_GIOVANNI,
-#line 27282
+#line 27302
         .gender = TRAINER_GENDER_MALE,
-#line 27283
+#line 27303
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27284
+#line 27304
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27285
+#line 27305
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -67855,23 +67901,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27287
+#line 27307
             .species = SPECIES_MEWTWO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27287
+#line 27307
             .heldItem = ITEM_EXPERT_BELT,
-#line 27290
+#line 27310
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27289
+#line 27309
             .ability = ABILITY_PRESSURE,
-#line 27288
+#line 27308
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 27291
+#line 27311
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27292
+#line 27312
                 MOVE_PSYSTRIKE,
                 MOVE_AURA_SPHERE,
                 MOVE_ICE_BEAM,
@@ -67879,23 +67925,23 @@
             },
             },
             {
-#line 27297
+#line 27317
             .species = SPECIES_NIDOKING,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27297
+#line 27317
             .heldItem = ITEM_LIFE_ORB,
-#line 27300
+#line 27320
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27299
+#line 27319
             .ability = ABILITY_SHEER_FORCE,
-#line 27298
+#line 27318
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 27301
+#line 27321
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27302
+#line 27322
                 MOVE_EARTH_POWER,
                 MOVE_ICE_BEAM,
                 MOVE_SLUDGE_WAVE,
@@ -67903,63 +67949,15 @@
             },
             },
             {
-#line 27307
+#line 27327
             .species = SPECIES_RHYPERIOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27307
+#line 27327
             .heldItem = ITEM_ASSAULT_VEST,
-#line 27310
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27309
-            .ability = ABILITY_SOLID_ROCK,
-#line 27308
-            .lvl = 50,
-            .ball = POKEBALL_COUNT,
-#line 27311
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27312
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_MEGAHORN,
-                MOVE_THUNDERPUNCH,
-            },
-            },
-            {
-#line 27317
-            .species = SPECIES_HONCHKROW,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27317
-            .heldItem = ITEM_SCOPE_LENS,
-#line 27320
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27319
-            .ability = ABILITY_SUPER_LUCK,
-#line 27318
-            .lvl = 50,
-            .ball = POKEBALL_COUNT,
-#line 27321
-            .nature = NATURE_NAIVE,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27322
-                MOVE_NIGHT_SLASH,
-                MOVE_DRILL_PECK,
-                MOVE_HEAT_WAVE,
-                MOVE_ESPER_WING,
-            },
-            },
-            {
-#line 27327
-            .species = SPECIES_PERRSERKER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27327
-            .heldItem = ITEM_FOCUS_SASH,
 #line 27330
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27329
-            .ability = ABILITY_TOUGH_CLAWS,
+            .ability = ABILITY_SOLID_ROCK,
 #line 27328
             .lvl = 50,
             .ball = POKEBALL_COUNT,
@@ -67968,6 +67966,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27332
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_MEGAHORN,
+                MOVE_THUNDERPUNCH,
+            },
+            },
+            {
+#line 27337
+            .species = SPECIES_HONCHKROW,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27337
+            .heldItem = ITEM_SCOPE_LENS,
+#line 27340
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27339
+            .ability = ABILITY_SUPER_LUCK,
+#line 27338
+            .lvl = 50,
+            .ball = POKEBALL_COUNT,
+#line 27341
+            .nature = NATURE_NAIVE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27342
+                MOVE_NIGHT_SLASH,
+                MOVE_DRILL_PECK,
+                MOVE_HEAT_WAVE,
+                MOVE_ESPER_WING,
+            },
+            },
+            {
+#line 27347
+            .species = SPECIES_PERRSERKER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27347
+            .heldItem = ITEM_FOCUS_SASH,
+#line 27350
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27349
+            .ability = ABILITY_TOUGH_CLAWS,
+#line 27348
+            .lvl = 50,
+            .ball = POKEBALL_COUNT,
+#line 27351
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27352
                 MOVE_IRON_TAIL,
                 MOVE_TRAILBLAZE,
                 MOVE_PLAY_ROUGH,
@@ -67975,23 +68021,23 @@
             },
             },
             {
-#line 27337
+#line 27357
             .species = SPECIES_KANGASKHAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27337
+#line 27357
             .heldItem = ITEM_KANGASKHANITE,
-#line 27340
+#line 27360
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27339
+#line 27359
             .ability = ABILITY_INNER_FOCUS,
-#line 27338
+#line 27358
             .lvl = 50,
             .ball = POKEBALL_COUNT,
-#line 27341
+#line 27361
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27342
+#line 27362
                 MOVE_POWER_UP_PUNCH,
                 MOVE_CRUSH_CLAW,
                 MOVE_EARTHQUAKE,
@@ -68000,22 +68046,22 @@
             },
         },
     },
-#line 27347
+#line 27367
     [DIFFICULTY_NORMAL][TRAINER_GIOVANNI_2] =
     {
-#line 27348
+#line 27368
         .trainerName = _("Giovanni"),
-#line 27349
+#line 27369
         .trainerClass = TRAINER_CLASS_ROCKET_LEADER,
-#line 27350
+#line 27370
         .trainerPic = TRAINER_PIC_GIOVANNI,
-#line 27351
+#line 27371
         .gender = TRAINER_GENDER_MALE,
-#line 27352
+#line 27372
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27353
+#line 27373
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27354
+#line 27374
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68023,23 +68069,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27356
+#line 27376
             .species = SPECIES_MIRAIDON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27356
+#line 27376
             .heldItem = ITEM_WHITE_HERB,
-#line 27359
+#line 27379
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27358
+#line 27378
             .ability = ABILITY_HADRON_ENGINE,
-#line 27357
+#line 27377
             .lvl = 90,
             .ball = POKEBALL_COUNT,
-#line 27360
+#line 27380
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27361
+#line 27381
                 MOVE_ELECTRO_DRIFT,
                 MOVE_DRACO_METEOR,
                 MOVE_OVERHEAT,
@@ -68047,59 +68093,11 @@
             },
             },
             {
-#line 27366
+#line 27386
             .species = SPECIES_IRON_TREADS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27366
+#line 27386
             .heldItem = ITEM_WIDE_LENS,
-#line 27369
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27368
-            .ability = ABILITY_QUARK_DRIVE,
-#line 27367
-            .lvl = 90,
-            .ball = POKEBALL_COUNT,
-#line 27370
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27371
-                MOVE_MEGAHORN,
-                MOVE_EARTHQUAKE,
-                MOVE_IRON_TAIL,
-                MOVE_SUPERCELL_SLAM,
-            },
-            },
-            {
-#line 27376
-            .species = SPECIES_IRON_BOULDER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27376
-            .heldItem = ITEM_LIFE_ORB,
-#line 27379
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27378
-            .ability = ABILITY_QUARK_DRIVE,
-#line 27377
-            .lvl = 90,
-            .ball = POKEBALL_COUNT,
-#line 27380
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27381
-                MOVE_MIGHTY_CLEAVE,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_EARTHQUAKE,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 27386
-            .species = SPECIES_IRON_VALIANT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27386
-            .heldItem = ITEM_FOCUS_SASH,
 #line 27389
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27388
@@ -68112,6 +68110,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27391
+                MOVE_MEGAHORN,
+                MOVE_EARTHQUAKE,
+                MOVE_IRON_TAIL,
+                MOVE_SUPERCELL_SLAM,
+            },
+            },
+            {
+#line 27396
+            .species = SPECIES_IRON_BOULDER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27396
+            .heldItem = ITEM_LIFE_ORB,
+#line 27399
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27398
+            .ability = ABILITY_QUARK_DRIVE,
+#line 27397
+            .lvl = 90,
+            .ball = POKEBALL_COUNT,
+#line 27400
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27401
+                MOVE_MIGHTY_CLEAVE,
+                MOVE_ZEN_HEADBUTT,
+                MOVE_EARTHQUAKE,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 27406
+            .species = SPECIES_IRON_VALIANT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27406
+            .heldItem = ITEM_FOCUS_SASH,
+#line 27409
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27408
+            .ability = ABILITY_QUARK_DRIVE,
+#line 27407
+            .lvl = 90,
+            .ball = POKEBALL_COUNT,
+#line 27410
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27411
                 MOVE_SPIRIT_BREAK,
                 MOVE_CLOSE_COMBAT,
                 MOVE_THUNDERPUNCH,
@@ -68119,23 +68165,23 @@
             },
             },
             {
-#line 27396
+#line 27416
             .species = SPECIES_ETERNATUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27396
+#line 27416
             .heldItem = ITEM_ASSAULT_VEST,
-#line 27399
+#line 27419
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27398
+#line 27418
             .ability = ABILITY_PRESSURE,
-#line 27397
+#line 27417
             .lvl = 90,
             .ball = POKEBALL_COUNT,
-#line 27400
+#line 27420
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27401
+#line 27421
                 MOVE_DYNAMAX_CANNON,
                 MOVE_SLUDGE_WAVE,
                 MOVE_TERRAIN_PULSE,
@@ -68143,23 +68189,23 @@
             },
             },
             {
-#line 27406
+#line 27426
             .species = SPECIES_MEWTWO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27406
+#line 27426
             .heldItem = ITEM_MEWTWONITE_Y,
-#line 27409
+#line 27429
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27408
+#line 27428
             .ability = ABILITY_PRESSURE,
-#line 27407
+#line 27427
             .lvl = 90,
             .ball = POKEBALL_COUNT,
-#line 27410
+#line 27430
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27411
+#line 27431
                 MOVE_PSYSTRIKE,
                 MOVE_AURA_SPHERE,
                 MOVE_NASTY_PLOT,
@@ -68168,22 +68214,22 @@
             },
         },
     },
-#line 27416
+#line 27436
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_1] =
     {
-#line 27417
+#line 27437
         .trainerName = _("Grunt"),
-#line 27418
+#line 27438
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27419
+#line 27439
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 27420
+#line 27440
         .gender = TRAINER_GENDER_MALE,
-#line 27421
+#line 27441
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27422
+#line 27442
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27423
+#line 27443
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68191,23 +68237,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27425
+#line 27445
             .species = SPECIES_GLIMMORA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27425
+#line 27445
             .heldItem = ITEM_AIR_BALLOON,
-#line 27428
+#line 27448
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27427
+#line 27447
             .ability = ABILITY_TOXIC_DEBRIS,
-#line 27426
+#line 27446
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27429
+#line 27449
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27430
+#line 27450
                 MOVE_POWER_GEM,
                 MOVE_EARTH_POWER,
                 MOVE_STEALTH_ROCK,
@@ -68215,63 +68261,15 @@
             },
             },
             {
-#line 27435
+#line 27455
             .species = SPECIES_BUTTERFREE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27435
+#line 27455
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 27438
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27437
-            .ability = ABILITY_COMPOUND_EYES,
-#line 27436
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27439
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27440
-                MOVE_SLEEP_POWDER,
-                MOVE_BUG_BUZZ,
-                MOVE_HURRICANE,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 27445
-            .species = SPECIES_PANGORO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27445
-            .heldItem = ITEM_ASSAULT_VEST,
-#line 27448
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27447
-            .ability = ABILITY_IRON_FIST,
-#line 27446
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27449
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27450
-                MOVE_POWER_UP_PUNCH,
-                MOVE_DRAIN_PUNCH,
-                MOVE_WICKED_BLOW,
-                MOVE_ICE_PUNCH,
-            },
-            },
-            {
-#line 27455
-            .species = SPECIES_POLTEAGEIST,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27455
-            .heldItem = ITEM_FOCUS_SASH,
 #line 27458
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27457
-            .ability = ABILITY_WEAK_ARMOR,
+            .ability = ABILITY_COMPOUND_EYES,
 #line 27456
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -68280,22 +68278,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27460
-                MOVE_SHADOW_BALL,
-                MOVE_STORED_POWER,
-                MOVE_SHELL_SMASH,
-                MOVE_SCALD,
+                MOVE_SLEEP_POWDER,
+                MOVE_BUG_BUZZ,
+                MOVE_HURRICANE,
+                MOVE_TAILWIND,
             },
             },
             {
 #line 27465
-            .species = SPECIES_GARBODOR,
+            .species = SPECIES_PANGORO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27465
-            .heldItem = ITEM_LIECHI_BERRY,
+            .heldItem = ITEM_ASSAULT_VEST,
 #line 27468
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27467
-            .ability = ABILITY_WEAK_ARMOR,
+            .ability = ABILITY_IRON_FIST,
 #line 27466
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -68304,6 +68302,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27470
+                MOVE_POWER_UP_PUNCH,
+                MOVE_DRAIN_PUNCH,
+                MOVE_WICKED_BLOW,
+                MOVE_ICE_PUNCH,
+            },
+            },
+            {
+#line 27475
+            .species = SPECIES_POLTEAGEIST,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27475
+            .heldItem = ITEM_FOCUS_SASH,
+#line 27478
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27477
+            .ability = ABILITY_WEAK_ARMOR,
+#line 27476
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27479
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27480
+                MOVE_SHADOW_BALL,
+                MOVE_STORED_POWER,
+                MOVE_SHELL_SMASH,
+                MOVE_SCALD,
+            },
+            },
+            {
+#line 27485
+            .species = SPECIES_GARBODOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27485
+            .heldItem = ITEM_LIECHI_BERRY,
+#line 27488
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27487
+            .ability = ABILITY_WEAK_ARMOR,
+#line 27486
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27489
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27490
                 MOVE_GUNK_SHOT,
                 MOVE_EXPLOSION,
                 MOVE_SEED_BOMB,
@@ -68312,22 +68358,22 @@
             },
         },
     },
-#line 27475
+#line 27495
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_2] =
     {
-#line 27476
+#line 27496
         .trainerName = _("Grunt"),
-#line 27477
+#line 27497
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27478
+#line 27498
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 27479
+#line 27499
         .gender = TRAINER_GENDER_FEMALE,
-#line 27480
+#line 27500
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27481
+#line 27501
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27482
+#line 27502
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68335,23 +68381,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27484
+#line 27504
             .species = SPECIES_OMASTAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27484
+#line 27504
             .heldItem = ITEM_FOCUS_BAND,
-#line 27487
+#line 27507
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27486
+#line 27506
             .ability = ABILITY_WEAK_ARMOR,
-#line 27485
+#line 27505
             .lvl = 47,
             .ball = POKEBALL_COUNT,
-#line 27488
+#line 27508
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27489
+#line 27509
                 MOVE_STEALTH_ROCK,
                 MOVE_SPIKES,
                 MOVE_ICE_BEAM,
@@ -68359,63 +68405,15 @@
             },
             },
             {
-#line 27494
+#line 27514
             .species = SPECIES_MANDIBUZZ,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27494
+#line 27514
             .heldItem = ITEM_LEFTOVERS,
-#line 27497
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27496
-            .ability = ABILITY_BIG_PECKS,
-#line 27495
-            .lvl = 47,
-            .ball = POKEBALL_COUNT,
-#line 27498
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27499
-                MOVE_ROOST,
-                MOVE_FOUL_PLAY,
-                MOVE_TOXIC,
-                MOVE_SWAGGER,
-            },
-            },
-            {
-#line 27504
-            .species = SPECIES_BOUFFALANT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27504
-            .heldItem = ITEM_SITRUS_BERRY,
-#line 27507
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27506
-            .ability = ABILITY_RECKLESS,
-#line 27505
-            .lvl = 47,
-            .ball = POKEBALL_COUNT,
-#line 27508
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27509
-                MOVE_HEAD_CHARGE,
-                MOVE_HIGH_HORSEPOWER,
-                MOVE_MEGAHORN,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 27514
-            .species = SPECIES_KLINKLANG,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27514
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 27517
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27516
-            .ability = ABILITY_FILTER,
+            .ability = ABILITY_BIG_PECKS,
 #line 27515
             .lvl = 47,
             .ball = POKEBALL_COUNT,
@@ -68424,6 +68422,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27519
+                MOVE_ROOST,
+                MOVE_FOUL_PLAY,
+                MOVE_TOXIC,
+                MOVE_SWAGGER,
+            },
+            },
+            {
+#line 27524
+            .species = SPECIES_BOUFFALANT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27524
+            .heldItem = ITEM_SITRUS_BERRY,
+#line 27527
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27526
+            .ability = ABILITY_RECKLESS,
+#line 27525
+            .lvl = 47,
+            .ball = POKEBALL_COUNT,
+#line 27528
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27529
+                MOVE_HEAD_CHARGE,
+                MOVE_HIGH_HORSEPOWER,
+                MOVE_MEGAHORN,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 27534
+            .species = SPECIES_KLINKLANG,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27534
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 27537
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27536
+            .ability = ABILITY_FILTER,
+#line 27535
+            .lvl = 47,
+            .ball = POKEBALL_COUNT,
+#line 27538
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27539
                 MOVE_SUBSTITUTE,
                 MOVE_SHIFT_GEAR,
                 MOVE_GEAR_GRIND,
@@ -68432,22 +68478,22 @@
             },
         },
     },
-#line 27524
+#line 27544
     [DIFFICULTY_NORMAL][TRAINER_CYRUS] =
     {
-#line 27525
+#line 27545
         .trainerName = _("Cyrus"),
-#line 27526
+#line 27546
         .trainerClass = TRAINER_CLASS_TEAM_GALACTIC,
-#line 27527
+#line 27547
         .trainerPic = TRAINER_PIC_CYRUS,
-#line 27528
+#line 27548
         .gender = TRAINER_GENDER_MALE,
-#line 27529
+#line 27549
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 27530
+#line 27550
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27531
+#line 27551
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68455,63 +68501,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27533
+#line 27553
             .species = SPECIES_WEAVILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27533
+#line 27553
             .heldItem = ITEM_FOCUS_SASH,
-#line 27536
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27535
-            .ability = ABILITY_INNER_FOCUS,
-#line 27534
-            .lvl = 94,
-            .ball = POKEBALL_COUNT,
-#line 27537
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27538
-                MOVE_TRIPLE_AXEL,
-                MOVE_THROAT_CHOP,
-                MOVE_POISON_JAB,
-                MOVE_REVERSAL,
-            },
-            },
-            {
-#line 27543
-            .species = SPECIES_DARKRAI,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27543
-            .heldItem = ITEM_LIFE_ORB,
-#line 27546
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27545
-            .ability = ABILITY_BAD_DREAMS,
-#line 27544
-            .lvl = 94,
-            .ball = POKEBALL_COUNT,
-#line 27547
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27548
-                MOVE_DARK_PULSE,
-                MOVE_PSYCHIC,
-                MOVE_NASTY_PLOT,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-            {
-#line 27553
-            .species = SPECIES_REGIGIGAS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27553
-            .heldItem = ITEM_FLAME_ORB,
 #line 27556
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27555
-            .ability = ABILITY_GUTS,
+            .ability = ABILITY_INNER_FOCUS,
 #line 27554
             .lvl = 94,
             .ball = POKEBALL_COUNT,
@@ -68520,22 +68518,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27558
-                MOVE_FACADE,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_ICE_PUNCH,
-                MOVE_DRAIN_PUNCH,
+                MOVE_TRIPLE_AXEL,
+                MOVE_THROAT_CHOP,
+                MOVE_POISON_JAB,
+                MOVE_REVERSAL,
             },
             },
             {
 #line 27563
-            .species = SPECIES_DIALGA,
+            .species = SPECIES_DARKRAI,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27563
-            .heldItem = ITEM_ADAMANT_ORB,
+            .heldItem = ITEM_LIFE_ORB,
 #line 27566
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27565
-            .ability = ABILITY_PRESSURE,
+            .ability = ABILITY_BAD_DREAMS,
 #line 27564
             .lvl = 94,
             .ball = POKEBALL_COUNT,
@@ -68544,42 +68542,42 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27568
-                MOVE_ROAR_OF_TIME,
-                MOVE_FLASH_CANNON,
-                MOVE_ICE_BEAM,
-                MOVE_EARTH_POWER,
+                MOVE_DARK_PULSE,
+                MOVE_PSYCHIC,
+                MOVE_NASTY_PLOT,
+                MOVE_FOCUS_BLAST,
             },
             },
             {
 #line 27573
-            .species = SPECIES_PALKIA,
+            .species = SPECIES_REGIGIGAS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27573
-            .heldItem = ITEM_LUSTROUS_ORB,
+            .heldItem = ITEM_FLAME_ORB,
 #line 27576
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27575
-            .ability = ABILITY_PRESSURE,
+            .ability = ABILITY_GUTS,
 #line 27574
             .lvl = 94,
             .ball = POKEBALL_COUNT,
 #line 27577
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27578
-                MOVE_SPACIAL_REND,
-                MOVE_HYDRO_PUMP,
-                MOVE_AURA_SPHERE,
-                MOVE_THUNDERBOLT,
+                MOVE_FACADE,
+                MOVE_ZEN_HEADBUTT,
+                MOVE_ICE_PUNCH,
+                MOVE_DRAIN_PUNCH,
             },
             },
             {
 #line 27583
-            .species = SPECIES_GIRATINA_ALTERED,
+            .species = SPECIES_DIALGA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27583
-            .heldItem = ITEM_GRISEOUS_ORB,
+            .heldItem = ITEM_ADAMANT_ORB,
 #line 27586
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27585
@@ -68588,10 +68586,58 @@
             .lvl = 94,
             .ball = POKEBALL_COUNT,
 #line 27587
-            .nature = NATURE_ADAMANT,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27588
+                MOVE_ROAR_OF_TIME,
+                MOVE_FLASH_CANNON,
+                MOVE_ICE_BEAM,
+                MOVE_EARTH_POWER,
+            },
+            },
+            {
+#line 27593
+            .species = SPECIES_PALKIA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27593
+            .heldItem = ITEM_LUSTROUS_ORB,
+#line 27596
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27595
+            .ability = ABILITY_PRESSURE,
+#line 27594
+            .lvl = 94,
+            .ball = POKEBALL_COUNT,
+#line 27597
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27598
+                MOVE_SPACIAL_REND,
+                MOVE_HYDRO_PUMP,
+                MOVE_AURA_SPHERE,
+                MOVE_THUNDERBOLT,
+            },
+            },
+            {
+#line 27603
+            .species = SPECIES_GIRATINA_ALTERED,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27603
+            .heldItem = ITEM_GRISEOUS_ORB,
+#line 27606
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27605
+            .ability = ABILITY_PRESSURE,
+#line 27604
+            .lvl = 94,
+            .ball = POKEBALL_COUNT,
+#line 27607
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27608
                 MOVE_SHADOW_FORCE,
                 MOVE_DRAGON_RUSH,
                 MOVE_DRAGON_DANCE,
@@ -68600,22 +68646,22 @@
             },
         },
     },
-#line 27593
+#line 27613
     [DIFFICULTY_NORMAL][TRAINER_CYNTHIA] =
     {
-#line 27594
+#line 27614
         .trainerName = _("Cynthia"),
-#line 27595
+#line 27615
         .trainerClass = TRAINER_CLASS_SINNOH_CHAMP,
-#line 27596
+#line 27616
         .trainerPic = TRAINER_PIC_CYNTHIA,
-#line 27597
+#line 27617
         .gender = TRAINER_GENDER_MALE,
-#line 27598
+#line 27618
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 27599
+#line 27619
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27600
+#line 27620
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68623,23 +68669,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27602
+#line 27622
             .species = SPECIES_HIPPOWDON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27602
+#line 27622
             .heldItem = ITEM_LEFTOVERS,
-#line 27605
+#line 27625
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27604
+#line 27624
             .ability = ABILITY_SAND_STREAM,
-#line 27603
+#line 27623
             .lvl = 97,
             .ball = POKEBALL_COUNT,
-#line 27606
+#line 27626
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27607
+#line 27627
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_TOXIC,
@@ -68647,23 +68693,23 @@
             },
             },
             {
-#line 27612
+#line 27632
             .species = SPECIES_ROSERADE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27612
+#line 27632
             .heldItem = ITEM_SAFETY_GOGGLES,
-#line 27615
+#line 27635
             .iv = TRAINER_PARTY_IVS(31, 30, 31, 30, 31, 30),
-#line 27614
+#line 27634
             .ability = ABILITY_TECHNICIAN,
-#line 27613
+#line 27633
             .lvl = 97,
             .ball = POKEBALL_COUNT,
-#line 27616
+#line 27636
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27617
+#line 27637
                 MOVE_MEGA_DRAIN,
                 MOVE_WEATHER_BALL,
                 MOVE_SLUDGE_BOMB,
@@ -68671,23 +68717,23 @@
             },
             },
             {
-#line 27622
+#line 27642
             .species = SPECIES_GASTRODON_EAST,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27622
+#line 27642
             .heldItem = ITEM_RINDO_BERRY,
-#line 27625
+#line 27645
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27624
+#line 27644
             .ability = ABILITY_SAND_FORCE,
-#line 27623
+#line 27643
             .lvl = 97,
             .ball = POKEBALL_COUNT,
-#line 27626
+#line 27646
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27627
+#line 27647
                 MOVE_EARTH_POWER,
                 MOVE_WEATHER_BALL,
                 MOVE_ICE_BEAM,
@@ -68695,63 +68741,15 @@
             },
             },
             {
-#line 27632
+#line 27652
             .species = SPECIES_LUCARIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27632
+#line 27652
             .heldItem = ITEM_FOCUS_SASH,
-#line 27635
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27634
-            .ability = ABILITY_INNER_FOCUS,
-#line 27633
-            .lvl = 97,
-            .ball = POKEBALL_COUNT,
-#line 27636
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27637
-                MOVE_CLOSE_COMBAT,
-                MOVE_METEOR_MASH,
-                MOVE_STONE_EDGE,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 27642
-            .species = SPECIES_RHYPERIOR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27642
-            .heldItem = ITEM_WEAKNESS_POLICY,
-#line 27645
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27644
-            .ability = ABILITY_SOLID_ROCK,
-#line 27643
-            .lvl = 97,
-            .ball = POKEBALL_COUNT,
-#line 27646
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27647
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_ROCK_POLISH,
-                MOVE_FIRE_PUNCH,
-            },
-            },
-            {
-#line 27652
-            .species = SPECIES_GARCHOMP,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27652
-            .heldItem = ITEM_GARCHOMPITE,
 #line 27655
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27654
-            .ability = ABILITY_SAND_VEIL,
+            .ability = ABILITY_INNER_FOCUS,
 #line 27653
             .lvl = 97,
             .ball = POKEBALL_COUNT,
@@ -68760,6 +68758,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27657
+                MOVE_CLOSE_COMBAT,
+                MOVE_METEOR_MASH,
+                MOVE_STONE_EDGE,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 27662
+            .species = SPECIES_RHYPERIOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27662
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 27665
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27664
+            .ability = ABILITY_SOLID_ROCK,
+#line 27663
+            .lvl = 97,
+            .ball = POKEBALL_COUNT,
+#line 27666
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27667
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_ROCK_POLISH,
+                MOVE_FIRE_PUNCH,
+            },
+            },
+            {
+#line 27672
+            .species = SPECIES_GARCHOMP,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27672
+            .heldItem = ITEM_GARCHOMPITE,
+#line 27675
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27674
+            .ability = ABILITY_SAND_VEIL,
+#line 27673
+            .lvl = 97,
+            .ball = POKEBALL_COUNT,
+#line 27676
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27677
                 MOVE_EARTHQUAKE,
                 MOVE_DUAL_CHOP,
                 MOVE_ROCK_SLIDE,
@@ -68768,22 +68814,22 @@
             },
         },
     },
-#line 27662
+#line 27682
     [DIFFICULTY_NORMAL][TRAINER_ARCHER_2] =
     {
-#line 27663
+#line 27683
         .trainerName = _("Archer"),
-#line 27664
+#line 27684
         .trainerClass = TRAINER_CLASS_ROCKET_ADMIN,
-#line 27665
+#line 27685
         .trainerPic = TRAINER_PIC_ARCHER,
-#line 27666
+#line 27686
         .gender = TRAINER_GENDER_MALE,
-#line 27667
+#line 27687
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27668
+#line 27688
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27669
+#line 27689
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68791,23 +68837,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27671
+#line 27691
             .species = SPECIES_TAPU_KOKO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27671
+#line 27691
             .heldItem = ITEM_FOCUS_SASH,
-#line 27674
+#line 27694
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27673
+#line 27693
             .ability = ABILITY_ELECTRIC_SURGE,
-#line 27672
+#line 27692
             .lvl = 88,
             .ball = POKEBALL_COUNT,
-#line 27675
+#line 27695
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27676
+#line 27696
                 MOVE_PLAY_ROUGH,
                 MOVE_GRASS_KNOT,
                 MOVE_BOLT_BEAK,
@@ -68815,23 +68861,23 @@
             },
             },
             {
-#line 27681
+#line 27701
             .species = SPECIES_IRON_LEAVES,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27681
+#line 27701
             .heldItem = ITEM_LIFE_ORB,
-#line 27684
+#line 27704
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27683
+#line 27703
             .ability = ABILITY_QUARK_DRIVE,
-#line 27682
+#line 27702
             .lvl = 88,
             .ball = POKEBALL_COUNT,
-#line 27685
+#line 27705
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27686
+#line 27706
                 MOVE_PSYBLADE,
                 MOVE_LEAF_BLADE,
                 MOVE_SACRED_SWORD,
@@ -68839,23 +68885,23 @@
             },
             },
             {
-#line 27691
+#line 27711
             .species = SPECIES_ALAKAZAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27691
+#line 27711
             .heldItem = ITEM_ALAKAZITE,
-#line 27694
+#line 27714
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27693
+#line 27713
             .ability = ABILITY_SYNCHRONIZE,
-#line 27692
+#line 27712
             .lvl = 88,
             .ball = POKEBALL_COUNT,
-#line 27695
+#line 27715
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27696
+#line 27716
                 MOVE_PSYCHIC,
                 MOVE_FOCUS_BLAST,
                 MOVE_TERRAIN_PULSE,
@@ -68864,22 +68910,22 @@
             },
         },
     },
-#line 27701
+#line 27721
     [DIFFICULTY_NORMAL][TRAINER_ARIANA_2] =
     {
-#line 27702
+#line 27722
         .trainerName = _("Ariana"),
-#line 27703
+#line 27723
         .trainerClass = TRAINER_CLASS_ROCKET_ADMIN,
-#line 27704
+#line 27724
         .trainerPic = TRAINER_PIC_ARIANA,
-#line 27705
+#line 27725
         .gender = TRAINER_GENDER_MALE,
-#line 27706
+#line 27726
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27707
+#line 27727
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27708
+#line 27728
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68887,63 +68933,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27710
+#line 27730
             .species = SPECIES_IRON_MOTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27710
+#line 27730
             .heldItem = ITEM_AIR_BALLOON,
-#line 27713
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27712
-            .ability = ABILITY_QUARK_DRIVE,
-#line 27711
-            .lvl = 88,
-            .ball = POKEBALL_COUNT,
-#line 27714
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27715
-                MOVE_FIERY_DANCE,
-                MOVE_SLUDGE_BOMB,
-                MOVE_BUG_BUZZ,
-                MOVE_ENERGY_BALL,
-            },
-            },
-            {
-#line 27720
-            .species = SPECIES_IRON_CROWN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27720
-            .heldItem = ITEM_LIFE_ORB,
-#line 27723
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27722
-            .ability = ABILITY_QUARK_DRIVE,
-#line 27721
-            .lvl = 88,
-            .ball = POKEBALL_COUNT,
-#line 27724
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27725
-                MOVE_TACHYON_CUTTER,
-                MOVE_FOCUS_BLAST,
-                MOVE_PSYCHIC,
-                MOVE_TERRAIN_PULSE,
-            },
-            },
-            {
-#line 27730
-            .species = SPECIES_GENGAR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27730
-            .heldItem = ITEM_GENGARITE,
 #line 27733
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27732
-            .ability = ABILITY_SHADOW_TAG,
+            .ability = ABILITY_QUARK_DRIVE,
 #line 27731
             .lvl = 88,
             .ball = POKEBALL_COUNT,
@@ -68952,6 +68950,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27735
+                MOVE_FIERY_DANCE,
+                MOVE_SLUDGE_BOMB,
+                MOVE_BUG_BUZZ,
+                MOVE_ENERGY_BALL,
+            },
+            },
+            {
+#line 27740
+            .species = SPECIES_IRON_CROWN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27740
+            .heldItem = ITEM_LIFE_ORB,
+#line 27743
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27742
+            .ability = ABILITY_QUARK_DRIVE,
+#line 27741
+            .lvl = 88,
+            .ball = POKEBALL_COUNT,
+#line 27744
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27745
+                MOVE_TACHYON_CUTTER,
+                MOVE_FOCUS_BLAST,
+                MOVE_PSYCHIC,
+                MOVE_TERRAIN_PULSE,
+            },
+            },
+            {
+#line 27750
+            .species = SPECIES_GENGAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27750
+            .heldItem = ITEM_GENGARITE,
+#line 27753
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27752
+            .ability = ABILITY_SHADOW_TAG,
+#line 27751
+            .lvl = 88,
+            .ball = POKEBALL_COUNT,
+#line 27754
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27755
                 MOVE_SLUDGE_BOMB,
                 MOVE_SHADOW_BALL,
                 MOVE_THUNDERBOLT,
@@ -68960,22 +69006,22 @@
             },
         },
     },
-#line 27740
+#line 27760
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_3] =
     {
-#line 27741
+#line 27761
         .trainerName = _("Grunt"),
-#line 27742
+#line 27762
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27743
+#line 27763
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 27744
+#line 27764
         .gender = TRAINER_GENDER_MALE,
-#line 27745
+#line 27765
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27746
+#line 27766
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27747
+#line 27767
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -68983,63 +69029,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27749
+#line 27769
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27749
+#line 27769
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 27752
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27751
-            .ability = ABILITY_STURDY,
-#line 27750
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27753
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27754
-                MOVE_STEALTH_ROCK,
-                MOVE_SPIKES,
-                MOVE_WHIRLWIND,
-                MOVE_DRILL_PECK,
-            },
-            },
-            {
-#line 27759
-            .species = SPECIES_THROH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27759
-            .heldItem = ITEM_RED_CARD,
-#line 27762
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27761
-            .ability = ABILITY_MOLD_BREAKER,
-#line 27760
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27763
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27764
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_CIRCLE_THROW,
-                MOVE_POISON_JAB,
-            },
-            },
-            {
-#line 27769
-            .species = SPECIES_EELEKTROSS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27769
-            .heldItem = ITEM_RED_CARD,
 #line 27772
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27771
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_STURDY,
 #line 27770
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -69048,46 +69046,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27774
-                MOVE_DRAGON_TAIL,
-                MOVE_REST,
-                MOVE_SLEEP_TALK,
-                MOVE_THUNDER_PUNCH,
+                MOVE_STEALTH_ROCK,
+                MOVE_SPIKES,
+                MOVE_WHIRLWIND,
+                MOVE_DRILL_PECK,
             },
             },
             {
 #line 27779
-            .species = SPECIES_GRUMPIG,
+            .species = SPECIES_THROH,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27779
             .heldItem = ITEM_RED_CARD,
 #line 27782
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27781
-            .ability = ABILITY_OWN_TEMPO,
+            .ability = ABILITY_MOLD_BREAKER,
 #line 27780
             .lvl = 46,
             .ball = POKEBALL_COUNT,
 #line 27783
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27784
-                MOVE_PSYSHOCK,
-                MOVE_SHADOW_BALL,
-                MOVE_WHIRLWIND,
-                MOVE_FOCUS_BLAST,
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_CIRCLE_THROW,
+                MOVE_POISON_JAB,
             },
             },
             {
 #line 27789
-            .species = SPECIES_MABOSSTIFF,
+            .species = SPECIES_EELEKTROSS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27789
             .heldItem = ITEM_RED_CARD,
 #line 27792
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27791
-            .ability = ABILITY_STAKEOUT,
+            .ability = ABILITY_LEVITATE,
 #line 27790
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -69096,6 +69094,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27794
+                MOVE_DRAGON_TAIL,
+                MOVE_REST,
+                MOVE_SLEEP_TALK,
+                MOVE_THUNDER_PUNCH,
+            },
+            },
+            {
+#line 27799
+            .species = SPECIES_GRUMPIG,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27799
+            .heldItem = ITEM_RED_CARD,
+#line 27802
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27801
+            .ability = ABILITY_OWN_TEMPO,
+#line 27800
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27803
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27804
+                MOVE_PSYSHOCK,
+                MOVE_SHADOW_BALL,
+                MOVE_WHIRLWIND,
+                MOVE_FOCUS_BLAST,
+            },
+            },
+            {
+#line 27809
+            .species = SPECIES_MABOSSTIFF,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27809
+            .heldItem = ITEM_RED_CARD,
+#line 27812
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27811
+            .ability = ABILITY_STAKEOUT,
+#line 27810
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27813
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27814
                 MOVE_ROAR,
                 MOVE_KNOCK_OFF,
                 MOVE_PLAY_ROUGH,
@@ -69104,22 +69150,22 @@
             },
         },
     },
-#line 27800
+#line 27820
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_4] =
     {
-#line 27801
+#line 27821
         .trainerName = _("Grunt"),
-#line 27802
+#line 27822
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27803
+#line 27823
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 27804
+#line 27824
         .gender = TRAINER_GENDER_FEMALE,
-#line 27805
+#line 27825
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27806
+#line 27826
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27807
+#line 27827
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69127,63 +69173,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27809
+#line 27829
             .species = SPECIES_KLEFKI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27809
+#line 27829
             .heldItem = ITEM_FOCUS_BAND,
-#line 27812
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27811
-            .ability = ABILITY_PRANKSTER,
-#line 27810
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27813
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27814
-                MOVE_STEALTH_ROCK,
-                MOVE_SPIKES,
-                MOVE_DRAINING_KISS,
-                MOVE_FLASH_CANNON,
-            },
-            },
-            {
-#line 27819
-            .species = SPECIES_LANTURN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27819
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 27822
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27821
-            .ability = ABILITY_VOLT_ABSORB,
-#line 27820
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27823
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27824
-                MOVE_ICE_BEAM,
-                MOVE_SCALD,
-                MOVE_DISCHARGE,
-                MOVE_CONFUSE_RAY,
-            },
-            },
-            {
-#line 27829
-            .species = SPECIES_ZOROARK_HISUI,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27829
-            .heldItem = ITEM_LIFE_ORB,
 #line 27832
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27831
-            .ability = ABILITY_ILLUSION,
+            .ability = ABILITY_PRANKSTER,
 #line 27830
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -69192,46 +69190,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27834
-                MOVE_HYPER_VOICE,
-                MOVE_BITTER_MALICE,
-                MOVE_FLAMETHROWER,
-                MOVE_NASTY_PLOT,
+                MOVE_STEALTH_ROCK,
+                MOVE_SPIKES,
+                MOVE_DRAINING_KISS,
+                MOVE_FLASH_CANNON,
             },
             },
             {
 #line 27839
-            .species = SPECIES_MIENSHAO,
+            .species = SPECIES_LANTURN,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27839
-            .heldItem = ITEM_SITRUS_BERRY,
+            .heldItem = ITEM_BRIGHTPOWDER,
 #line 27842
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27841
-            .ability = ABILITY_RECKLESS,
+            .ability = ABILITY_VOLT_ABSORB,
 #line 27840
             .lvl = 46,
             .ball = POKEBALL_COUNT,
 #line 27843
-            .nature = NATURE_JOLLY,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27844
-                MOVE_HONE_CLAWS,
-                MOVE_HI_JUMP_KICK,
-                MOVE_STONE_EDGE,
-                MOVE_TRIPLE_AXEL,
+                MOVE_ICE_BEAM,
+                MOVE_SCALD,
+                MOVE_DISCHARGE,
+                MOVE_CONFUSE_RAY,
             },
             },
             {
 #line 27849
-            .species = SPECIES_CLAYDOL,
+            .species = SPECIES_ZOROARK_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 27849
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_LIFE_ORB,
 #line 27852
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27851
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_ILLUSION,
 #line 27850
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -69240,6 +69238,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27854
+                MOVE_HYPER_VOICE,
+                MOVE_BITTER_MALICE,
+                MOVE_FLAMETHROWER,
+                MOVE_NASTY_PLOT,
+            },
+            },
+            {
+#line 27859
+            .species = SPECIES_MIENSHAO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27859
+            .heldItem = ITEM_SITRUS_BERRY,
+#line 27862
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27861
+            .ability = ABILITY_RECKLESS,
+#line 27860
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27863
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27864
+                MOVE_HONE_CLAWS,
+                MOVE_HI_JUMP_KICK,
+                MOVE_STONE_EDGE,
+                MOVE_TRIPLE_AXEL,
+            },
+            },
+            {
+#line 27869
+            .species = SPECIES_CLAYDOL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27869
+            .heldItem = ITEM_LEFTOVERS,
+#line 27872
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27871
+            .ability = ABILITY_LEVITATE,
+#line 27870
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27873
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27874
                 MOVE_COSMIC_POWER,
                 MOVE_RECOVER,
                 MOVE_STORED_POWER,
@@ -69248,22 +69294,22 @@
             },
         },
     },
-#line 27859
+#line 27879
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_5] =
     {
-#line 27860
+#line 27880
         .trainerName = _("Grunt"),
-#line 27861
+#line 27881
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27862
+#line 27882
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 27863
+#line 27883
         .gender = TRAINER_GENDER_MALE,
-#line 27864
+#line 27884
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27865
+#line 27885
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27866
+#line 27886
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69271,63 +69317,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27868
+#line 27888
             .species = SPECIES_GOURGEIST_SUPER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27868
+#line 27888
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 27871
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27870
-            .ability = ABILITY_PRANKSTER,
-#line 27869
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27872
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27873
-                MOVE_TRICK_OR_TREAT,
-                MOVE_POWER_WHIP,
-                MOVE_SPIRIT_SHACKLE,
-                MOVE_CONFUSE_RAY,
-            },
-            },
-            {
-#line 27878
-            .species = SPECIES_WEAVILE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27878
-            .heldItem = ITEM_DARK_GEM,
-#line 27881
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27880
-            .ability = ABILITY_TECHNICIAN,
-#line 27879
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 27882
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 27883
-                MOVE_PURSUIT,
-                MOVE_ICE_SHARD,
-                MOVE_TRIPLE_AXEL,
-                MOVE_POWER_UP_PUNCH,
-            },
-            },
-            {
-#line 27888
-            .species = SPECIES_SPIDOPS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27888
-            .heldItem = ITEM_QUICK_CLAW,
 #line 27891
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 27890
-            .ability = ABILITY_STAKEOUT,
+            .ability = ABILITY_PRANKSTER,
 #line 27889
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -69336,6 +69334,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 27893
+                MOVE_TRICK_OR_TREAT,
+                MOVE_POWER_WHIP,
+                MOVE_SPIRIT_SHACKLE,
+                MOVE_CONFUSE_RAY,
+            },
+            },
+            {
+#line 27898
+            .species = SPECIES_WEAVILE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27898
+            .heldItem = ITEM_DARK_GEM,
+#line 27901
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27900
+            .ability = ABILITY_TECHNICIAN,
+#line 27899
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27902
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27903
+                MOVE_PURSUIT,
+                MOVE_ICE_SHARD,
+                MOVE_TRIPLE_AXEL,
+                MOVE_POWER_UP_PUNCH,
+            },
+            },
+            {
+#line 27908
+            .species = SPECIES_SPIDOPS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 27908
+            .heldItem = ITEM_QUICK_CLAW,
+#line 27911
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 27910
+            .ability = ABILITY_STAKEOUT,
+#line 27909
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 27912
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 27913
                 MOVE_LUNGE,
                 MOVE_SKITTER_SMACK,
                 MOVE_BULLDOZE,
@@ -69343,23 +69389,23 @@
             },
             },
             {
-#line 27898
+#line 27918
             .species = SPECIES_STUNFISK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27898
+#line 27918
             .heldItem = ITEM_QUICK_CLAW,
-#line 27901
+#line 27921
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27900
+#line 27920
             .ability = ABILITY_STATIC,
-#line 27899
+#line 27919
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27902
+#line 27922
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27903
+#line 27923
                 MOVE_EARTH_POWER,
                 MOVE_MUDDY_WATER,
                 MOVE_SLUDGE_WAVE,
@@ -69368,22 +69414,22 @@
             },
         },
     },
-#line 27908
+#line 27928
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_6] =
     {
-#line 27909
+#line 27929
         .trainerName = _("Grunt"),
-#line 27910
+#line 27930
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27911
+#line 27931
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 27912
+#line 27932
         .gender = TRAINER_GENDER_FEMALE,
-#line 27913
+#line 27933
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27914
+#line 27934
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27915
+#line 27935
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69391,23 +69437,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27917
+#line 27937
             .species = SPECIES_SLOWKING_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27917
+#line 27937
             .heldItem = ITEM_FOCUS_BAND,
-#line 27920
+#line 27940
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27919
+#line 27939
             .ability = ABILITY_REGENERATOR,
-#line 27918
+#line 27938
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27921
+#line 27941
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27922
+#line 27942
                 MOVE_TELEPORT,
                 MOVE_EERIE_SPELL,
                 MOVE_SLUDGE_WAVE,
@@ -69415,23 +69461,23 @@
             },
             },
             {
-#line 27927
+#line 27947
             .species = SPECIES_GENGAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27927
+#line 27947
             .heldItem = ITEM_CHOICE_SPECS,
-#line 27930
+#line 27950
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27929
+#line 27949
             .ability = ABILITY_SHADOW_TAG,
-#line 27928
+#line 27948
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27931
+#line 27951
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27932
+#line 27952
                 MOVE_SHADOW_BALL,
                 MOVE_SLUDGE_BOMB,
                 MOVE_THUNDERBOLT,
@@ -69439,23 +69485,23 @@
             },
             },
             {
-#line 27937
+#line 27957
             .species = SPECIES_NINJASK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27937
+#line 27957
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 27940
+#line 27960
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27939
+#line 27959
             .ability = ABILITY_SPEED_BOOST,
-#line 27938
+#line 27958
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27941
+#line 27961
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27942
+#line 27962
                 MOVE_DRILL_RUN,
                 MOVE_DUAL_WINGBEAT,
                 MOVE_U_TURN,
@@ -69463,23 +69509,23 @@
             },
             },
             {
-#line 27947
+#line 27967
             .species = SPECIES_DUGTRIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27947
+#line 27967
             .heldItem = ITEM_CHOICE_BAND,
-#line 27950
+#line 27970
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27949
+#line 27969
             .ability = ABILITY_ARENA_TRAP,
-#line 27948
+#line 27968
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27951
+#line 27971
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27952
+#line 27972
                 MOVE_EARTHQUAKE,
                 MOVE_THROAT_CHOP,
                 MOVE_STONE_EDGE,
@@ -69488,22 +69534,22 @@
             },
         },
     },
-#line 27957
+#line 27977
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_11] =
     {
-#line 27958
+#line 27978
         .trainerName = _("Grunt"),
-#line 27959
+#line 27979
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27960
+#line 27980
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 27961
+#line 27981
         .gender = TRAINER_GENDER_MALE,
-#line 27962
+#line 27982
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 27963
+#line 27983
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 27964
+#line 27984
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69511,23 +69557,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 27966
+#line 27986
             .species = SPECIES_WEEZING,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27966
+#line 27986
             .heldItem = ITEM_PAYAPA_BERRY,
-#line 27969
+#line 27989
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27968
+#line 27988
             .ability = ABILITY_LEVITATE,
-#line 27967
+#line 27987
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27970
+#line 27990
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27971
+#line 27991
                 MOVE_VENOSHOCK,
                 MOVE_POISON_GAS,
                 MOVE_INCINERATE,
@@ -69535,23 +69581,23 @@
             },
             },
             {
-#line 27976
+#line 27996
             .species = SPECIES_SMEARGLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27976
+#line 27996
             .heldItem = ITEM_FOCUS_SASH,
-#line 27979
+#line 27999
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27978
+#line 27998
             .ability = ABILITY_TECHNICIAN,
-#line 27977
+#line 27997
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27980
+#line 28000
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27981
+#line 28001
                 MOVE_ICY_WIND,
                 MOVE_SNARL,
                 MOVE_DARK_VOID,
@@ -69559,23 +69605,23 @@
             },
             },
             {
-#line 27986
+#line 28006
             .species = SPECIES_TURTONATOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 27986
+#line 28006
             .heldItem = ITEM_ROWAP_BERRY,
-#line 27989
+#line 28009
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 27988
+#line 28008
             .ability = ABILITY_SHELL_ARMOR,
-#line 27987
+#line 28007
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 27990
+#line 28010
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 27991
+#line 28011
                 MOVE_SHELL_TRAP,
                 MOVE_EXPLOSION,
                 MOVE_DRAGON_PULSE,
@@ -69584,22 +69630,22 @@
             },
         },
     },
-#line 27996
+#line 28016
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_12] =
     {
-#line 27997
+#line 28017
         .trainerName = _("Grunt"),
-#line 27998
+#line 28018
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 27999
+#line 28019
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28000
+#line 28020
         .gender = TRAINER_GENDER_FEMALE,
-#line 28001
+#line 28021
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28002
+#line 28022
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28003
+#line 28023
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69607,23 +69653,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28005
+#line 28025
             .species = SPECIES_ELECTRODE_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28005
+#line 28025
             .heldItem = ITEM_LIGHT_CLAY,
-#line 28008
+#line 28028
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28007
+#line 28027
             .ability = ABILITY_AFTERMATH,
-#line 28006
+#line 28026
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28009
+#line 28029
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28010
+#line 28030
                 MOVE_REFLECT,
                 MOVE_LIGHT_SCREEN,
                 MOVE_LEAF_STORM,
@@ -69631,23 +69677,23 @@
             },
             },
             {
-#line 28015
+#line 28035
             .species = SPECIES_CACTURNE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28015
+#line 28035
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 28018
+#line 28038
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28017
+#line 28037
             .ability = ABILITY_ADAPTABILITY,
-#line 28016
+#line 28036
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28019
+#line 28039
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28020
+#line 28040
                 MOVE_GROWTH,
                 MOVE_POWER_TRIP,
                 MOVE_NEEDLE_ARM,
@@ -69655,23 +69701,23 @@
             },
             },
             {
-#line 28025
+#line 28045
             .species = SPECIES_ARIADOS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28025
+#line 28045
             .heldItem = ITEM_FOCUS_BAND,
-#line 28028
+#line 28048
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28027
+#line 28047
             .ability = ABILITY_SNIPER,
-#line 28026
+#line 28046
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28029
+#line 28049
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28030
+#line 28050
                 MOVE_SWORDS_DANCE,
                 MOVE_LEECH_LIFE,
                 MOVE_CROSS_POISON,
@@ -69679,23 +69725,23 @@
             },
             },
             {
-#line 28035
+#line 28055
             .species = SPECIES_ORTHWORM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28035
+#line 28055
             .heldItem = ITEM_QUICK_CLAW,
-#line 28038
+#line 28058
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28037
+#line 28057
             .ability = ABILITY_EARTH_EATER,
-#line 28036
+#line 28056
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28039
+#line 28059
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28040
+#line 28060
                 MOVE_COIL,
                 MOVE_IRON_TAIL,
                 MOVE_STONE_EDGE,
@@ -69703,23 +69749,23 @@
             },
             },
             {
-#line 28045
+#line 28065
             .species = SPECIES_CHATOT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28045
+#line 28065
             .heldItem = ITEM_KINGS_ROCK,
-#line 28048
+#line 28068
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28047
+#line 28067
             .ability = ABILITY_KEEN_EYE,
-#line 28046
+#line 28066
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28049
+#line 28069
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28050
+#line 28070
                 MOVE_NASTY_PLOT,
                 MOVE_CHATTER,
                 MOVE_HEAT_WAVE,
@@ -69728,22 +69774,22 @@
             },
         },
     },
-#line 28055
+#line 28075
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_13] =
     {
-#line 28056
+#line 28076
         .trainerName = _("Grunt"),
-#line 28057
+#line 28077
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28058
+#line 28078
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28059
+#line 28079
         .gender = TRAINER_GENDER_MALE,
-#line 28060
+#line 28080
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28061
+#line 28081
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28062
+#line 28082
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69751,23 +69797,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28064
+#line 28084
             .species = SPECIES_INDEEDEE_F,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28064
+#line 28084
             .heldItem = ITEM_LIGHT_CLAY,
-#line 28067
+#line 28087
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28066
+#line 28086
             .ability = ABILITY_PSYCHIC_SURGE,
-#line 28065
+#line 28085
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28068
+#line 28088
             .nature = NATURE_NAIVE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28069
+#line 28089
                 MOVE_FOLLOW_ME,
                 MOVE_EXPANDING_FORCE,
                 MOVE_LIGHT_SCREEN,
@@ -69775,23 +69821,23 @@
             },
             },
             {
-#line 28074
+#line 28094
             .species = SPECIES_BRONZONG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28074
+#line 28094
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 28077
+#line 28097
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28076
+#line 28096
             .ability = ABILITY_HEATPROOF,
-#line 28075
+#line 28095
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28078
+#line 28098
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28079
+#line 28099
                 MOVE_FOLLOW_ME,
                 MOVE_EXPANDING_FORCE,
                 MOVE_FLASH_CANNON,
@@ -69799,23 +69845,23 @@
             },
             },
             {
-#line 28084
+#line 28104
             .species = SPECIES_MUSHARNA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28084
+#line 28104
             .heldItem = ITEM_FOCUS_BAND,
-#line 28087
+#line 28107
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28086
+#line 28106
             .ability = ABILITY_HEALER,
-#line 28085
+#line 28105
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28088
+#line 28108
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28089
+#line 28109
                 MOVE_MOONBLAST,
                 MOVE_EXPANDING_FORCE,
                 MOVE_ALLY_SWITCH,
@@ -69824,22 +69870,22 @@
             },
         },
     },
-#line 28094
+#line 28114
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_14] =
     {
-#line 28095
+#line 28115
         .trainerName = _("Grunt"),
-#line 28096
+#line 28116
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28097
+#line 28117
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28098
+#line 28118
         .gender = TRAINER_GENDER_FEMALE,
-#line 28099
+#line 28119
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28100
+#line 28120
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28101
+#line 28121
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69847,23 +69893,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28103
+#line 28123
             .species = SPECIES_XATU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28103
+#line 28123
             .heldItem = ITEM_IRON_BALL,
-#line 28106
+#line 28126
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28105
+#line 28125
             .ability = ABILITY_MAGIC_BOUNCE,
-#line 28104
+#line 28124
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28107
+#line 28127
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28108
+#line 28128
                 MOVE_HURRICANE,
                 MOVE_EXPANDING_FORCE,
                 MOVE_ALLY_SWITCH,
@@ -69871,23 +69917,23 @@
             },
             },
             {
-#line 28113
+#line 28133
             .species = SPECIES_HATTERENE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28113
+#line 28133
             .heldItem = ITEM_QUICK_CLAW,
-#line 28116
+#line 28136
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28115
+#line 28135
             .ability = ABILITY_HEALER,
-#line 28114
+#line 28134
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28117
+#line 28137
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28118
+#line 28138
                 MOVE_MYSTICAL_FIRE,
                 MOVE_EXPANDING_FORCE,
                 MOVE_DAZZLING_GLEAM,
@@ -69896,22 +69942,22 @@
             },
         },
     },
-#line 28123
+#line 28143
     [DIFFICULTY_NORMAL][TRAINER_SANDY] =
     {
-#line 28124
+#line 28144
         .trainerName = _("Sandy"),
-#line 28125
+#line 28145
         .trainerClass = TRAINER_CLASS_EXPERT,
-#line 28126
+#line 28146
         .trainerPic = TRAINER_PIC_EXPERT_F,
-#line 28127
+#line 28147
         .gender = TRAINER_GENDER_MALE,
-#line 28128
+#line 28148
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 28129
+#line 28149
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28130
+#line 28150
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -69919,23 +69965,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28132
+#line 28152
             .species = SPECIES_SHUCKLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28132
+#line 28152
             .heldItem = ITEM_LEFTOVERS,
-#line 28135
+#line 28155
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28134
+#line 28154
             .ability = ABILITY_STURDY,
-#line 28133
+#line 28153
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28136
+#line 28156
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28137
+#line 28157
                 MOVE_STICKY_WEB,
                 MOVE_TOXIC,
                 MOVE_PROTECT,
@@ -69943,63 +69989,15 @@
             },
             },
             {
-#line 28142
+#line 28162
             .species = SPECIES_MAROWAK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28142
+#line 28162
             .heldItem = ITEM_THICK_CLUB,
-#line 28145
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28144
-            .ability = ABILITY_BATTLE_ARMOR,
-#line 28143
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28146
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28147
-                MOVE_BONEMERANG,
-                MOVE_STONE_EDGE,
-                MOVE_FIRE_PUNCH,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 28152
-            .species = SPECIES_COPPERAJAH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28152
-            .heldItem = ITEM_LIFE_ORB,
-#line 28155
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28154
-            .ability = ABILITY_SHEER_FORCE,
-#line 28153
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28156
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28157
-                MOVE_IRON_HEAD,
-                MOVE_HIGH_HORSEPOWER,
-                MOVE_PLAY_ROUGH,
-                MOVE_ROCK_SLIDE,
-            },
-            },
-            {
-#line 28162
-            .species = SPECIES_KLAWF,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28162
-            .heldItem = ITEM_FOCUS_SASH,
 #line 28165
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28164
-            .ability = ABILITY_ANGER_SHELL,
+            .ability = ABILITY_BATTLE_ARMOR,
 #line 28163
             .lvl = 49,
             .ball = POKEBALL_COUNT,
@@ -70008,22 +70006,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28167
+                MOVE_BONEMERANG,
                 MOVE_STONE_EDGE,
-                MOVE_HIGH_HORSEPOWER,
-                MOVE_TEMPER_FLARE,
-                MOVE_SHELL_SMASH,
+                MOVE_FIRE_PUNCH,
+                MOVE_SWORDS_DANCE,
             },
             },
             {
 #line 28172
-            .species = SPECIES_RUNERIGUS,
+            .species = SPECIES_COPPERAJAH,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28172
-            .heldItem = ITEM_LEFTOVERS,
+            .heldItem = ITEM_LIFE_ORB,
 #line 28175
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28174
-            .ability = ABILITY_WANDERING_SPIRIT,
+            .ability = ABILITY_SHEER_FORCE,
 #line 28173
             .lvl = 49,
             .ball = POKEBALL_COUNT,
@@ -70032,6 +70030,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28177
+                MOVE_IRON_HEAD,
+                MOVE_HIGH_HORSEPOWER,
+                MOVE_PLAY_ROUGH,
+                MOVE_ROCK_SLIDE,
+            },
+            },
+            {
+#line 28182
+            .species = SPECIES_KLAWF,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28182
+            .heldItem = ITEM_FOCUS_SASH,
+#line 28185
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28184
+            .ability = ABILITY_ANGER_SHELL,
+#line 28183
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28186
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28187
+                MOVE_STONE_EDGE,
+                MOVE_HIGH_HORSEPOWER,
+                MOVE_TEMPER_FLARE,
+                MOVE_SHELL_SMASH,
+            },
+            },
+            {
+#line 28192
+            .species = SPECIES_RUNERIGUS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28192
+            .heldItem = ITEM_LEFTOVERS,
+#line 28195
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28194
+            .ability = ABILITY_WANDERING_SPIRIT,
+#line 28193
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28196
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28197
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_EARTHQUAKE,
                 MOVE_WILL_O_WISP,
@@ -70040,22 +70086,22 @@
             },
         },
     },
-#line 28182
+#line 28202
     [DIFFICULTY_NORMAL][TRAINER_ROCKY] =
     {
-#line 28183
+#line 28203
         .trainerName = _("Rocky"),
-#line 28184
+#line 28204
         .trainerClass = TRAINER_CLASS_EXPERT,
-#line 28185
+#line 28205
         .trainerPic = TRAINER_PIC_EXPERT_M,
-#line 28186
+#line 28206
         .gender = TRAINER_GENDER_MALE,
-#line 28187
+#line 28207
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 28188
+#line 28208
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28189
+#line 28209
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70063,23 +70109,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28191
+#line 28211
             .species = SPECIES_ORTHWORM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28191
+#line 28211
             .heldItem = ITEM_SITRUS_BERRY,
-#line 28194
+#line 28214
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28193
+#line 28213
             .ability = ABILITY_SAND_VEIL,
-#line 28192
+#line 28212
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28195
+#line 28215
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28196
+#line 28216
                 MOVE_IRON_TAIL,
                 MOVE_BODY_PRESS,
                 MOVE_STEALTH_ROCK,
@@ -70087,23 +70133,23 @@
             },
             },
             {
-#line 28201
+#line 28221
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28201
+#line 28221
             .heldItem = ITEM_PASSHO_BERRY,
-#line 28204
+#line 28224
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28203
+#line 28223
             .ability = ABILITY_SOLID_ROCK,
-#line 28202
+#line 28222
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28205
+#line 28225
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28206
+#line 28226
                 MOVE_HEAT_WAVE,
                 MOVE_EARTH_POWER,
                 MOVE_FLARE_BLITZ,
@@ -70111,23 +70157,23 @@
             },
             },
             {
-#line 28211
+#line 28231
             .species = SPECIES_DUGTRIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28211
+#line 28231
             .heldItem = ITEM_CHOICE_BAND,
-#line 28214
+#line 28234
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28213
+#line 28233
             .ability = ABILITY_ARENA_TRAP,
-#line 28212
+#line 28232
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28215
+#line 28235
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28216
+#line 28236
                 MOVE_EARTHQUAKE,
                 MOVE_STONE_EDGE,
                 MOVE_FINAL_GAMBIT,
@@ -70135,23 +70181,23 @@
             },
             },
             {
-#line 28221
+#line 28241
             .species = SPECIES_CRADILY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28221
+#line 28241
             .heldItem = ITEM_LEFTOVERS,
-#line 28224
+#line 28244
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28223
+#line 28243
             .ability = ABILITY_SUCTION_CUPS,
-#line 28222
+#line 28242
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28225
+#line 28245
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28226
+#line 28246
                 MOVE_STONE_EDGE,
                 MOVE_EARTHQUAKE,
                 MOVE_CURSE,
@@ -70159,23 +70205,23 @@
             },
             },
             {
-#line 28231
+#line 28251
             .species = SPECIES_AGGRON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28231
+#line 28251
             .heldItem = ITEM_ASSAULT_VEST,
-#line 28234
+#line 28254
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 28233
+#line 28253
             .ability = ABILITY_STURDY,
-#line 28232
+#line 28252
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28235
+#line 28255
             .nature = NATURE_BRAVE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28236
+#line 28256
                 MOVE_STONE_EDGE,
                 MOVE_EARTHQUAKE,
                 MOVE_IRON_TAIL,
@@ -70184,22 +70230,22 @@
             },
         },
     },
-#line 28241
+#line 28261
     [DIFFICULTY_NORMAL][TRAINER_RUSTY] =
     {
-#line 28242
+#line 28262
         .trainerName = _("Rusty"),
-#line 28243
+#line 28263
         .trainerClass = TRAINER_CLASS_RUIN_MANIAC,
-#line 28244
+#line 28264
         .trainerPic = TRAINER_PIC_RUIN_MANIAC,
-#line 28245
+#line 28265
         .gender = TRAINER_GENDER_MALE,
-#line 28246
+#line 28266
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 28247
+#line 28267
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28248
+#line 28268
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70207,63 +70253,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28250
+#line 28270
             .species = SPECIES_GARCHOMP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28250
+#line 28270
             .heldItem = ITEM_YACHE_BERRY,
-#line 28253
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28252
-            .ability = ABILITY_SAND_VEIL,
-#line 28251
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28254
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28255
-                MOVE_STEALTH_ROCK,
-                MOVE_EARTHQUAKE,
-                MOVE_DUAL_CHOP,
-                MOVE_POISON_JAB,
-            },
-            },
-            {
-#line 28260
-            .species = SPECIES_KROOKODILE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28260
-            .heldItem = ITEM_EXPERT_BELT,
-#line 28263
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28262
-            .ability = ABILITY_MOXIE,
-#line 28261
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28264
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28265
-                MOVE_EARTHQUAKE,
-                MOVE_KNOCK_OFF,
-                MOVE_STONE_EDGE,
-                MOVE_AQUA_TAIL,
-            },
-            },
-            {
-#line 28270
-            .species = SPECIES_URSALUNA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28270
-            .heldItem = ITEM_FLAME_ORB,
 #line 28273
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28272
-            .ability = ABILITY_GUTS,
+            .ability = ABILITY_SAND_VEIL,
 #line 28271
             .lvl = 49,
             .ball = POKEBALL_COUNT,
@@ -70272,46 +70270,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28275
-                MOVE_FACADE,
-                MOVE_HEADLONG_RUSH,
-                MOVE_PLAY_ROUGH,
-                MOVE_STONE_EDGE,
+                MOVE_STEALTH_ROCK,
+                MOVE_EARTHQUAKE,
+                MOVE_DUAL_CHOP,
+                MOVE_POISON_JAB,
             },
             },
             {
 #line 28280
-            .species = SPECIES_EXCADRILL,
+            .species = SPECIES_KROOKODILE,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28280
-            .heldItem = ITEM_LIFE_ORB,
+            .heldItem = ITEM_EXPERT_BELT,
 #line 28283
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28282
-            .ability = ABILITY_SAND_RUSH,
+            .ability = ABILITY_MOXIE,
 #line 28281
             .lvl = 49,
             .ball = POKEBALL_COUNT,
 #line 28284
-            .nature = NATURE_ADAMANT,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28285
                 MOVE_EARTHQUAKE,
-                MOVE_IRON_HEAD,
-                MOVE_ROCK_SLIDE,
-                MOVE_SWORDS_DANCE,
+                MOVE_KNOCK_OFF,
+                MOVE_STONE_EDGE,
+                MOVE_AQUA_TAIL,
             },
             },
             {
 #line 28290
-            .species = SPECIES_STEELIX,
+            .species = SPECIES_URSALUNA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28290
-            .heldItem = ITEM_STEELIXITE,
+            .heldItem = ITEM_FLAME_ORB,
 #line 28293
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28292
-            .ability = ABILITY_STURDY,
+            .ability = ABILITY_GUTS,
 #line 28291
             .lvl = 49,
             .ball = POKEBALL_COUNT,
@@ -70320,6 +70318,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28295
+                MOVE_FACADE,
+                MOVE_HEADLONG_RUSH,
+                MOVE_PLAY_ROUGH,
+                MOVE_STONE_EDGE,
+            },
+            },
+            {
+#line 28300
+            .species = SPECIES_EXCADRILL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28300
+            .heldItem = ITEM_LIFE_ORB,
+#line 28303
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28302
+            .ability = ABILITY_SAND_RUSH,
+#line 28301
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28304
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28305
+                MOVE_EARTHQUAKE,
+                MOVE_IRON_HEAD,
+                MOVE_ROCK_SLIDE,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 28310
+            .species = SPECIES_STEELIX,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28310
+            .heldItem = ITEM_STEELIXITE,
+#line 28313
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28312
+            .ability = ABILITY_STURDY,
+#line 28311
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28314
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28315
                 MOVE_EARTHQUAKE,
                 MOVE_IRON_TAIL,
                 MOVE_STONE_EDGE,
@@ -70328,22 +70374,22 @@
             },
         },
     },
-#line 28300
+#line 28320
     [DIFFICULTY_NORMAL][TRAINER_GLORIA] =
     {
-#line 28301
+#line 28321
         .trainerName = _("Gloria"),
-#line 28302
+#line 28322
         .trainerClass = TRAINER_CLASS_BEAUTY,
-#line 28303
+#line 28323
         .trainerPic = TRAINER_PIC_BEAUTY,
-#line 28304
+#line 28324
         .gender = TRAINER_GENDER_MALE,
-#line 28305
+#line 28325
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 28306
+#line 28326
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28307
+#line 28327
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70351,63 +70397,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28309
+#line 28329
             .species = SPECIES_DONPHAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28309
+#line 28329
             .heldItem = ITEM_SITRUS_BERRY,
-#line 28312
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28311
-            .ability = ABILITY_SAND_VEIL,
-#line 28310
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28313
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28314
-                MOVE_EARTHQUAKE,
-                MOVE_HEAD_SMASH,
-                MOVE_ICE_SPINNER,
-                MOVE_STEALTH_ROCK,
-            },
-            },
-            {
-#line 28319
-            .species = SPECIES_LUNATONE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28319
-            .heldItem = ITEM_LIFE_ORB,
-#line 28322
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28321
-            .ability = ABILITY_LEVITATE,
-#line 28320
-            .lvl = 49,
-            .ball = POKEBALL_COUNT,
-#line 28323
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28324
-                MOVE_LUMINA_CRASH,
-                MOVE_POWER_GEM,
-                MOVE_EARTH_POWER,
-                MOVE_ICE_BEAM,
-            },
-            },
-            {
-#line 28329
-            .species = SPECIES_GARGANACL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28329
-            .heldItem = ITEM_LEFTOVERS,
 #line 28332
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28331
-            .ability = ABILITY_PURIFYING_SALT,
+            .ability = ABILITY_SAND_VEIL,
 #line 28330
             .lvl = 49,
             .ball = POKEBALL_COUNT,
@@ -70416,6 +70414,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28334
+                MOVE_EARTHQUAKE,
+                MOVE_HEAD_SMASH,
+                MOVE_ICE_SPINNER,
+                MOVE_STEALTH_ROCK,
+            },
+            },
+            {
+#line 28339
+            .species = SPECIES_LUNATONE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28339
+            .heldItem = ITEM_LIFE_ORB,
+#line 28342
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28341
+            .ability = ABILITY_LEVITATE,
+#line 28340
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28343
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28344
+                MOVE_LUMINA_CRASH,
+                MOVE_POWER_GEM,
+                MOVE_EARTH_POWER,
+                MOVE_ICE_BEAM,
+            },
+            },
+            {
+#line 28349
+            .species = SPECIES_GARGANACL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28349
+            .heldItem = ITEM_LEFTOVERS,
+#line 28352
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28351
+            .ability = ABILITY_PURIFYING_SALT,
+#line 28350
+            .lvl = 49,
+            .ball = POKEBALL_COUNT,
+#line 28353
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28354
                 MOVE_STONE_EDGE,
                 MOVE_EARTHQUAKE,
                 MOVE_RECOVER,
@@ -70423,23 +70469,23 @@
             },
             },
             {
-#line 28339
+#line 28359
             .species = SPECIES_EMPOLEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28339
+#line 28359
             .heldItem = ITEM_ASSAULT_VEST,
-#line 28342
+#line 28362
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28341
+#line 28361
             .ability = ABILITY_COMPETITIVE,
-#line 28340
+#line 28360
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28343
+#line 28363
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28344
+#line 28364
                 MOVE_FLASH_CANNON,
                 MOVE_SURF,
                 MOVE_ICE_BEAM,
@@ -70447,23 +70493,23 @@
             },
             },
             {
-#line 28349
+#line 28369
             .species = SPECIES_BARBARACLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28349
+#line 28369
             .heldItem = ITEM_SCOPE_LENS,
-#line 28352
+#line 28372
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28351
+#line 28371
             .ability = ABILITY_SNIPER,
-#line 28350
+#line 28370
             .lvl = 49,
             .ball = POKEBALL_COUNT,
-#line 28353
+#line 28373
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28354
+#line 28374
                 MOVE_STONE_EDGE,
                 MOVE_AQUA_CUTTER,
                 MOVE_X_SCISSOR,
@@ -70472,22 +70518,22 @@
             },
         },
     },
-#line 28359
+#line 28379
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_7] =
     {
-#line 28360
+#line 28380
         .trainerName = _("Grunt"),
-#line 28361
+#line 28381
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28362
+#line 28382
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28363
+#line 28383
         .gender = TRAINER_GENDER_MALE,
-#line 28364
+#line 28384
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28365
+#line 28385
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28366
+#line 28386
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70495,23 +70541,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28368
+#line 28388
             .species = SPECIES_DONPHAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28368
+#line 28388
             .heldItem = ITEM_RED_CARD,
-#line 28371
+#line 28391
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28370
+#line 28390
             .ability = ABILITY_STURDY,
-#line 28369
+#line 28389
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28372
+#line 28392
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28373
+#line 28393
                 MOVE_EARTHQUAKE,
                 MOVE_ICE_SPINNER,
                 MOVE_STEALTH_ROCK,
@@ -70519,23 +70565,23 @@
             },
             },
             {
-#line 28378
+#line 28398
             .species = SPECIES_PORYGON2,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28378
+#line 28398
             .heldItem = ITEM_EVIOLITE,
-#line 28381
+#line 28401
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28380
+#line 28400
             .ability = ABILITY_ANALYTIC,
-#line 28379
+#line 28399
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28382
+#line 28402
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28383
+#line 28403
                 MOVE_TRI_ATTACK,
                 MOVE_ICE_BEAM,
                 MOVE_THUNDERBOLT,
@@ -70543,23 +70589,23 @@
             },
             },
             {
-#line 28388
+#line 28408
             .species = SPECIES_SALAZZLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28388
+#line 28408
             .heldItem = ITEM_FOCUS_BAND,
-#line 28391
+#line 28411
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28390
+#line 28410
             .ability = ABILITY_CORROSION,
-#line 28389
+#line 28409
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28392
+#line 28412
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28393
+#line 28413
                 MOVE_TOXIC,
                 MOVE_FLAMETHROWER,
                 MOVE_VENOSHOCK,
@@ -70567,23 +70613,23 @@
             },
             },
             {
-#line 28398
+#line 28418
             .species = SPECIES_COMFEY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28398
+#line 28418
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 28401
+#line 28421
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28400
+#line 28420
             .ability = ABILITY_TRIAGE,
-#line 28399
+#line 28419
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28402
+#line 28422
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28403
+#line 28423
                 MOVE_DRAINING_KISS,
                 MOVE_PSYCHIC,
                 MOVE_SYNTHESIS,
@@ -70591,23 +70637,23 @@
             },
             },
             {
-#line 28408
+#line 28428
             .species = SPECIES_BOLTUND,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28408
+#line 28428
             .heldItem = ITEM_LIFE_ORB,
-#line 28411
+#line 28431
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28410
+#line 28430
             .ability = ABILITY_STRONG_JAW,
-#line 28409
+#line 28429
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28412
+#line 28432
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28413
+#line 28433
                 MOVE_THUNDER_FANG,
                 MOVE_ICE_FANG,
                 MOVE_CRUNCH,
@@ -70616,22 +70662,22 @@
             },
         },
     },
-#line 28418
+#line 28438
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_8] =
     {
-#line 28419
+#line 28439
         .trainerName = _("Grunt"),
-#line 28420
+#line 28440
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28421
+#line 28441
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28422
+#line 28442
         .gender = TRAINER_GENDER_FEMALE,
-#line 28423
+#line 28443
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28424
+#line 28444
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28425
+#line 28445
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70639,63 +70685,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28427
+#line 28447
             .species = SPECIES_DRACOVISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28427
+#line 28447
             .heldItem = ITEM_RED_CARD,
-#line 28430
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28429
-            .ability = ABILITY_STRONG_JAW,
-#line 28428
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28431
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28432
-                MOVE_FISHIOUS_REND,
-                MOVE_DRAGON_CLAW,
-                MOVE_PSYCHIC_FANGS,
-                MOVE_ICE_FANG,
-            },
-            },
-            {
-#line 28437
-            .species = SPECIES_CARRACOSTA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28437
-            .heldItem = ITEM_FOCUS_BAND,
-#line 28440
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28439
-            .ability = ABILITY_SOLID_ROCK,
-#line 28438
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28441
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28442
-                MOVE_SHELL_SMASH,
-                MOVE_LIQUIDATION,
-                MOVE_ROCK_SLIDE,
-                MOVE_ICE_SPINNER,
-            },
-            },
-            {
-#line 28447
-            .species = SPECIES_ARCTOZOLT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28447
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 28450
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28449
-            .ability = ABILITY_STATIC,
+            .ability = ABILITY_STRONG_JAW,
 #line 28448
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -70704,22 +70702,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28452
-                MOVE_BOLT_BEAK,
-                MOVE_ICICLE_CRASH,
-                MOVE_EARTHQUAKE,
-                MOVE_SUBSTITUTE,
+                MOVE_FISHIOUS_REND,
+                MOVE_DRAGON_CLAW,
+                MOVE_PSYCHIC_FANGS,
+                MOVE_ICE_FANG,
             },
             },
             {
 #line 28457
-            .species = SPECIES_TYRANTRUM,
+            .species = SPECIES_CARRACOSTA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28457
-            .heldItem = ITEM_ROCK_GEM,
+            .heldItem = ITEM_FOCUS_BAND,
 #line 28460
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28459
-            .ability = ABILITY_ROCK_HEAD,
+            .ability = ABILITY_SOLID_ROCK,
 #line 28458
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -70728,6 +70726,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28462
+                MOVE_SHELL_SMASH,
+                MOVE_LIQUIDATION,
+                MOVE_ROCK_SLIDE,
+                MOVE_ICE_SPINNER,
+            },
+            },
+            {
+#line 28467
+            .species = SPECIES_ARCTOZOLT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28467
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 28470
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28469
+            .ability = ABILITY_STATIC,
+#line 28468
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28471
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28472
+                MOVE_BOLT_BEAK,
+                MOVE_ICICLE_CRASH,
+                MOVE_EARTHQUAKE,
+                MOVE_SUBSTITUTE,
+            },
+            },
+            {
+#line 28477
+            .species = SPECIES_TYRANTRUM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28477
+            .heldItem = ITEM_ROCK_GEM,
+#line 28480
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28479
+            .ability = ABILITY_ROCK_HEAD,
+#line 28478
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28481
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28482
                 MOVE_HEAD_SMASH,
                 MOVE_DRAGON_CLAW,
                 MOVE_PLAY_ROUGH,
@@ -70736,22 +70782,22 @@
             },
         },
     },
-#line 28467
+#line 28487
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_9] =
     {
-#line 28468
+#line 28488
         .trainerName = _("Grunt"),
-#line 28469
+#line 28489
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28470
+#line 28490
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28471
+#line 28491
         .gender = TRAINER_GENDER_MALE,
-#line 28472
+#line 28492
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28473
+#line 28493
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28474
+#line 28494
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70759,23 +70805,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28476
+#line 28496
             .species = SPECIES_CROBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28476
+#line 28496
             .heldItem = ITEM_LEFTOVERS,
-#line 28479
+#line 28499
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28478
+#line 28498
             .ability = ABILITY_INFILTRATOR,
-#line 28477
+#line 28497
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28480
+#line 28500
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28481
+#line 28501
                 MOVE_HYPNOSIS,
                 MOVE_CROSS_POISON,
                 MOVE_U_TURN,
@@ -70783,23 +70829,23 @@
             },
             },
             {
-#line 28486
+#line 28506
             .species = SPECIES_REUNICLUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28486
+#line 28506
             .heldItem = ITEM_LIFE_ORB,
-#line 28489
+#line 28509
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28488
+#line 28508
             .ability = ABILITY_MAGIC_GUARD,
-#line 28487
+#line 28507
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28490
+#line 28510
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28491
+#line 28511
                 MOVE_PSYSHOCK,
                 MOVE_SHADOW_BALL,
                 MOVE_DAZZLING_GLEAM,
@@ -70807,23 +70853,23 @@
             },
             },
             {
-#line 28496
+#line 28516
             .species = SPECIES_SHIFTRY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28496
+#line 28516
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 28499
+#line 28519
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28498
+#line 28518
             .ability = ABILITY_WIND_RIDER,
-#line 28497
+#line 28517
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28500
+#line 28520
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28501
+#line 28521
                 MOVE_SILVER_WIND,
                 MOVE_OMINOUS_WIND,
                 MOVE_HEAT_WAVE,
@@ -70831,23 +70877,23 @@
             },
             },
             {
-#line 28506
+#line 28526
             .species = SPECIES_DUSCLOPS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28506
+#line 28526
             .heldItem = ITEM_EVIOLITE,
-#line 28509
+#line 28529
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28508
+#line 28528
             .ability = ABILITY_SHADOW_TAG,
-#line 28507
+#line 28527
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28510
+#line 28530
             .nature = NATURE_IMPISH,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28511
+#line 28531
                 MOVE_PAIN_SPLIT,
                 MOVE_WILL_O_WISP,
                 MOVE_CONFUSE_RAY,
@@ -70855,23 +70901,23 @@
             },
             },
             {
-#line 28516
+#line 28536
             .species = SPECIES_RUNERIGUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28516
+#line 28536
             .heldItem = ITEM_CHESTO_BERRY,
-#line 28519
+#line 28539
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28518
+#line 28538
             .ability = ABILITY_WANDERING_SPIRIT,
-#line 28517
+#line 28537
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28520
+#line 28540
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28521
+#line 28541
                 MOVE_AMNESIA,
                 MOVE_IRON_DEFENSE,
                 MOVE_POWER_TRIP,
@@ -70880,22 +70926,22 @@
             },
         },
     },
-#line 28526
+#line 28546
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_10] =
     {
-#line 28527
+#line 28547
         .trainerName = _("Grunt"),
-#line 28528
+#line 28548
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28529
+#line 28549
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28530
+#line 28550
         .gender = TRAINER_GENDER_FEMALE,
-#line 28531
+#line 28551
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28532
+#line 28552
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28533
+#line 28553
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70903,23 +70949,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28535
+#line 28555
             .species = SPECIES_GENGAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28535
+#line 28555
             .heldItem = ITEM_FOCUS_SASH,
-#line 28538
+#line 28558
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28537
+#line 28557
             .ability = ABILITY_SHADOW_TAG,
-#line 28536
+#line 28556
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28539
+#line 28559
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28540
+#line 28560
                 MOVE_POISON_GAS,
                 MOVE_VENOM_DRENCH,
                 MOVE_HEX,
@@ -70927,23 +70973,23 @@
             },
             },
             {
-#line 28545
+#line 28565
             .species = SPECIES_TREVENANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28545
+#line 28565
             .heldItem = ITEM_SCOPE_LENS,
-#line 28548
+#line 28568
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28547
+#line 28567
             .ability = ABILITY_SHADOW_TAG,
-#line 28546
+#line 28566
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28549
+#line 28569
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28550
+#line 28570
                 MOVE_LEAF_BLADE,
                 MOVE_SHADOW_CLAW,
                 MOVE_FORESTS_CURSE,
@@ -70952,22 +70998,22 @@
             },
         },
     },
-#line 28555
+#line 28575
     [DIFFICULTY_NORMAL][TRAINER_LIZA] =
     {
-#line 28556
+#line 28576
         .trainerName = _("Liza"),
-#line 28557
+#line 28577
         .trainerClass = TRAINER_CLASS_LEADER,
-#line 28558
+#line 28578
         .trainerPic = TRAINER_PIC_LIZA,
-#line 28559
+#line 28579
         .gender = TRAINER_GENDER_MALE,
-#line 28560
+#line 28580
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 28561
+#line 28581
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28562
+#line 28582
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -70975,63 +71021,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28564
+#line 28584
             .species = SPECIES_TAPU_LELE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28564
+#line 28584
             .heldItem = ITEM_ASSAULT_VEST,
-#line 28567
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28566
-            .ability = ABILITY_PSYCHIC_SURGE,
-#line 28565
-            .lvl = 80,
-            .ball = POKEBALL_COUNT,
-#line 28568
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28569
-                MOVE_MOONBLAST,
-                MOVE_EXPANDING_FORCE,
-                MOVE_NATURES_MADNESS,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-            {
-#line 28574
-            .species = SPECIES_ARMAROUGE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28574
-            .heldItem = ITEM_WHITE_HERB,
-#line 28577
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28576
-            .ability = ABILITY_MEGA_LAUNCHER,
-#line 28575
-            .lvl = 80,
-            .ball = POKEBALL_COUNT,
-#line 28578
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28579
-                MOVE_ARMOR_CANNON,
-                MOVE_TERRAIN_PULSE,
-                MOVE_HEAL_PULSE,
-                MOVE_AURA_SPHERE,
-            },
-            },
-            {
-#line 28584
-            .species = SPECIES_LATIAS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28584
-            .heldItem = ITEM_LATIASITE,
 #line 28587
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28586
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_PSYCHIC_SURGE,
 #line 28585
             .lvl = 80,
             .ball = POKEBALL_COUNT,
@@ -71040,6 +71038,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28589
+                MOVE_MOONBLAST,
+                MOVE_EXPANDING_FORCE,
+                MOVE_NATURES_MADNESS,
+                MOVE_FOCUS_BLAST,
+            },
+            },
+            {
+#line 28594
+            .species = SPECIES_ARMAROUGE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28594
+            .heldItem = ITEM_WHITE_HERB,
+#line 28597
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28596
+            .ability = ABILITY_MEGA_LAUNCHER,
+#line 28595
+            .lvl = 80,
+            .ball = POKEBALL_COUNT,
+#line 28598
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28599
+                MOVE_ARMOR_CANNON,
+                MOVE_TERRAIN_PULSE,
+                MOVE_HEAL_PULSE,
+                MOVE_AURA_SPHERE,
+            },
+            },
+            {
+#line 28604
+            .species = SPECIES_LATIAS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28604
+            .heldItem = ITEM_LATIASITE,
+#line 28607
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28606
+            .ability = ABILITY_LEVITATE,
+#line 28605
+            .lvl = 80,
+            .ball = POKEBALL_COUNT,
+#line 28608
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28609
                 MOVE_DRAGON_PULSE,
                 MOVE_MYSTICAL_FIRE,
                 MOVE_MIST_BALL,
@@ -71048,22 +71094,22 @@
             },
         },
     },
-#line 28594
+#line 28614
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_15] =
     {
-#line 28595
+#line 28615
         .trainerName = _("Grunt"),
-#line 28596
+#line 28616
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28597
+#line 28617
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28598
+#line 28618
         .gender = TRAINER_GENDER_MALE,
-#line 28599
+#line 28619
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28600
+#line 28620
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28601
+#line 28621
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71071,23 +71117,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28603
+#line 28623
             .species = SPECIES_AGGRON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28603
+#line 28623
             .heldItem = ITEM_COVERT_CLOAK,
-#line 28606
+#line 28626
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 28605
+#line 28625
             .ability = ABILITY_STURDY,
-#line 28604
+#line 28624
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28607
+#line 28627
             .nature = NATURE_BRAVE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28608
+#line 28628
                 MOVE_METAL_BURST,
                 MOVE_IRON_TAIL,
                 MOVE_STEALTH_ROCK,
@@ -71095,63 +71141,15 @@
             },
             },
             {
-#line 28613
+#line 28633
             .species = SPECIES_ORBEETLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28613
+#line 28633
             .heldItem = ITEM_LEFTOVERS,
-#line 28616
-            .iv = TRAINER_PARTY_IVS(31, 0, 31, 31, 31, 31),
-#line 28615
-            .ability = ABILITY_TINTED_LENS,
-#line 28614
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28617
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28618
-                MOVE_COSMIC_POWER,
-                MOVE_STORED_POWER,
-                MOVE_BUG_BUZZ,
-                MOVE_RECOVER,
-            },
-            },
-            {
-#line 28623
-            .species = SPECIES_SKUNTANK,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28623
-            .heldItem = ITEM_ROWAP_BERRY,
-#line 28626
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28625
-            .ability = ABILITY_AFTERMATH,
-#line 28624
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28627
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28628
-                MOVE_EXPLOSION,
-                MOVE_KNOCK_OFF,
-                MOVE_POISON_JAB,
-                MOVE_PLAY_ROUGH,
-            },
-            },
-            {
-#line 28633
-            .species = SPECIES_THIEVUL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28633
-            .heldItem = ITEM_LIFE_ORB,
 #line 28636
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+            .iv = TRAINER_PARTY_IVS(31, 0, 31, 31, 31, 31),
 #line 28635
-            .ability = ABILITY_STAKEOUT,
+            .ability = ABILITY_TINTED_LENS,
 #line 28634
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -71160,22 +71158,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28638
-                MOVE_DARK_PULSE,
-                MOVE_PSYCHIC,
-                MOVE_ALLURING_VOICE,
-                MOVE_NASTY_PLOT,
+                MOVE_COSMIC_POWER,
+                MOVE_STORED_POWER,
+                MOVE_BUG_BUZZ,
+                MOVE_RECOVER,
             },
             },
             {
 #line 28643
-            .species = SPECIES_HITMONLEE,
+            .species = SPECIES_SKUNTANK,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 28643
-            .heldItem = ITEM_WHITE_HERB,
+            .heldItem = ITEM_ROWAP_BERRY,
 #line 28646
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28645
-            .ability = ABILITY_UNBURDEN,
+            .ability = ABILITY_AFTERMATH,
 #line 28644
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -71184,6 +71182,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28648
+                MOVE_EXPLOSION,
+                MOVE_KNOCK_OFF,
+                MOVE_POISON_JAB,
+                MOVE_PLAY_ROUGH,
+            },
+            },
+            {
+#line 28653
+            .species = SPECIES_THIEVUL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28653
+            .heldItem = ITEM_LIFE_ORB,
+#line 28656
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28655
+            .ability = ABILITY_STAKEOUT,
+#line 28654
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28657
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28658
+                MOVE_DARK_PULSE,
+                MOVE_PSYCHIC,
+                MOVE_ALLURING_VOICE,
+                MOVE_NASTY_PLOT,
+            },
+            },
+            {
+#line 28663
+            .species = SPECIES_HITMONLEE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28663
+            .heldItem = ITEM_WHITE_HERB,
+#line 28666
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28665
+            .ability = ABILITY_UNBURDEN,
+#line 28664
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28667
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28668
                 MOVE_CLOSE_COMBAT,
                 MOVE_STONE_EDGE,
                 MOVE_BLAZE_KICK,
@@ -71192,22 +71238,22 @@
             },
         },
     },
-#line 28653
+#line 28673
     [DIFFICULTY_NORMAL][TRAINER_FALLS_GRUNT_16] =
     {
-#line 28654
+#line 28674
         .trainerName = _("Grunt"),
-#line 28655
+#line 28675
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28656
+#line 28676
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28657
+#line 28677
         .gender = TRAINER_GENDER_FEMALE,
-#line 28658
+#line 28678
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28659
+#line 28679
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28660
+#line 28680
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71215,23 +71261,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28662
+#line 28682
             .species = SPECIES_AERODACTYL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28662
+#line 28682
             .heldItem = ITEM_FOCUS_SASH,
-#line 28665
+#line 28685
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28664
+#line 28684
             .ability = ABILITY_ROCK_HEAD,
-#line 28663
+#line 28683
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28666
+#line 28686
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28667
+#line 28687
                 MOVE_STEALTH_ROCK,
                 MOVE_ROCK_SLIDE,
                 MOVE_SKY_ATTACK,
@@ -71239,63 +71285,15 @@
             },
             },
             {
-#line 28672
+#line 28692
             .species = SPECIES_MUK_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28672
+#line 28692
             .heldItem = ITEM_LIECHI_BERRY,
-#line 28675
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28674
-            .ability = ABILITY_GLUTTONY,
-#line 28673
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28676
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28677
-                MOVE_GUNK_SHOT,
-                MOVE_KNOCK_OFF,
-                MOVE_EXPLOSION,
-                MOVE_ICE_PUNCH,
-            },
-            },
-            {
-#line 28682
-            .species = SPECIES_LURANTIS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28682
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 28685
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28684
-            .ability = ABILITY_CONTRARY,
-#line 28683
-            .lvl = 46,
-            .ball = POKEBALL_COUNT,
-#line 28686
-            .nature = NATURE_HASTY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28687
-                MOVE_SUPERPOWER,
-                MOVE_LEAF_STORM,
-                MOVE_PSYCHO_CUT,
-                MOVE_ROCK_SLIDE,
-            },
-            },
-            {
-#line 28692
-            .species = SPECIES_GOLURK,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28692
-            .heldItem = ITEM_FOCUS_BAND,
 #line 28695
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28694
-            .ability = ABILITY_NO_GUARD,
+            .ability = ABILITY_GLUTTONY,
 #line 28693
             .lvl = 46,
             .ball = POKEBALL_COUNT,
@@ -71304,6 +71302,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28697
+                MOVE_GUNK_SHOT,
+                MOVE_KNOCK_OFF,
+                MOVE_EXPLOSION,
+                MOVE_ICE_PUNCH,
+            },
+            },
+            {
+#line 28702
+            .species = SPECIES_LURANTIS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28702
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 28705
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28704
+            .ability = ABILITY_CONTRARY,
+#line 28703
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28706
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28707
+                MOVE_SUPERPOWER,
+                MOVE_LEAF_STORM,
+                MOVE_PSYCHO_CUT,
+                MOVE_ROCK_SLIDE,
+            },
+            },
+            {
+#line 28712
+            .species = SPECIES_GOLURK,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28712
+            .heldItem = ITEM_FOCUS_BAND,
+#line 28715
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28714
+            .ability = ABILITY_NO_GUARD,
+#line 28713
+            .lvl = 46,
+            .ball = POKEBALL_COUNT,
+#line 28716
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28717
                 MOVE_DYNAMIC_PUNCH,
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_STONE_EDGE,
@@ -71311,23 +71357,23 @@
             },
             },
             {
-#line 28702
+#line 28722
             .species = SPECIES_LICKILICKY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28702
+#line 28722
             .heldItem = ITEM_BERSERK_GENE,
-#line 28705
+#line 28725
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28704
+#line 28724
             .ability = ABILITY_OWN_TEMPO,
-#line 28703
+#line 28723
             .lvl = 46,
             .ball = POKEBALL_COUNT,
-#line 28706
+#line 28726
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28707
+#line 28727
                 MOVE_BODY_SLAM,
                 MOVE_ZEN_HEADBUTT,
                 MOVE_AQUA_TAIL,
@@ -71336,22 +71382,22 @@
             },
         },
     },
-#line 28712
+#line 28732
     [DIFFICULTY_NORMAL][TRAINER_ARCHIE_PYRE] =
     {
-#line 28713
+#line 28733
         .trainerName = _("Archie"),
-#line 28714
+#line 28734
         .trainerClass = TRAINER_CLASS_AQUA_LEADER,
-#line 28715
+#line 28735
         .trainerPic = TRAINER_PIC_AQUA_LEADER_ARCHIE,
-#line 28716
+#line 28736
         .gender = TRAINER_GENDER_MALE,
-#line 28717
+#line 28737
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 28718
+#line 28738
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28719
+#line 28739
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71359,23 +71405,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28721
+#line 28741
             .species = SPECIES_KINGDRA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28721
+#line 28741
             .heldItem = ITEM_WHITE_HERB,
-#line 28724
+#line 28744
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28723
+#line 28743
             .ability = ABILITY_SWIFT_SWIM,
-#line 28722
+#line 28742
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28725
+#line 28745
             .nature = NATURE_MILD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28726
+#line 28746
                 MOVE_DRACO_METEOR,
                 MOVE_WAVE_CRASH,
                 MOVE_HURRICANE,
@@ -71383,23 +71429,23 @@
             },
             },
             {
-#line 28731
+#line 28751
             .species = SPECIES_KARTANA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28731
+#line 28751
             .heldItem = ITEM_SCOPE_LENS,
-#line 28734
+#line 28754
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28733
+#line 28753
             .ability = ABILITY_SHARPNESS,
-#line 28732
+#line 28752
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28735
+#line 28755
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28736
+#line 28756
                 MOVE_LEAF_BLADE,
                 MOVE_SACRED_SWORD,
                 MOVE_BEHEMOTH_BLADE,
@@ -71407,23 +71453,23 @@
             },
             },
             {
-#line 28741
+#line 28761
             .species = SPECIES_RAIKOU,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28741
+#line 28761
             .heldItem = ITEM_LIFE_ORB,
-#line 28744
+#line 28764
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28743
+#line 28763
             .ability = ABILITY_INNER_FOCUS,
-#line 28742
+#line 28762
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28745
+#line 28765
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28746
+#line 28766
                 MOVE_THUNDER,
                 MOVE_CHARGE_BEAM,
                 MOVE_WEATHER_BALL,
@@ -71431,23 +71477,23 @@
             },
             },
             {
-#line 28751
+#line 28771
             .species = SPECIES_SUICUNE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28751
+#line 28771
             .heldItem = ITEM_LEFTOVERS,
-#line 28754
+#line 28774
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28753
+#line 28773
             .ability = ABILITY_INNER_FOCUS,
-#line 28752
+#line 28772
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28755
+#line 28775
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28756
+#line 28776
                 MOVE_SCALD,
                 MOVE_CALM_MIND,
                 MOVE_SUBSTITUTE,
@@ -71455,23 +71501,23 @@
             },
             },
             {
-#line 28761
+#line 28781
             .species = SPECIES_DREDNAW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28761
+#line 28781
             .heldItem = ITEM_SITRUS_BERRY,
-#line 28764
+#line 28784
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28763
+#line 28783
             .ability = ABILITY_SWIFT_SWIM,
-#line 28762
+#line 28782
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28765
+#line 28785
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28766
+#line 28786
                 MOVE_WAVE_CRASH,
                 MOVE_HEAD_SMASH,
                 MOVE_SWORDS_DANCE,
@@ -71479,23 +71525,23 @@
             },
             },
             {
-#line 28771
+#line 28791
             .species = SPECIES_DRAGALGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28771
+#line 28791
             .heldItem = ITEM_DRAGALGITE,
-#line 28774
+#line 28794
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28773
+#line 28793
             .ability = ABILITY_ADAPTABILITY,
-#line 28772
+#line 28792
             .lvl = 69,
             .ball = POKEBALL_COUNT,
-#line 28775
+#line 28795
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28776
+#line 28796
                 MOVE_SLUDGE_WAVE,
                 MOVE_DRAGON_PULSE,
                 MOVE_THUNDER,
@@ -71504,22 +71550,22 @@
             },
         },
     },
-#line 28781
+#line 28801
     [DIFFICULTY_NORMAL][TRAINER_WALLACE_1] =
     {
-#line 28782
+#line 28802
         .trainerName = _("Wallace"),
-#line 28783
+#line 28803
         .trainerClass = TRAINER_CLASS_LEADER,
-#line 28784
+#line 28804
         .trainerPic = TRAINER_PIC_CHAMPION_WALLACE,
-#line 28785
+#line 28805
         .gender = TRAINER_GENDER_MALE,
-#line 28786
+#line 28806
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 28787
+#line 28807
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28788
+#line 28808
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71527,23 +71573,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28790
+#line 28810
             .species = SPECIES_BARRASKEWDA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28790
+#line 28810
             .heldItem = ITEM_FOCUS_SASH,
-#line 28793
+#line 28813
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28792
+#line 28812
             .ability = ABILITY_SWIFT_SWIM,
-#line 28791
+#line 28811
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28794
+#line 28814
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28795
+#line 28815
                 MOVE_LIQUIDATION,
                 MOVE_DRILL_RUN,
                 MOVE_POISON_JAB,
@@ -71551,23 +71597,23 @@
             },
             },
             {
-#line 28800
+#line 28820
             .species = SPECIES_URSHIFU_RAPID_STRIKE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28800
+#line 28820
             .heldItem = ITEM_WHITE_HERB,
-#line 28803
+#line 28823
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28802
+#line 28822
             .ability = ABILITY_UNSEEN_FIST,
-#line 28801
+#line 28821
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28804
+#line 28824
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28805
+#line 28825
                 MOVE_SURGING_STRIKES,
                 MOVE_CLOSE_COMBAT,
                 MOVE_POISON_JAB,
@@ -71575,44 +71621,44 @@
             },
             },
             {
-#line 28810
+#line 28830
             .species = SPECIES_DRACOVISH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28810
+#line 28830
             .heldItem = ITEM_CHOICE_SCARF,
-#line 28813
+#line 28833
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28812
+#line 28832
             .ability = ABILITY_STRONG_JAW,
-#line 28811
+#line 28831
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28814
+#line 28834
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28815
+#line 28835
                 MOVE_FISHIOUS_REND,
             },
             },
             {
-#line 28817
+#line 28837
             .species = SPECIES_MILOTIC,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28817
+#line 28837
             .heldItem = ITEM_FLAME_ORB,
-#line 28820
+#line 28840
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28819
+#line 28839
             .ability = ABILITY_MARVEL_SCALE,
-#line 28818
+#line 28838
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28821
+#line 28841
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28822
+#line 28842
                 MOVE_SCALD,
                 MOVE_ICE_BEAM,
                 MOVE_RECOVER,
@@ -71620,23 +71666,23 @@
             },
             },
             {
-#line 28827
+#line 28847
             .species = SPECIES_CRAWDAUNT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28827
+#line 28847
             .heldItem = ITEM_WATER_GEM,
-#line 28830
+#line 28850
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28829
+#line 28849
             .ability = ABILITY_ADAPTABILITY,
-#line 28828
+#line 28848
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28831
+#line 28851
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28832
+#line 28852
                 MOVE_DRAGON_DANCE,
                 MOVE_CRABHAMMER,
                 MOVE_CRUNCH,
@@ -71644,23 +71690,23 @@
             },
             },
             {
-#line 28837
+#line 28857
             .species = SPECIES_TATSUGIRI_STRETCHY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28837
+#line 28857
             .heldItem = ITEM_TATSUGIRINITE,
-#line 28840
+#line 28860
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28839
+#line 28859
             .ability = ABILITY_STORM_DRAIN,
-#line 28838
+#line 28858
             .lvl = 92,
             .ball = POKEBALL_COUNT,
-#line 28841
+#line 28861
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28842
+#line 28862
                 MOVE_HYDRO_PUMP,
                 MOVE_ICE_BEAM,
                 MOVE_NASTY_PLOT,
@@ -71669,24 +71715,24 @@
             },
         },
     },
-#line 28847
+#line 28867
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_1] =
     {
-#line 28848
+#line 28868
         .trainerName = _("Grunt"),
-#line 28849
+#line 28869
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28850
+#line 28870
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28851
+#line 28871
         .gender = TRAINER_GENDER_MALE,
-#line 28852
+#line 28872
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28853
+#line 28873
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28854
+#line 28874
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 28855
+#line 28875
         .startingStatus = { .electricTerrain = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71694,59 +71740,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28857
+#line 28877
             .species = SPECIES_PORYGON_Z,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28857
+#line 28877
             .heldItem = ITEM_FOCUS_BAND,
-#line 28860
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28859
-            .ability = ABILITY_SURGE_SURFER,
-#line 28858
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 28861
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28862
-                MOVE_DISCHARGE,
-                MOVE_TRI_ATTACK,
-                MOVE_ICE_BEAM,
-                MOVE_PSYSHOCK,
-            },
-            },
-            {
-#line 28867
-            .species = SPECIES_LANTURN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28867
-            .heldItem = ITEM_LEFTOVERS,
-#line 28870
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28869
-            .ability = ABILITY_SURGE_SURFER,
-#line 28868
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 28871
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28872
-                MOVE_DISCHARGE,
-                MOVE_MUDDY_WATER,
-                MOVE_ICE_BEAM,
-                MOVE_THUNDERBOLT,
-            },
-            },
-            {
-#line 28877
-            .species = SPECIES_RAICHU_ALOLA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28877
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 28880
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28879
@@ -71755,10 +71753,58 @@
             .lvl = 86,
             .ball = POKEBALL_COUNT,
 #line 28881
-            .nature = NATURE_MODEST,
+            .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28882
+                MOVE_DISCHARGE,
+                MOVE_TRI_ATTACK,
+                MOVE_ICE_BEAM,
+                MOVE_PSYSHOCK,
+            },
+            },
+            {
+#line 28887
+            .species = SPECIES_LANTURN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28887
+            .heldItem = ITEM_LEFTOVERS,
+#line 28890
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28889
+            .ability = ABILITY_SURGE_SURFER,
+#line 28888
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 28891
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28892
+                MOVE_DISCHARGE,
+                MOVE_MUDDY_WATER,
+                MOVE_ICE_BEAM,
+                MOVE_THUNDERBOLT,
+            },
+            },
+            {
+#line 28897
+            .species = SPECIES_RAICHU_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28897
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 28900
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28899
+            .ability = ABILITY_SURGE_SURFER,
+#line 28898
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 28901
+            .nature = NATURE_MODEST,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28902
                 MOVE_DISCHARGE,
                 MOVE_PSYCHIC,
                 MOVE_FOCUS_BLAST,
@@ -71767,24 +71813,24 @@
             },
         },
     },
-#line 28887
+#line 28907
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_2] =
     {
-#line 28888
+#line 28908
         .trainerName = _("Grunt"),
-#line 28889
+#line 28909
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28890
+#line 28910
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 28891
+#line 28911
         .gender = TRAINER_GENDER_FEMALE,
-#line 28892
+#line 28912
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28893
+#line 28913
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28894
+#line 28914
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 28895
+#line 28915
         .startingStatus = { .electricTerrain = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -71792,23 +71838,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28897
+#line 28917
             .species = SPECIES_ELECTIVIRE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28897
+#line 28917
             .heldItem = ITEM_SHUCA_BERRY,
-#line 28900
+#line 28920
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28899
+#line 28919
             .ability = ABILITY_MOTOR_DRIVE,
-#line 28898
+#line 28918
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 28901
+#line 28921
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28902
+#line 28922
                 MOVE_VOLT_TACKLE,
                 MOVE_FIRE_PUNCH,
                 MOVE_ICE_PUNCH,
@@ -71816,23 +71862,23 @@
             },
             },
             {
-#line 28907
+#line 28927
             .species = SPECIES_PINCURCHIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28907
+#line 28927
             .heldItem = ITEM_QUICK_CLAW,
-#line 28910
+#line 28930
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28909
+#line 28929
             .ability = ABILITY_LIGHTNING_ROD,
-#line 28908
+#line 28928
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 28911
+#line 28931
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28912
+#line 28932
                 MOVE_RISING_VOLTAGE,
                 MOVE_MUDDY_WATER,
                 MOVE_PAIN_SPLIT,
@@ -71840,65 +71886,15 @@
             },
             },
             {
-#line 28917
+#line 28937
             .species = SPECIES_KILOWATTREL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28917
+#line 28937
             .heldItem = ITEM_FOCUS_BAND,
-#line 28920
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28919
-            .ability = ABILITY_VOLT_ABSORB,
-#line 28918
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 28921
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28922
-                MOVE_RISING_VOLTAGE,
-                MOVE_HURRICANE,
-                MOVE_ENDEAVOR,
-                MOVE_HEAT_WAVE,
-            },
-            },
-        },
-    },
-#line 28927
-    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_3] =
-    {
-#line 28928
-        .trainerName = _("Grunt"),
-#line 28929
-        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 28930
-        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 28931
-        .gender = TRAINER_GENDER_MALE,
-#line 28932
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 28933
-        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28934
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 28935
-        .startingStatus = { .electricTerrain = TRUE, },
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 5,
-        .party = (const struct TrainerMon[])
-        {
-            {
-#line 28937
-            .species = SPECIES_VIKAVOLT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28937
-            .heldItem = ITEM_BRIGHTPOWDER,
 #line 28940
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28939
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_VOLT_ABSORB,
 #line 28938
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -71908,29 +71904,79 @@
             .moves = {
 #line 28942
                 MOVE_RISING_VOLTAGE,
+                MOVE_HURRICANE,
+                MOVE_ENDEAVOR,
+                MOVE_HEAT_WAVE,
+            },
+            },
+        },
+    },
+#line 28947
+    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_3] =
+    {
+#line 28948
+        .trainerName = _("Grunt"),
+#line 28949
+        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
+#line 28950
+        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
+#line 28951
+        .gender = TRAINER_GENDER_MALE,
+#line 28952
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
+#line 28953
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 28954
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
+#line 28955
+        .startingStatus = { .electricTerrain = TRUE, },
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 5,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 28957
+            .species = SPECIES_VIKAVOLT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28957
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 28960
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28959
+            .ability = ABILITY_LEVITATE,
+#line 28958
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 28961
+            .nature = NATURE_MODEST,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28962
+                MOVE_RISING_VOLTAGE,
                 MOVE_STICKY_WEB,
                 MOVE_ENERGY_BALL,
                 MOVE_BUG_BUZZ,
             },
             },
             {
-#line 28947
+#line 28967
             .species = SPECIES_DRAMPA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28947
+#line 28967
             .heldItem = ITEM_LIFE_ORB,
-#line 28950
+#line 28970
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28949
+#line 28969
             .ability = ABILITY_SURGE_SURFER,
-#line 28948
+#line 28968
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 28951
+#line 28971
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 28952
+#line 28972
                 MOVE_DRAGON_PULSE,
                 MOVE_BOOMBURST,
                 MOVE_THUNDERBOLT,
@@ -71938,63 +71984,15 @@
             },
             },
             {
-#line 28957
+#line 28977
             .species = SPECIES_AMPHAROS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28957
+#line 28977
             .heldItem = ITEM_SHUCA_BERRY,
-#line 28960
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28959
-            .ability = ABILITY_STATIC,
-#line 28958
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 28961
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28962
-                MOVE_RISING_VOLTAGE,
-                MOVE_FOCUS_BLAST,
-                MOVE_POWER_GEM,
-                MOVE_CONFUSE_RAY,
-            },
-            },
-            {
-#line 28967
-            .species = SPECIES_RAMPARDOS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28967
-            .heldItem = ITEM_FOCUS_BAND,
-#line 28970
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28969
-            .ability = ABILITY_ROCK_HEAD,
-#line 28968
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 28971
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 28972
-                MOVE_HEAD_SMASH,
-                MOVE_SUBMISSION,
-                MOVE_SUPERCELL_SLAM,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 28977
-            .species = SPECIES_GOTHITELLE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28977
-            .heldItem = ITEM_LEFTOVERS,
 #line 28980
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 28979
-            .ability = ABILITY_SHADOW_TAG,
+            .ability = ABILITY_STATIC,
 #line 28978
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -72003,6 +72001,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 28982
+                MOVE_RISING_VOLTAGE,
+                MOVE_FOCUS_BLAST,
+                MOVE_POWER_GEM,
+                MOVE_CONFUSE_RAY,
+            },
+            },
+            {
+#line 28987
+            .species = SPECIES_RAMPARDOS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28987
+            .heldItem = ITEM_FOCUS_BAND,
+#line 28990
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28989
+            .ability = ABILITY_ROCK_HEAD,
+#line 28988
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 28991
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 28992
+                MOVE_HEAD_SMASH,
+                MOVE_SUBMISSION,
+                MOVE_SUPERCELL_SLAM,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 28997
+            .species = SPECIES_GOTHITELLE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 28997
+            .heldItem = ITEM_LEFTOVERS,
+#line 29000
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 28999
+            .ability = ABILITY_SHADOW_TAG,
+#line 28998
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29001
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29002
                 MOVE_CALM_MIND,
                 MOVE_THUNDERBOLT,
                 MOVE_PSYSHOCK,
@@ -72011,22 +72057,22 @@
             },
         },
     },
-#line 28987
+#line 29007
     [DIFFICULTY_NORMAL][TRAINER_ANGELO] =
     {
-#line 28988
+#line 29008
         .trainerName = _("ANGELO"),
-#line 28989
+#line 29009
         .trainerClass = TRAINER_CLASS_BUG_MANIAC,
-#line 28990
+#line 29010
         .trainerPic = TRAINER_PIC_BUG_MANIAC,
-#line 28991
+#line 29011
         .gender = TRAINER_GENDER_MALE,
-#line 28992
+#line 29012
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_SUSPICIOUS,
-#line 28993
+#line 29013
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 28994
+#line 29014
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72034,23 +72080,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 28996
+#line 29016
             .species = SPECIES_CHARJABUG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 28996
+#line 29016
             .heldItem = ITEM_EVIOLITE,
-#line 28999
+#line 29019
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 28998
+#line 29018
             .ability = ABILITY_BATTERY,
-#line 28997
+#line 29017
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 29000
+#line 29020
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29001
+#line 29021
                 MOVE_X_SCISSOR,
                 MOVE_SUPERCELL_SLAM,
                 MOVE_STICKY_WEB,
@@ -72058,23 +72104,23 @@
             },
             },
             {
-#line 29006
+#line 29026
             .species = SPECIES_GALVANTULA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29006
+#line 29026
             .heldItem = ITEM_LIFE_ORB,
-#line 29009
+#line 29029
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29008
+#line 29028
             .ability = ABILITY_COMPOUND_EYES,
-#line 29007
+#line 29027
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 29010
+#line 29030
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29011
+#line 29031
                 MOVE_THUNDER,
                 MOVE_ENERGY_BALL,
                 MOVE_BUG_BUZZ,
@@ -72082,23 +72128,23 @@
             },
             },
             {
-#line 29016
+#line 29036
             .species = SPECIES_ILLUMISE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29016
+#line 29036
             .heldItem = ITEM_FOCUS_SASH,
-#line 29019
+#line 29039
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29018
+#line 29038
             .ability = ABILITY_TINTED_LENS,
-#line 29017
+#line 29037
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 29020
+#line 29040
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29021
+#line 29041
                 MOVE_THUNDERBOLT,
                 MOVE_GIGA_DRAIN,
                 MOVE_BUG_BUZZ,
@@ -72106,23 +72152,23 @@
             },
             },
             {
-#line 29026
+#line 29046
             .species = SPECIES_VOLBEAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29026
+#line 29046
             .heldItem = ITEM_FOCUS_SASH,
-#line 29029
+#line 29049
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29028
+#line 29048
             .ability = ABILITY_SWARM,
-#line 29027
+#line 29047
             .lvl = 35,
             .ball = POKEBALL_COUNT,
-#line 29030
+#line 29050
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29031
+#line 29051
                 MOVE_THUNDER_PUNCH,
                 MOVE_ICE_PUNCH,
                 MOVE_LEECH_LIFE,
@@ -72131,22 +72177,22 @@
             },
         },
     },
-#line 29036
+#line 29056
     [DIFFICULTY_NORMAL][TRAINER_DARIUS] =
     {
-#line 29037
+#line 29057
         .trainerName = _("DARIUS"),
-#line 29038
+#line 29058
         .trainerClass = TRAINER_CLASS_BIRD_KEEPER,
-#line 29039
+#line 29059
         .trainerPic = TRAINER_PIC_BIRD_KEEPER,
-#line 29040
+#line 29060
         .gender = TRAINER_GENDER_MALE,
-#line 29041
+#line 29061
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 29042
+#line 29062
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29043
+#line 29063
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72154,23 +72200,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29045
+#line 29065
             .species = SPECIES_KILOWATTREL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29045
+#line 29065
             .heldItem = ITEM_FOCUS_SASH,
-#line 29048
+#line 29068
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29047
+#line 29067
             .ability = ABILITY_COMPETITIVE,
-#line 29046
+#line 29066
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 29049
+#line 29069
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29050
+#line 29070
                 MOVE_BOLT_BEAK,
                 MOVE_HURRICANE,
                 MOVE_VOLT_SWITCH,
@@ -72178,23 +72224,23 @@
             },
             },
             {
-#line 29055
+#line 29075
             .species = SPECIES_EMPOLEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29055
+#line 29075
             .heldItem = ITEM_RED_CARD,
-#line 29058
+#line 29078
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29057
+#line 29077
             .ability = ABILITY_COMPETITIVE,
-#line 29056
+#line 29076
             .lvl = 59,
             .ball = POKEBALL_COUNT,
-#line 29059
+#line 29079
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29060
+#line 29080
                 MOVE_HYDRO_PUMP,
                 MOVE_FLASH_CANNON,
                 MOVE_ICE_BEAM,
@@ -72202,63 +72248,15 @@
             },
             },
             {
-#line 29065
+#line 29085
             .species = SPECIES_TOUCANNON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29065
+#line 29085
             .heldItem = ITEM_KINGS_ROCK,
-#line 29068
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29067
-            .ability = ABILITY_SKILL_LINK,
-#line 29066
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 29069
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29070
-                MOVE_ROCK_BLAST,
-                MOVE_BULLET_SEED,
-                MOVE_FURY_ATTACK,
-                MOVE_AGILITY,
-            },
-            },
-            {
-#line 29075
-            .species = SPECIES_HONCHKROW,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29075
-            .heldItem = ITEM_SALAC_BERRY,
-#line 29078
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29077
-            .ability = ABILITY_MOXIE,
-#line 29076
-            .lvl = 59,
-            .ball = POKEBALL_COUNT,
-#line 29079
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29080
-                MOVE_SUCKER_PUNCH,
-                MOVE_SKY_ATTACK,
-                MOVE_SUBSTITUTE,
-                MOVE_NIGHT_SLASH,
-            },
-            },
-            {
-#line 29085
-            .species = SPECIES_GYARADOS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29085
-            .heldItem = ITEM_WACAN_BERRY,
 #line 29088
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29087
-            .ability = ABILITY_MOXIE,
+            .ability = ABILITY_SKILL_LINK,
 #line 29086
             .lvl = 59,
             .ball = POKEBALL_COUNT,
@@ -72267,6 +72265,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29090
+                MOVE_ROCK_BLAST,
+                MOVE_BULLET_SEED,
+                MOVE_FURY_ATTACK,
+                MOVE_AGILITY,
+            },
+            },
+            {
+#line 29095
+            .species = SPECIES_HONCHKROW,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29095
+            .heldItem = ITEM_SALAC_BERRY,
+#line 29098
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29097
+            .ability = ABILITY_MOXIE,
+#line 29096
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 29099
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29100
+                MOVE_SUCKER_PUNCH,
+                MOVE_SKY_ATTACK,
+                MOVE_SUBSTITUTE,
+                MOVE_NIGHT_SLASH,
+            },
+            },
+            {
+#line 29105
+            .species = SPECIES_GYARADOS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29105
+            .heldItem = ITEM_WACAN_BERRY,
+#line 29108
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29107
+            .ability = ABILITY_MOXIE,
+#line 29106
+            .lvl = 59,
+            .ball = POKEBALL_COUNT,
+#line 29109
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29110
                 MOVE_WATERFALL,
                 MOVE_EARTHQUAKE,
                 MOVE_SKY_ATTACK,
@@ -72275,24 +72321,24 @@
             },
         },
     },
-#line 29095
+#line 29115
     [DIFFICULTY_NORMAL][TRAINER_STEVEN] =
     {
-#line 29096
+#line 29116
         .trainerName = _("Chrispy"),
-#line 29097
+#line 29117
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 29098
+#line 29118
         .trainerPic = TRAINER_PIC_PYRAMID_KING_BRANDON,
-#line 29099
+#line 29119
         .gender = TRAINER_GENDER_MALE,
-#line 29100
+#line 29120
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29101
+#line 29121
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29102
+#line 29122
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29103
+#line 29123
         .mugshotColor = MUGSHOT_COLOR_GREEN,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72300,23 +72346,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29105
+#line 29125
             .species = SPECIES_GENESECT_DOUSE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29105
+#line 29125
             .heldItem = ITEM_DOUSE_DRIVE,
-#line 29108
+#line 29128
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29107
+#line 29127
             .ability = ABILITY_DOWNLOAD,
-#line 29106
+#line 29126
             .lvl = 100,
             .ball = POKEBALL_COUNT,
-#line 29109
+#line 29129
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29110
+#line 29130
                 MOVE_BUG_BUZZ,
                 MOVE_TECHNO_BLAST,
                 MOVE_FLASH_CANNON,
@@ -72324,23 +72370,23 @@
             },
             },
             {
-#line 29115
+#line 29135
             .species = SPECIES_REGICE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29115
+#line 29135
             .heldItem = ITEM_LIFE_ORB,
-#line 29118
+#line 29138
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29117
+#line 29137
             .ability = ABILITY_CLEAR_BODY,
-#line 29116
+#line 29136
             .lvl = 100,
             .ball = POKEBALL_COUNT,
-#line 29119
+#line 29139
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29120
+#line 29140
                 MOVE_THUNDER,
                 MOVE_ICE_BEAM,
                 MOVE_EARTH_POWER,
@@ -72348,23 +72394,23 @@
             },
             },
             {
-#line 29125
+#line 29145
             .species = SPECIES_KABUTOPS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29125
+#line 29145
             .heldItem = ITEM_RINDO_BERRY,
-#line 29128
+#line 29148
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29127
+#line 29147
             .ability = ABILITY_SWIFT_SWIM,
-#line 29126
+#line 29146
             .lvl = 100,
             .ball = POKEBALL_COUNT,
-#line 29129
+#line 29149
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29130
+#line 29150
                 MOVE_WAVE_CRASH,
                 MOVE_STONE_EDGE,
                 MOVE_LEECH_LIFE,
@@ -72372,63 +72418,15 @@
             },
             },
             {
-#line 29135
+#line 29155
             .species = SPECIES_ESCAVALIER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29135
+#line 29155
             .heldItem = ITEM_ASSAULT_VEST,
-#line 29138
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29137
-            .ability = ABILITY_SHARPNESS,
-#line 29136
-            .lvl = 100,
-            .ball = POKEBALL_COUNT,
-#line 29139
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29140
-                MOVE_X_SCISSOR,
-                MOVE_AQUA_CUTTER,
-                MOVE_SACRED_SWORD,
-                MOVE_IRON_HEAD,
-            },
-            },
-            {
-#line 29145
-            .species = SPECIES_SIGILYPH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29145
-            .heldItem = ITEM_LIFE_ORB,
-#line 29148
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29147
-            .ability = ABILITY_MAGIC_GUARD,
-#line 29146
-            .lvl = 100,
-            .ball = POKEBALL_COUNT,
-#line 29149
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29150
-                MOVE_HURRICANE,
-                MOVE_PSYSHOCK,
-                MOVE_WEATHER_BALL,
-                MOVE_ICE_BEAM,
-            },
-            },
-            {
-#line 29155
-            .species = SPECIES_YANMEGA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29155
-            .heldItem = ITEM_FOCUS_SASH,
 #line 29158
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29157
-            .ability = ABILITY_TINTED_LENS,
+            .ability = ABILITY_SHARPNESS,
 #line 29156
             .lvl = 100,
             .ball = POKEBALL_COUNT,
@@ -72437,6 +72435,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29160
+                MOVE_X_SCISSOR,
+                MOVE_AQUA_CUTTER,
+                MOVE_SACRED_SWORD,
+                MOVE_IRON_HEAD,
+            },
+            },
+            {
+#line 29165
+            .species = SPECIES_SIGILYPH,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29165
+            .heldItem = ITEM_LIFE_ORB,
+#line 29168
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29167
+            .ability = ABILITY_MAGIC_GUARD,
+#line 29166
+            .lvl = 100,
+            .ball = POKEBALL_COUNT,
+#line 29169
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29170
+                MOVE_HURRICANE,
+                MOVE_PSYSHOCK,
+                MOVE_WEATHER_BALL,
+                MOVE_ICE_BEAM,
+            },
+            },
+            {
+#line 29175
+            .species = SPECIES_YANMEGA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29175
+            .heldItem = ITEM_FOCUS_SASH,
+#line 29178
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29177
+            .ability = ABILITY_TINTED_LENS,
+#line 29176
+            .lvl = 100,
+            .ball = POKEBALL_COUNT,
+#line 29179
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29180
                 MOVE_HURRICANE,
                 MOVE_BUG_BUZZ,
                 MOVE_QUIVER_DANCE,
@@ -72445,22 +72491,22 @@
             },
         },
     },
-#line 29165
+#line 29185
     [DIFFICULTY_NORMAL][TRAINER_ANABEL] =
     {
-#line 29166
+#line 29186
         .trainerName = _("ANABEL"),
-#line 29167
+#line 29187
         .trainerClass = TRAINER_CLASS_SALON_MAIDEN,
-#line 29168
+#line 29188
         .trainerPic = TRAINER_PIC_SALON_MAIDEN_ANABEL,
-#line 29169
+#line 29189
         .gender = TRAINER_GENDER_FEMALE,
-#line 29170
+#line 29190
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29171
+#line 29191
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29172
+#line 29192
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72468,36 +72514,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29174
+#line 29194
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29176
+#line 29196
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29175
+#line 29195
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29177
+#line 29197
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29179
+#line 29199
     [DIFFICULTY_NORMAL][TRAINER_TUCKER] =
     {
-#line 29180
+#line 29200
         .trainerName = _("TUCKER"),
-#line 29181
+#line 29201
         .trainerClass = TRAINER_CLASS_DOME_ACE,
-#line 29182
+#line 29202
         .trainerPic = TRAINER_PIC_DOME_ACE_TUCKER,
-#line 29183
+#line 29203
         .gender = TRAINER_GENDER_MALE,
-#line 29184
+#line 29204
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29185
+#line 29205
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29186
+#line 29206
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72505,36 +72551,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29188
+#line 29208
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29190
+#line 29210
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29189
+#line 29209
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29191
+#line 29211
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29193
+#line 29213
     [DIFFICULTY_NORMAL][TRAINER_SPENSER] =
     {
-#line 29194
+#line 29214
         .trainerName = _("SPENSER"),
-#line 29195
+#line 29215
         .trainerClass = TRAINER_CLASS_PALACE_MAVEN,
-#line 29196
+#line 29216
         .trainerPic = TRAINER_PIC_PALACE_MAVEN_SPENSER,
-#line 29197
+#line 29217
         .gender = TRAINER_GENDER_MALE,
-#line 29198
+#line 29218
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29199
+#line 29219
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29200
+#line 29220
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72542,36 +72588,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29202
+#line 29222
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29204
+#line 29224
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29203
+#line 29223
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29205
+#line 29225
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29207
+#line 29227
     [DIFFICULTY_NORMAL][TRAINER_GRETA] =
     {
-#line 29208
+#line 29228
         .trainerName = _("GRETA"),
-#line 29209
+#line 29229
         .trainerClass = TRAINER_CLASS_ARENA_TYCOON,
-#line 29210
+#line 29230
         .trainerPic = TRAINER_PIC_ARENA_TYCOON_GRETA,
-#line 29211
+#line 29231
         .gender = TRAINER_GENDER_FEMALE,
-#line 29212
+#line 29232
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29213
+#line 29233
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29214
+#line 29234
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72579,36 +72625,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29216
+#line 29236
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29218
+#line 29238
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29217
+#line 29237
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29219
+#line 29239
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29221
+#line 29241
     [DIFFICULTY_NORMAL][TRAINER_NOLAND] =
     {
-#line 29222
+#line 29242
         .trainerName = _("NOLAND"),
-#line 29223
+#line 29243
         .trainerClass = TRAINER_CLASS_FACTORY_HEAD,
-#line 29224
+#line 29244
         .trainerPic = TRAINER_PIC_FACTORY_HEAD_NOLAND,
-#line 29225
+#line 29245
         .gender = TRAINER_GENDER_MALE,
-#line 29226
+#line 29246
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29227
+#line 29247
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29228
+#line 29248
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72616,36 +72662,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29230
+#line 29250
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29232
+#line 29252
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29231
+#line 29251
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29233
+#line 29253
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29235
+#line 29255
     [DIFFICULTY_NORMAL][TRAINER_LUCY] =
     {
-#line 29236
+#line 29256
         .trainerName = _("LUCY"),
-#line 29237
+#line 29257
         .trainerClass = TRAINER_CLASS_PIKE_QUEEN,
-#line 29238
+#line 29258
         .trainerPic = TRAINER_PIC_PIKE_QUEEN_LUCY,
-#line 29239
+#line 29259
         .gender = TRAINER_GENDER_FEMALE,
-#line 29240
+#line 29260
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29241
+#line 29261
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29242
+#line 29262
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72653,36 +72699,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29244
+#line 29264
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29246
+#line 29266
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29245
+#line 29265
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29247
+#line 29267
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29249
+#line 29269
     [DIFFICULTY_NORMAL][TRAINER_BRANDON] =
     {
-#line 29250
+#line 29270
         .trainerName = _("BRANDON"),
-#line 29251
+#line 29271
         .trainerClass = TRAINER_CLASS_PYRAMID_KING,
-#line 29252
+#line 29272
         .trainerPic = TRAINER_PIC_PYRAMID_KING_BRANDON,
-#line 29253
+#line 29273
         .gender = TRAINER_GENDER_MALE,
-#line 29254
+#line 29274
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 29255
+#line 29275
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29256
+#line 29276
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72690,36 +72736,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29258
+#line 29278
             .species = SPECIES_BELDUM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29260
+#line 29280
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 29259
+#line 29279
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 29261
+#line 29281
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 29263
+#line 29283
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_7] =
     {
-#line 29264
+#line 29284
         .trainerName = _("Grunt"),
-#line 29265
+#line 29285
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29266
+#line 29286
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29267
+#line 29287
         .gender = TRAINER_GENDER_MALE,
-#line 29268
+#line 29288
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29269
+#line 29289
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29270
+#line 29290
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72727,59 +72773,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29272
+#line 29292
             .species = SPECIES_AERODACTYL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29272
+#line 29292
             .heldItem = ITEM_FOCUS_SASH,
-#line 29275
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29274
-            .ability = ABILITY_UNNERVE,
-#line 29273
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29276
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29277
-                MOVE_TAILWIND,
-                MOVE_STEALTH_ROCK,
-                MOVE_ROCK_SLIDE,
-                MOVE_SKY_ATTACK,
-            },
-            },
-            {
-#line 29282
-            .species = SPECIES_URSALUNA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29282
-            .heldItem = ITEM_LEFTOVERS,
-#line 29285
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29284
-            .ability = ABILITY_UNNERVE,
-#line 29283
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29286
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29287
-                MOVE_HIGH_HORSEPOWER,
-                MOVE_DOUBLE_EDGE,
-                MOVE_PLAY_ROUGH,
-                MOVE_ICE_PUNCH,
-            },
-            },
-            {
-#line 29292
-            .species = SPECIES_HOUNDOOM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29292
-            .heldItem = ITEM_LIFE_ORB,
 #line 29295
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29294
@@ -72788,10 +72786,58 @@
             .lvl = 86,
             .ball = POKEBALL_COUNT,
 #line 29296
-            .nature = NATURE_TIMID,
+            .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29297
+                MOVE_TAILWIND,
+                MOVE_STEALTH_ROCK,
+                MOVE_ROCK_SLIDE,
+                MOVE_SKY_ATTACK,
+            },
+            },
+            {
+#line 29302
+            .species = SPECIES_URSALUNA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29302
+            .heldItem = ITEM_LEFTOVERS,
+#line 29305
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29304
+            .ability = ABILITY_UNNERVE,
+#line 29303
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29306
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29307
+                MOVE_HIGH_HORSEPOWER,
+                MOVE_DOUBLE_EDGE,
+                MOVE_PLAY_ROUGH,
+                MOVE_ICE_PUNCH,
+            },
+            },
+            {
+#line 29312
+            .species = SPECIES_HOUNDOOM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29312
+            .heldItem = ITEM_LIFE_ORB,
+#line 29315
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29314
+            .ability = ABILITY_UNNERVE,
+#line 29313
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29316
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29317
                 MOVE_DARK_PULSE,
                 MOVE_FLAMETHROWER,
                 MOVE_NASTY_PLOT,
@@ -72800,22 +72846,22 @@
             },
         },
     },
-#line 29302
+#line 29322
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_8] =
     {
-#line 29303
+#line 29323
         .trainerName = _("Grunt"),
-#line 29304
+#line 29324
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29305
+#line 29325
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29306
+#line 29326
         .gender = TRAINER_GENDER_FEMALE,
-#line 29307
+#line 29327
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29308
+#line 29328
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29309
+#line 29329
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72823,23 +72869,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29311
+#line 29331
             .species = SPECIES_FROSLASS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29311
+#line 29331
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29314
+#line 29334
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29313
+#line 29333
             .ability = ABILITY_CURSED_BODY,
-#line 29312
+#line 29332
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29315
+#line 29335
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29316
+#line 29336
                 MOVE_CONFUSE_RAY,
                 MOVE_SHADOW_BALL,
                 MOVE_FREEZE_DRY,
@@ -72847,23 +72893,23 @@
             },
             },
             {
-#line 29321
+#line 29341
             .species = SPECIES_PARASECT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29321
+#line 29341
             .heldItem = ITEM_QUICK_CLAW,
-#line 29324
+#line 29344
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29323
+#line 29343
             .ability = ABILITY_EFFECT_SPORE,
-#line 29322
+#line 29342
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29325
+#line 29345
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29326
+#line 29346
                 MOVE_SPORE,
                 MOVE_X_SCISSOR,
                 MOVE_SEED_BOMB,
@@ -72871,23 +72917,23 @@
             },
             },
             {
-#line 29331
+#line 29351
             .species = SPECIES_BRELOOM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29331
+#line 29351
             .heldItem = ITEM_FOCUS_BAND,
-#line 29334
+#line 29354
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29333
+#line 29353
             .ability = ABILITY_TECHNICIAN,
-#line 29332
+#line 29352
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29335
+#line 29355
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29336
+#line 29356
                 MOVE_SPORE,
                 MOVE_ARM_THRUST,
                 MOVE_BULLET_SEED,
@@ -72896,22 +72942,22 @@
             },
         },
     },
-#line 29341
+#line 29361
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_9] =
     {
-#line 29342
+#line 29362
         .trainerName = _("Grunt"),
-#line 29343
+#line 29363
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29344
+#line 29364
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29345
+#line 29365
         .gender = TRAINER_GENDER_MALE,
-#line 29346
+#line 29366
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29347
+#line 29367
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29348
+#line 29368
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -72919,23 +72965,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29350
+#line 29370
             .species = SPECIES_WIGGLYTUFF,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29350
+#line 29370
             .heldItem = ITEM_FOCUS_BAND,
-#line 29353
+#line 29373
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29352
+#line 29372
             .ability = ABILITY_COMPETITIVE,
-#line 29351
+#line 29371
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29354
+#line 29374
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29355
+#line 29375
                 MOVE_STEALTH_ROCK,
                 MOVE_MISTY_EXPLOSION,
                 MOVE_FLAMETHROWER,
@@ -72943,63 +72989,15 @@
             },
             },
             {
-#line 29360
+#line 29380
             .species = SPECIES_BRAVIARY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29360
+#line 29380
             .heldItem = ITEM_EJECT_PACK,
-#line 29363
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29362
-            .ability = ABILITY_DEFIANT,
-#line 29361
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29364
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29365
-                MOVE_TAILWIND,
-                MOVE_CLOSE_COMBAT,
-                MOVE_U_TURN,
-                MOVE_SKY_ATTACK,
-            },
-            },
-            {
-#line 29370
-            .species = SPECIES_WHISCASH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29370
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 29373
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29372
-            .ability = ABILITY_OBLIVIOUS,
-#line 29371
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29374
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29375
-                MOVE_DRAGON_DANCE,
-                MOVE_WAVE_CRASH,
-                MOVE_EARTHQUAKE,
-                MOVE_ICE_SPINNER,
-            },
-            },
-            {
-#line 29380
-            .species = SPECIES_METAGROSS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29380
-            .heldItem = ITEM_KINGS_ROCK,
 #line 29383
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29382
-            .ability = ABILITY_SKILL_LINK,
+            .ability = ABILITY_DEFIANT,
 #line 29381
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -73008,22 +73006,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29385
-                MOVE_SHIFT_GEAR,
-                MOVE_COMET_PUNCH,
-                MOVE_BARRAGE,
-                MOVE_SUBSTITUTE,
+                MOVE_TAILWIND,
+                MOVE_CLOSE_COMBAT,
+                MOVE_U_TURN,
+                MOVE_SKY_ATTACK,
             },
             },
             {
 #line 29390
-            .species = SPECIES_LOKIX,
+            .species = SPECIES_WHISCASH,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29390
-            .heldItem = ITEM_DARK_GEM,
+            .heldItem = ITEM_BRIGHTPOWDER,
 #line 29393
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29392
-            .ability = ABILITY_TINTED_LENS,
+            .ability = ABILITY_OBLIVIOUS,
 #line 29391
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -73032,6 +73030,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29395
+                MOVE_DRAGON_DANCE,
+                MOVE_WAVE_CRASH,
+                MOVE_EARTHQUAKE,
+                MOVE_ICE_SPINNER,
+            },
+            },
+            {
+#line 29400
+            .species = SPECIES_METAGROSS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29400
+            .heldItem = ITEM_KINGS_ROCK,
+#line 29403
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29402
+            .ability = ABILITY_SKILL_LINK,
+#line 29401
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29404
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29405
+                MOVE_SHIFT_GEAR,
+                MOVE_COMET_PUNCH,
+                MOVE_BARRAGE,
+                MOVE_SUBSTITUTE,
+            },
+            },
+            {
+#line 29410
+            .species = SPECIES_LOKIX,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29410
+            .heldItem = ITEM_DARK_GEM,
+#line 29413
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29412
+            .ability = ABILITY_TINTED_LENS,
+#line 29411
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29414
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29415
                 MOVE_PURSUIT,
                 MOVE_X_SCISSOR,
                 MOVE_KNOCK_OFF,
@@ -73040,22 +73086,22 @@
             },
         },
     },
-#line 29400
+#line 29420
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_10] =
     {
-#line 29401
+#line 29421
         .trainerName = _("Grunt"),
-#line 29402
+#line 29422
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29403
+#line 29423
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29404
+#line 29424
         .gender = TRAINER_GENDER_FEMALE,
-#line 29405
+#line 29425
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29406
+#line 29426
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29407
+#line 29427
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73063,23 +73109,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29409
+#line 29429
             .species = SPECIES_DONPHAN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29409
+#line 29429
             .heldItem = ITEM_QUICK_CLAW,
-#line 29412
+#line 29432
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29411
+#line 29431
             .ability = ABILITY_STURDY,
-#line 29410
+#line 29430
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29413
+#line 29433
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29414
+#line 29434
                 MOVE_STEALTH_ROCK,
                 MOVE_HEADLONG_RUSH,
                 MOVE_STONE_EDGE,
@@ -73087,23 +73133,23 @@
             },
             },
             {
-#line 29419
+#line 29439
             .species = SPECIES_DRAGAPULT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29419
+#line 29439
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29422
+#line 29442
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29421
+#line 29441
             .ability = ABILITY_INFILTRATOR,
-#line 29420
+#line 29440
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29423
+#line 29443
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29424
+#line 29444
                 MOVE_DRAGON_DARTS,
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_FIRE_BLAST,
@@ -73111,23 +73157,23 @@
             },
             },
             {
-#line 29429
+#line 29449
             .species = SPECIES_SIGILYPH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29429
+#line 29449
             .heldItem = ITEM_FOCUS_BAND,
-#line 29432
+#line 29452
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29431
+#line 29451
             .ability = ABILITY_MAGIC_GUARD,
-#line 29430
+#line 29450
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29433
+#line 29453
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29434
+#line 29454
                 MOVE_LUMINA_CRASH,
                 MOVE_AIR_SLASH,
                 MOVE_HEAT_WAVE,
@@ -73135,23 +73181,23 @@
             },
             },
             {
-#line 29439
+#line 29459
             .species = SPECIES_VENOMOTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29439
+#line 29459
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29442
+#line 29462
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29441
+#line 29461
             .ability = ABILITY_TINTED_LENS,
-#line 29440
+#line 29460
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29443
+#line 29463
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29444
+#line 29464
                 MOVE_QUIVER_DANCE,
                 MOVE_BUG_BUZZ,
                 MOVE_SLUDGE_BOMB,
@@ -73159,23 +73205,23 @@
             },
             },
             {
-#line 29449
+#line 29469
             .species = SPECIES_OBSTAGOON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29449
+#line 29469
             .heldItem = ITEM_FLAME_ORB,
-#line 29452
+#line 29472
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29451
+#line 29471
             .ability = ABILITY_GUTS,
-#line 29450
+#line 29470
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29453
+#line 29473
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29454
+#line 29474
                 MOVE_PURSUIT,
                 MOVE_FACADE,
                 MOVE_CROSS_CHOP,
@@ -73184,22 +73230,22 @@
             },
         },
     },
-#line 29459
+#line 29479
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_11] =
     {
-#line 29460
+#line 29480
         .trainerName = _("Grunt"),
-#line 29461
+#line 29481
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29462
+#line 29482
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29463
+#line 29483
         .gender = TRAINER_GENDER_MALE,
-#line 29464
+#line 29484
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29465
+#line 29485
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29466
+#line 29486
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73207,23 +73253,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29468
+#line 29488
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29468
+#line 29488
             .heldItem = ITEM_QUICK_CLAW,
-#line 29471
+#line 29491
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29470
+#line 29490
             .ability = ABILITY_SOLID_ROCK,
-#line 29469
+#line 29489
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29472
+#line 29492
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29473
+#line 29493
                 MOVE_HIGH_HORSEPOWER,
                 MOVE_ROCK_SLIDE,
                 MOVE_STEALTH_ROCK,
@@ -73231,23 +73277,23 @@
             },
             },
             {
-#line 29478
+#line 29498
             .species = SPECIES_MAGCARGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29478
+#line 29498
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29481
+#line 29501
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29480
+#line 29500
             .ability = ABILITY_STURDY,
-#line 29479
+#line 29499
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29482
+#line 29502
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29483
+#line 29503
                 MOVE_EARTH_POWER,
                 MOVE_FIRE_BLAST,
                 MOVE_POWER_GEM,
@@ -73255,23 +73301,23 @@
             },
             },
             {
-#line 29488
+#line 29508
             .species = SPECIES_ARCANINE_HISUI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29488
+#line 29508
             .heldItem = ITEM_FOCUS_BAND,
-#line 29491
+#line 29511
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29490
+#line 29510
             .ability = ABILITY_ROCK_HEAD,
-#line 29489
+#line 29509
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29492
+#line 29512
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29493
+#line 29513
                 MOVE_HEAD_SMASH,
                 MOVE_FLARE_BLITZ,
                 MOVE_WILD_CHARGE,
@@ -73280,22 +73326,22 @@
             },
         },
     },
-#line 29498
+#line 29518
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_12] =
     {
-#line 29499
+#line 29519
         .trainerName = _("Grunt"),
-#line 29500
+#line 29520
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29501
+#line 29521
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29502
+#line 29522
         .gender = TRAINER_GENDER_FEMALE,
-#line 29503
+#line 29523
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29504
+#line 29524
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29505
+#line 29525
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73303,59 +73349,11 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29507
+#line 29527
             .species = SPECIES_CRADILY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29507
+#line 29527
             .heldItem = ITEM_LEFTOVERS,
-#line 29510
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29509
-            .ability = ABILITY_STORM_DRAIN,
-#line 29508
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29511
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29512
-                MOVE_STEALTH_ROCK,
-                MOVE_GIGA_DRAIN,
-                MOVE_ANCIENTPOWER,
-                MOVE_EARTH_POWER,
-            },
-            },
-            {
-#line 29517
-            .species = SPECIES_LUMINEON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29517
-            .heldItem = ITEM_WACAN_BERRY,
-#line 29520
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29519
-            .ability = ABILITY_STORM_DRAIN,
-#line 29518
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29521
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29522
-                MOVE_HYDRO_PUMP,
-                MOVE_HURRICANE,
-                MOVE_ICE_BEAM,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 29527
-            .species = SPECIES_TATSUGIRI_DROOPY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29527
-            .heldItem = ITEM_ROSELI_BERRY,
 #line 29530
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29529
@@ -73364,22 +73362,22 @@
             .lvl = 86,
             .ball = POKEBALL_COUNT,
 #line 29531
-            .nature = NATURE_TIMID,
+            .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29532
-                MOVE_HYDRO_PUMP,
-                MOVE_DRAGON_PULSE,
-                MOVE_ICE_BEAM,
-                MOVE_NASTY_PLOT,
+                MOVE_STEALTH_ROCK,
+                MOVE_GIGA_DRAIN,
+                MOVE_ANCIENTPOWER,
+                MOVE_EARTH_POWER,
             },
             },
             {
 #line 29537
-            .species = SPECIES_GASTRODON_EAST,
+            .species = SPECIES_LUMINEON,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29537
-            .heldItem = ITEM_RINDO_BERRY,
+            .heldItem = ITEM_WACAN_BERRY,
 #line 29540
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29539
@@ -73393,47 +73391,45 @@
             .moves = {
 #line 29542
                 MOVE_HYDRO_PUMP,
-                MOVE_EARTH_POWER,
+                MOVE_HURRICANE,
                 MOVE_ICE_BEAM,
-                MOVE_RECOVER,
+                MOVE_TAILWIND,
             },
             },
-        },
-    },
+            {
 #line 29547
-    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_13] =
-    {
-#line 29548
-        .trainerName = _("Grunt"),
-#line 29549
-        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
+            .species = SPECIES_TATSUGIRI_DROOPY,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29547
+            .heldItem = ITEM_ROSELI_BERRY,
 #line 29550
-        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29549
+            .ability = ABILITY_STORM_DRAIN,
+#line 29548
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
 #line 29551
-        .gender = TRAINER_GENDER_MALE,
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
 #line 29552
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29553
-        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29554
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29555
-        .startingStatus = { .mistyTerrain = TRUE, },
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 5,
-        .party = (const struct TrainerMon[])
-        {
+                MOVE_HYDRO_PUMP,
+                MOVE_DRAGON_PULSE,
+                MOVE_ICE_BEAM,
+                MOVE_NASTY_PLOT,
+            },
+            },
             {
 #line 29557
-            .species = SPECIES_CLEFABLE,
+            .species = SPECIES_GASTRODON_EAST,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29557
-            .heldItem = ITEM_FOCUS_BAND,
+            .heldItem = ITEM_RINDO_BERRY,
 #line 29560
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29559
-            .ability = ABILITY_MAGIC_GUARD,
+            .ability = ABILITY_STORM_DRAIN,
 #line 29558
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -73442,6 +73438,56 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29562
+                MOVE_HYDRO_PUMP,
+                MOVE_EARTH_POWER,
+                MOVE_ICE_BEAM,
+                MOVE_RECOVER,
+            },
+            },
+        },
+    },
+#line 29567
+    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_13] =
+    {
+#line 29568
+        .trainerName = _("Grunt"),
+#line 29569
+        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
+#line 29570
+        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
+#line 29571
+        .gender = TRAINER_GENDER_MALE,
+#line 29572
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
+#line 29573
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 29574
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
+#line 29575
+        .startingStatus = { .mistyTerrain = TRUE, },
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 5,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 29577
+            .species = SPECIES_CLEFABLE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29577
+            .heldItem = ITEM_FOCUS_BAND,
+#line 29580
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29579
+            .ability = ABILITY_MAGIC_GUARD,
+#line 29578
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29581
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29582
                 MOVE_STEALTH_ROCK,
                 MOVE_MISTY_EXPLOSION,
                 MOVE_FLAMETHROWER,
@@ -73449,68 +73495,68 @@
             },
             },
             {
-#line 29567
+#line 29587
             .species = SPECIES_GRAFAIAI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29567
-            .heldItem = ITEM_MISTY_SEED,
-#line 29570
+#line 29587
+            .heldItem = ITEM_BERSERK_GENE,
+#line 29590
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29569
+#line 29589
             .ability = ABILITY_UNBURDEN,
-#line 29568
+#line 29588
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29571
+#line 29591
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29572
+#line 29592
                 MOVE_GUNK_SHOT,
-                MOVE_SUPER_FANG,
+                MOVE_RETURN,
                 MOVE_LOW_KICK,
-                MOVE_SWORDS_DANCE,
+                MOVE_KNOCK_OFF,
             },
             },
             {
-#line 29577
+#line 29597
             .species = SPECIES_HATTERENE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29577
+#line 29597
             .heldItem = ITEM_CHOICE_SPECS,
-#line 29580
+#line 29600
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29579
+#line 29599
             .ability = ABILITY_MAGIC_BOUNCE,
-#line 29578
+#line 29598
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29581
+#line 29601
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29582
+#line 29602
                 MOVE_MISTY_EXPLOSION,
             },
             },
             {
-#line 29584
+#line 29604
             .species = SPECIES_WHIMSICOTT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29584
+#line 29604
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29587
+#line 29607
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29586
+#line 29606
             .ability = ABILITY_PRANKSTER,
-#line 29585
+#line 29605
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29588
+#line 29608
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29589
+#line 29609
                 MOVE_ENERGY_BALL,
                 MOVE_NATURE_POWER,
                 MOVE_SUBSTITUTE,
@@ -73518,46 +73564,46 @@
             },
             },
             {
-#line 29594
+#line 29614
             .species = SPECIES_GARDEVOIR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29594
+#line 29614
             .heldItem = ITEM_CHOICE_SCARF,
-#line 29597
+#line 29617
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29596
+#line 29616
             .ability = ABILITY_TRACE,
-#line 29595
+#line 29615
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29598
+#line 29618
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29599
+#line 29619
                 MOVE_MISTY_EXPLOSION,
             },
             },
         },
     },
-#line 29601
+#line 29621
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_14] =
     {
-#line 29602
+#line 29622
         .trainerName = _("Grunt"),
-#line 29603
+#line 29623
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29604
+#line 29624
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29605
+#line 29625
         .gender = TRAINER_GENDER_FEMALE,
-#line 29606
+#line 29626
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29607
+#line 29627
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29608
+#line 29628
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29609
+#line 29629
         .startingStatus = { .psychicTerrain = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73565,23 +73611,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29611
+#line 29631
             .species = SPECIES_GIGALITH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29611
+#line 29631
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 29614
+#line 29634
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29613
+#line 29633
             .ability = ABILITY_STURDY,
-#line 29612
+#line 29632
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29615
+#line 29635
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29616
+#line 29636
                 MOVE_STEALTH_ROCK,
                 MOVE_EXPLOSION,
                 MOVE_STONE_EDGE,
@@ -73589,23 +73635,23 @@
             },
             },
             {
-#line 29621
+#line 29641
             .species = SPECIES_RAPIDASH_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29621
+#line 29641
             .heldItem = ITEM_FOCUS_BAND,
-#line 29624
+#line 29644
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29623
+#line 29643
             .ability = ABILITY_MAGIC_GUARD,
-#line 29622
+#line 29642
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29625
+#line 29645
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29626
+#line 29646
                 MOVE_PSYCHO_CUT,
                 MOVE_PLAY_ROUGH,
                 MOVE_SWORDS_DANCE,
@@ -73613,23 +73659,23 @@
             },
             },
             {
-#line 29631
+#line 29651
             .species = SPECIES_ORBEETLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29631
+#line 29651
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29634
+#line 29654
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29633
+#line 29653
             .ability = ABILITY_TINTED_LENS,
-#line 29632
+#line 29652
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29635
+#line 29655
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29636
+#line 29656
                 MOVE_EXPANDING_FORCE,
                 MOVE_BUG_BUZZ,
                 MOVE_QUIVER_DANCE,
@@ -73637,23 +73683,23 @@
             },
             },
             {
-#line 29641
+#line 29661
             .species = SPECIES_MALAMAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29641
+#line 29661
             .heldItem = ITEM_LEFTOVERS,
-#line 29644
+#line 29664
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29643
+#line 29663
             .ability = ABILITY_CONTRARY,
-#line 29642
+#line 29662
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29645
+#line 29665
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29646
+#line 29666
                 MOVE_PSYCHO_BOOST,
                 MOVE_SUPERPOWER,
                 MOVE_KNOCK_OFF,
@@ -73661,23 +73707,23 @@
             },
             },
             {
-#line 29651
+#line 29671
             .species = SPECIES_SLOWBRO_GALAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29651
+#line 29671
             .heldItem = ITEM_QUICK_CLAW,
-#line 29654
+#line 29674
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29653
+#line 29673
             .ability = ABILITY_QUICK_DRAW,
-#line 29652
+#line 29672
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29655
+#line 29675
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29656
+#line 29676
                 MOVE_EXPANDING_FORCE,
                 MOVE_SLUDGE_BOMB,
                 MOVE_SLACK_OFF,
@@ -73686,24 +73732,24 @@
             },
         },
     },
-#line 29661
+#line 29681
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_15] =
     {
-#line 29662
+#line 29682
         .trainerName = _("Grunt"),
-#line 29663
+#line 29683
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29664
+#line 29684
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29665
+#line 29685
         .gender = TRAINER_GENDER_MALE,
-#line 29666
+#line 29686
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29667
+#line 29687
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29668
+#line 29688
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29669
+#line 29689
         .startingStatus = { .grassyTerrain = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73711,23 +73757,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29671
+#line 29691
             .species = SPECIES_TORTERRA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29671
+#line 29691
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29674
+#line 29694
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29673
+#line 29693
             .ability = ABILITY_THICK_FAT,
-#line 29672
+#line 29692
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29675
+#line 29695
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29676
+#line 29696
                 MOVE_STEALTH_ROCK,
                 MOVE_GRASSY_GLIDE,
                 MOVE_STONE_EDGE,
@@ -73735,63 +73781,15 @@
             },
             },
             {
-#line 29681
+#line 29701
             .species = SPECIES_DHELMISE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29681
+#line 29701
             .heldItem = ITEM_FOCUS_BAND,
-#line 29684
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29683
-            .ability = ABILITY_STEELWORKER,
-#line 29682
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29685
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29686
-                MOVE_SPIRIT_SHACKLE,
-                MOVE_GRASSY_GLIDE,
-                MOVE_ANCHOR_SHOT,
-                MOVE_SWORDS_DANCE,
-            },
-            },
-            {
-#line 29691
-            .species = SPECIES_LUXRAY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29691
-            .heldItem = ITEM_FLAME_ORB,
-#line 29694
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29693
-            .ability = ABILITY_GUTS,
-#line 29692
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29695
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29696
-                MOVE_VOLT_TACKLE,
-                MOVE_FACADE,
-                MOVE_ICE_FANG,
-                MOVE_FIRE_FANG,
-            },
-            },
-            {
-#line 29701
-            .species = SPECIES_SCEPTILE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29701
-            .heldItem = ITEM_GRASSY_SEED,
 #line 29704
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29703
-            .ability = ABILITY_UNBURDEN,
+            .ability = ABILITY_STEELWORKER,
 #line 29702
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -73800,6 +73798,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29706
+                MOVE_SPIRIT_SHACKLE,
+                MOVE_GRASSY_GLIDE,
+                MOVE_ANCHOR_SHOT,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 29711
+            .species = SPECIES_LUXRAY,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29711
+            .heldItem = ITEM_FLAME_ORB,
+#line 29714
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29713
+            .ability = ABILITY_GUTS,
+#line 29712
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29715
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29716
+                MOVE_VOLT_TACKLE,
+                MOVE_FACADE,
+                MOVE_ICE_FANG,
+                MOVE_FIRE_FANG,
+            },
+            },
+            {
+#line 29721
+            .species = SPECIES_SCEPTILE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29721
+            .heldItem = ITEM_GRASSY_SEED,
+#line 29724
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29723
+            .ability = ABILITY_UNBURDEN,
+#line 29722
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29725
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29726
                 MOVE_SWORDS_DANCE,
                 MOVE_LEAF_BLADE,
                 MOVE_DRAIN_PUNCH,
@@ -73807,23 +73853,23 @@
             },
             },
             {
-#line 29711
+#line 29731
             .species = SPECIES_MUK_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29711
+#line 29731
             .heldItem = ITEM_BLACK_SLUDGE,
-#line 29714
+#line 29734
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29713
+#line 29733
             .ability = ABILITY_POISON_TOUCH,
-#line 29712
+#line 29732
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29715
+#line 29735
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29716
+#line 29736
                 MOVE_CURSE,
                 MOVE_GUNK_SHOT,
                 MOVE_KNOCK_OFF,
@@ -73832,24 +73878,24 @@
             },
         },
     },
-#line 29721
+#line 29741
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_16] =
     {
-#line 29722
+#line 29742
         .trainerName = _("Grunt"),
-#line 29723
+#line 29743
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29724
+#line 29744
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29725
+#line 29745
         .gender = TRAINER_GENDER_FEMALE,
-#line 29726
+#line 29746
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29727
+#line 29747
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29728
+#line 29748
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29729
+#line 29749
         .startingStatus = { .electricTerrain = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -73857,45 +73903,45 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29731
+#line 29751
             .species = SPECIES_SLURPUFF,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29731
+#line 29751
             .heldItem = ITEM_ELECTRIC_SEED,
-#line 29734
+#line 29754
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29733
+#line 29753
             .ability = ABILITY_UNBURDEN,
-#line 29732
+#line 29752
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29735
+#line 29755
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29736
+#line 29756
                 MOVE_STICKY_WEB,
                 MOVE_MISTY_EXPLOSION,
             },
             },
             {
-#line 29739
+#line 29759
             .species = SPECIES_TOXTRICITY_LOW_KEY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29739
+#line 29759
             .heldItem = ITEM_FOCUS_BAND,
-#line 29742
+#line 29762
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29741
+#line 29761
             .ability = ABILITY_TECHNICIAN,
-#line 29740
+#line 29760
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29743
+#line 29763
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29744
+#line 29764
                 MOVE_RISING_VOLTAGE,
                 MOVE_SLUDGE_BOMB,
                 MOVE_SNARL,
@@ -73903,23 +73949,23 @@
             },
             },
             {
-#line 29749
+#line 29769
             .species = SPECIES_GHOLDENGO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29749
+#line 29769
             .heldItem = ITEM_LIFE_ORB,
-#line 29752
+#line 29772
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29751
+#line 29771
             .ability = ABILITY_SURGE_SURFER,
-#line 29750
+#line 29770
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29753
+#line 29773
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29754
+#line 29774
                 MOVE_SHADOW_BALL,
                 MOVE_FLASH_CANNON,
                 MOVE_THUNDERBOLT,
@@ -73927,23 +73973,23 @@
             },
             },
             {
-#line 29759
+#line 29779
             .species = SPECIES_HAXORUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29759
+#line 29779
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29762
+#line 29782
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29761
+#line 29781
             .ability = ABILITY_MOLD_BREAKER,
-#line 29760
+#line 29780
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29763
+#line 29783
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29764
+#line 29784
                 MOVE_SWORDS_DANCE,
                 MOVE_DUAL_CHOP,
                 MOVE_THUNDERPUNCH,
@@ -73951,23 +73997,23 @@
             },
             },
             {
-#line 29769
+#line 29789
             .species = SPECIES_ROTOM_FROST,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29769
+#line 29789
             .heldItem = ITEM_WISE_GLASSES,
-#line 29772
+#line 29792
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29771
+#line 29791
             .ability = ABILITY_LEVITATE,
-#line 29770
+#line 29790
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29773
+#line 29793
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29774
+#line 29794
                 MOVE_ICE_BEAM,
                 MOVE_RISING_VOLTAGE,
                 MOVE_NASTY_PLOT,
@@ -73976,24 +74022,24 @@
             },
         },
     },
-#line 29779
+#line 29799
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_17] =
     {
-#line 29780
+#line 29800
         .trainerName = _("Grunt"),
-#line 29781
+#line 29801
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29782
+#line 29802
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29783
+#line 29803
         .gender = TRAINER_GENDER_FEMALE,
-#line 29784
+#line 29804
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29785
+#line 29805
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29786
+#line 29806
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29787
+#line 29807
         .startingStatus = { .wonderRoom = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74001,63 +74047,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29789
+#line 29809
             .species = SPECIES_RELICANTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29789
+#line 29809
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29792
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29791
-            .ability = ABILITY_SOLID_ROCK,
-#line 29790
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29793
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29794
-                MOVE_STEALTH_ROCK,
-                MOVE_WAVE_CRASH,
-                MOVE_HEAD_SMASH,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 29799
-            .species = SPECIES_MISMAGIUS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29799
-            .heldItem = ITEM_FOCUS_BAND,
-#line 29802
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29801
-            .ability = ABILITY_LEVITATE,
-#line 29800
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29803
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29804
-                MOVE_CALM_MIND,
-                MOVE_DAZZLING_GLEAM,
-                MOVE_SHADOW_BALL,
-                MOVE_RECOVER,
-            },
-            },
-            {
-#line 29809
-            .species = SPECIES_KECLEON,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29809
-            .heldItem = ITEM_QUICK_CLAW,
 #line 29812
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29811
-            .ability = ABILITY_PROTEAN,
+            .ability = ABILITY_SOLID_ROCK,
 #line 29810
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74066,6 +74064,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29814
+                MOVE_STEALTH_ROCK,
+                MOVE_WAVE_CRASH,
+                MOVE_HEAD_SMASH,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 29819
+            .species = SPECIES_MISMAGIUS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29819
+            .heldItem = ITEM_FOCUS_BAND,
+#line 29822
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29821
+            .ability = ABILITY_LEVITATE,
+#line 29820
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29823
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29824
+                MOVE_CALM_MIND,
+                MOVE_DAZZLING_GLEAM,
+                MOVE_SHADOW_BALL,
+                MOVE_RECOVER,
+            },
+            },
+            {
+#line 29829
+            .species = SPECIES_KECLEON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29829
+            .heldItem = ITEM_QUICK_CLAW,
+#line 29832
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29831
+            .ability = ABILITY_PROTEAN,
+#line 29830
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29833
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29834
                 MOVE_POWER_WHIP,
                 MOVE_IRON_TAIL,
                 MOVE_SHADOW_CLAW,
@@ -74073,23 +74119,23 @@
             },
             },
             {
-#line 29819
+#line 29839
             .species = SPECIES_TAUROS_PALDEA_COMBAT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29819
+#line 29839
             .heldItem = ITEM_ROSELI_BERRY,
-#line 29822
+#line 29842
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29821
+#line 29841
             .ability = ABILITY_INTIMIDATE,
-#line 29820
+#line 29840
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29823
+#line 29843
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29824
+#line 29844
                 MOVE_BULK_UP,
                 MOVE_RAGING_BULL,
                 MOVE_ROCK_SLIDE,
@@ -74097,63 +74143,15 @@
             },
             },
             {
-#line 29829
+#line 29849
             .species = SPECIES_HYPNO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29829
-            .heldItem = ITEM_LEFTOVERS,
-#line 29832
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29831
-            .ability = ABILITY_INNER_FOCUS,
-#line 29830
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29833
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29834
-                MOVE_CALM_MIND,
-                MOVE_PSYSHOCK,
-                MOVE_SHADOW_BALL,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-        },
-    },
-#line 29839
-    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_18] =
-    {
-#line 29840
-        .trainerName = _("Grunt"),
-#line 29841
-        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29842
-        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29843
-        .gender = TRAINER_GENDER_MALE,
-#line 29844
-        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29845
-        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29846
-        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29847
-        .startingStatus = { .magicRoom = TRUE, },
-#line 0
-        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
-        .partySize = 5,
-        .party = (const struct TrainerMon[])
-        {
-            {
 #line 29849
-            .species = SPECIES_GLIMMORA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
+            .heldItem = ITEM_LEFTOVERS,
 #line 29852
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29851
-            .ability = ABILITY_TOXIC_DEBRIS,
+            .ability = ABILITY_INNER_FOCUS,
 #line 29850
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74162,42 +74160,46 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29854
-                MOVE_CONFUSE_RAY,
-                MOVE_SLUDGE_BOMB,
-                MOVE_POWER_GEM,
-                MOVE_EARTH_POWER,
-            },
-            },
-            {
-#line 29859
-            .species = SPECIES_SPIRITOMB,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29862
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29861
-            .ability = ABILITY_SHADOW_TAG,
-#line 29860
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29863
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29864
-                MOVE_CONFUSE_RAY,
+                MOVE_CALM_MIND,
+                MOVE_PSYSHOCK,
                 MOVE_SHADOW_BALL,
-                MOVE_DARK_PULSE,
-                MOVE_SILVER_WIND,
+                MOVE_FOCUS_BLAST,
             },
             },
+        },
+    },
+#line 29859
+    [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_18] =
+    {
+#line 29860
+        .trainerName = _("Grunt"),
+#line 29861
+        .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
+#line 29862
+        .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
+#line 29863
+        .gender = TRAINER_GENDER_MALE,
+#line 29864
+        .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
+#line 29865
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 29866
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
+#line 29867
+        .startingStatus = { .magicRoom = TRUE, },
+#line 0
+        .multiTeamSize = MULTI_TEAM_SIZE_FULL,
+        .partySize = 5,
+        .party = (const struct TrainerMon[])
+        {
             {
 #line 29869
-            .species = SPECIES_TOGEKISS,
+            .species = SPECIES_GLIMMORA,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29872
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29871
-            .ability = ABILITY_SERENE_GRACE,
+            .ability = ABILITY_TOXIC_DEBRIS,
 #line 29870
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74206,42 +74208,42 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29874
-                MOVE_HURRICANE,
-                MOVE_MOONBLAST,
-                MOVE_ANCIENTPOWER,
-                MOVE_HEAT_WAVE,
+                MOVE_CONFUSE_RAY,
+                MOVE_SLUDGE_BOMB,
+                MOVE_POWER_GEM,
+                MOVE_EARTH_POWER,
             },
             },
             {
 #line 29879
-            .species = SPECIES_EMPOLEON,
+            .species = SPECIES_SPIRITOMB,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29882
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29881
-            .ability = ABILITY_COMPETITIVE,
+            .ability = ABILITY_SHADOW_TAG,
 #line 29880
             .lvl = 86,
             .ball = POKEBALL_COUNT,
 #line 29883
-            .nature = NATURE_TIMID,
+            .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29884
-                MOVE_SUPERSONIC,
-                MOVE_SCALD,
-                MOVE_ICE_BEAM,
-                MOVE_FLASH_CANNON,
+                MOVE_CONFUSE_RAY,
+                MOVE_SHADOW_BALL,
+                MOVE_DARK_PULSE,
+                MOVE_SILVER_WIND,
             },
             },
             {
 #line 29889
-            .species = SPECIES_CRYOGONAL,
+            .species = SPECIES_TOGEKISS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 29892
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 29891
-            .ability = ABILITY_FILTER,
+            .ability = ABILITY_SERENE_GRACE,
 #line 29890
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74250,6 +74252,50 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29894
+                MOVE_HURRICANE,
+                MOVE_MOONBLAST,
+                MOVE_ANCIENTPOWER,
+                MOVE_HEAT_WAVE,
+            },
+            },
+            {
+#line 29899
+            .species = SPECIES_EMPOLEON,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29902
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29901
+            .ability = ABILITY_COMPETITIVE,
+#line 29900
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29903
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29904
+                MOVE_SUPERSONIC,
+                MOVE_SCALD,
+                MOVE_ICE_BEAM,
+                MOVE_FLASH_CANNON,
+            },
+            },
+            {
+#line 29909
+            .species = SPECIES_CRYOGONAL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29912
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 29911
+            .ability = ABILITY_FILTER,
+#line 29910
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29913
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29914
                 MOVE_CONFUSE_RAY,
                 MOVE_ICE_BEAM,
                 MOVE_EARTH_POWER,
@@ -74258,24 +74304,24 @@
             },
         },
     },
-#line 29899
+#line 29919
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_19] =
     {
-#line 29900
+#line 29920
         .trainerName = _("Grunt"),
-#line 29901
+#line 29921
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29902
+#line 29922
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 29903
+#line 29923
         .gender = TRAINER_GENDER_FEMALE,
-#line 29904
+#line 29924
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29905
+#line 29925
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29906
+#line 29926
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
-#line 29907
+#line 29927
         .startingStatus = { .trickRoom = TRUE, },
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74283,63 +74329,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29909
+#line 29929
             .species = SPECIES_RHYPERIOR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29909
+#line 29929
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 29912
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 29911
-            .ability = ABILITY_SOLID_ROCK,
-#line 29910
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29913
-            .nature = NATURE_BRAVE,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29914
-                MOVE_STEALTH_ROCK,
-                MOVE_EARTHQUAKE,
-                MOVE_FIRE_PUNCH,
-                MOVE_ROCK_SLIDE,
-            },
-            },
-            {
-#line 29919
-            .species = SPECIES_ESCAVALIER,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29919
-            .heldItem = ITEM_SCOPE_LENS,
-#line 29922
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 29921
-            .ability = ABILITY_SHARPNESS,
-#line 29920
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 29923
-            .nature = NATURE_BRAVE,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 29924
-                MOVE_AQUA_CUTTER,
-                MOVE_X_SCISSOR,
-                MOVE_IRON_HEAD,
-                MOVE_SACRED_SWORD,
-            },
-            },
-            {
-#line 29929
-            .species = SPECIES_MAROWAK_ALOLA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29929
-            .heldItem = ITEM_THICK_CLUB,
 #line 29932
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
 #line 29931
-            .ability = ABILITY_ROCK_HEAD,
+            .ability = ABILITY_SOLID_ROCK,
 #line 29930
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74348,6 +74346,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 29934
+                MOVE_STEALTH_ROCK,
+                MOVE_EARTHQUAKE,
+                MOVE_FIRE_PUNCH,
+                MOVE_ROCK_SLIDE,
+            },
+            },
+            {
+#line 29939
+            .species = SPECIES_ESCAVALIER,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29939
+            .heldItem = ITEM_SCOPE_LENS,
+#line 29942
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
+#line 29941
+            .ability = ABILITY_SHARPNESS,
+#line 29940
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29943
+            .nature = NATURE_BRAVE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29944
+                MOVE_AQUA_CUTTER,
+                MOVE_X_SCISSOR,
+                MOVE_IRON_HEAD,
+                MOVE_SACRED_SWORD,
+            },
+            },
+            {
+#line 29949
+            .species = SPECIES_MAROWAK_ALOLA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 29949
+            .heldItem = ITEM_THICK_CLUB,
+#line 29952
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
+#line 29951
+            .ability = ABILITY_ROCK_HEAD,
+#line 29950
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 29953
+            .nature = NATURE_BRAVE,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 29954
                 MOVE_SHADOW_BONE,
                 MOVE_FLARE_BLITZ,
                 MOVE_SWORDS_DANCE,
@@ -74355,23 +74401,23 @@
             },
             },
             {
-#line 29939
+#line 29959
             .species = SPECIES_HATTERENE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29939
+#line 29959
             .heldItem = ITEM_LEFTOVERS,
-#line 29942
+#line 29962
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 29941
+#line 29961
             .ability = ABILITY_MAGIC_BOUNCE,
-#line 29940
+#line 29960
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29943
+#line 29963
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29944
+#line 29964
                 MOVE_CALM_MIND,
                 MOVE_MOONBLAST,
                 MOVE_STORED_POWER,
@@ -74379,23 +74425,23 @@
             },
             },
             {
-#line 29949
+#line 29969
             .species = SPECIES_CURSOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29949
+#line 29969
             .heldItem = ITEM_FOCUS_BAND,
-#line 29952
+#line 29972
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31),
-#line 29951
+#line 29971
             .ability = ABILITY_CURSED_BODY,
-#line 29950
+#line 29970
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29953
+#line 29973
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29954
+#line 29974
                 MOVE_SHADOW_BALL,
                 MOVE_DESTINY_BOND,
                 MOVE_ICE_BEAM,
@@ -74404,22 +74450,22 @@
             },
         },
     },
-#line 29959
+#line 29979
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_20] =
     {
-#line 29960
+#line 29980
         .trainerName = _("Brother"),
-#line 29961
+#line 29981
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 29962
+#line 29982
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 29963
+#line 29983
         .gender = TRAINER_GENDER_MALE,
-#line 29964
+#line 29984
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 29965
+#line 29985
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 29966
+#line 29986
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74427,23 +74473,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 29968
+#line 29988
             .species = SPECIES_RUNERIGUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29968
+#line 29988
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 29971
+#line 29991
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29970
+#line 29990
             .ability = ABILITY_WANDERING_SPIRIT,
-#line 29969
+#line 29989
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29972
+#line 29992
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29973
+#line 29993
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_STEALTH_ROCK,
                 MOVE_EARTHQUAKE,
@@ -74451,23 +74497,23 @@
             },
             },
             {
-#line 29978
+#line 29998
             .species = SPECIES_MACHAMP,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29978
+#line 29998
             .heldItem = ITEM_QUICK_CLAW,
-#line 29981
+#line 30001
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29980
+#line 30000
             .ability = ABILITY_NO_GUARD,
-#line 29979
+#line 29999
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29982
+#line 30002
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29983
+#line 30003
                 MOVE_DYNAMIC_PUNCH,
                 MOVE_STONE_EDGE,
                 MOVE_ICE_PUNCH,
@@ -74475,23 +74521,23 @@
             },
             },
             {
-#line 29988
+#line 30008
             .species = SPECIES_STARMIE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 29988
+#line 30008
             .heldItem = ITEM_WISE_GLASSES,
-#line 29991
+#line 30011
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 29990
+#line 30010
             .ability = ABILITY_ANALYTIC,
-#line 29989
+#line 30009
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 29992
+#line 30012
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 29993
+#line 30013
                 MOVE_HYDRO_PUMP,
                 MOVE_ICE_BEAM,
                 MOVE_THUNDERBOLT,
@@ -74500,22 +74546,22 @@
             },
         },
     },
-#line 29998
+#line 30018
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_21] =
     {
-#line 29999
+#line 30019
         .trainerName = _("Brother"),
-#line 30000
+#line 30020
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30001
+#line 30021
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 30002
+#line 30022
         .gender = TRAINER_GENDER_MALE,
-#line 30003
+#line 30023
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30004
+#line 30024
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30005
+#line 30025
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74523,63 +74569,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30007
+#line 30027
             .species = SPECIES_FROSMOTH,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30007
+#line 30027
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30010
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30009
-            .ability = ABILITY_ICE_SCALES,
-#line 30008
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 30011
-            .nature = NATURE_MODEST,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30012
-                MOVE_TAILWIND,
-                MOVE_HURRICANE,
-                MOVE_ICE_BEAM,
-                MOVE_BUG_BUZZ,
-            },
-            },
-            {
-#line 30017
-            .species = SPECIES_SUDOWOODO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30017
-            .heldItem = ITEM_QUICK_CLAW,
-#line 30020
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30019
-            .ability = ABILITY_ROCK_HEAD,
-#line 30018
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 30021
-            .nature = NATURE_ADAMANT,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30022
-                MOVE_HEAD_SMASH,
-                MOVE_SUBMISSION,
-                MOVE_WOOD_HAMMER,
-                MOVE_SUCKER_PUNCH,
-            },
-            },
-            {
-#line 30027
-            .species = SPECIES_GOTHITELLE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30027
-            .heldItem = ITEM_WISE_GLASSES,
 #line 30030
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30029
-            .ability = ABILITY_SHADOW_TAG,
+            .ability = ABILITY_ICE_SCALES,
 #line 30028
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74588,6 +74586,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30032
+                MOVE_TAILWIND,
+                MOVE_HURRICANE,
+                MOVE_ICE_BEAM,
+                MOVE_BUG_BUZZ,
+            },
+            },
+            {
+#line 30037
+            .species = SPECIES_SUDOWOODO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30037
+            .heldItem = ITEM_QUICK_CLAW,
+#line 30040
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30039
+            .ability = ABILITY_ROCK_HEAD,
+#line 30038
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 30041
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30042
+                MOVE_HEAD_SMASH,
+                MOVE_SUBMISSION,
+                MOVE_WOOD_HAMMER,
+                MOVE_SUCKER_PUNCH,
+            },
+            },
+            {
+#line 30047
+            .species = SPECIES_GOTHITELLE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30047
+            .heldItem = ITEM_WISE_GLASSES,
+#line 30050
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30049
+            .ability = ABILITY_SHADOW_TAG,
+#line 30048
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 30051
+            .nature = NATURE_MODEST,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30052
                 MOVE_PSYSHOCK,
                 MOVE_NASTY_PLOT,
                 MOVE_THUNDERBOLT,
@@ -74596,22 +74642,22 @@
             },
         },
     },
-#line 30037
+#line 30057
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_22] =
     {
-#line 30038
+#line 30058
         .trainerName = _("Brother"),
-#line 30039
+#line 30059
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30040
+#line 30060
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 30041
+#line 30061
         .gender = TRAINER_GENDER_MALE,
-#line 30042
+#line 30062
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30043
+#line 30063
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30044
+#line 30064
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74619,23 +74665,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30046
+#line 30066
             .species = SPECIES_SKARMORY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30046
+#line 30066
             .heldItem = ITEM_COVERT_CLOAK,
-#line 30049
+#line 30069
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30048
+#line 30068
             .ability = ABILITY_STURDY,
-#line 30047
+#line 30067
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30050
+#line 30070
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30051
+#line 30071
                 MOVE_SPIKES,
                 MOVE_DRILL_RUN,
                 MOVE_DRILL_PECK,
@@ -74643,23 +74689,23 @@
             },
             },
             {
-#line 30056
+#line 30076
             .species = SPECIES_DUSCLOPS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30056
+#line 30076
             .heldItem = ITEM_EVIOLITE,
-#line 30059
+#line 30079
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30058
+#line 30078
             .ability = ABILITY_SHADOW_TAG,
-#line 30057
+#line 30077
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30060
+#line 30080
             .nature = NATURE_BOLD,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30061
+#line 30081
                 MOVE_CONFUSE_RAY,
                 MOVE_PAIN_SPLIT,
                 MOVE_NIGHT_SHADE,
@@ -74667,23 +74713,23 @@
             },
             },
             {
-#line 30066
+#line 30086
             .species = SPECIES_MR_MIME,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30066
+#line 30086
             .heldItem = ITEM_FOCUS_BAND,
-#line 30069
+#line 30089
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30068
+#line 30088
             .ability = ABILITY_TECHNICIAN,
-#line 30067
+#line 30087
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30070
+#line 30090
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30071
+#line 30091
                 MOVE_CONFUSION,
                 MOVE_NASTY_PLOT,
                 MOVE_MAGICAL_LEAF,
@@ -74692,22 +74738,22 @@
             },
         },
     },
-#line 30076
+#line 30096
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_23] =
     {
-#line 30077
+#line 30097
         .trainerName = _("Brother"),
-#line 30078
+#line 30098
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30079
+#line 30099
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_M,
-#line 30080
+#line 30100
         .gender = TRAINER_GENDER_MALE,
-#line 30081
+#line 30101
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30082
+#line 30102
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30083
+#line 30103
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74715,23 +74761,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30085
+#line 30105
             .species = SPECIES_ARIADOS,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30085
+#line 30105
             .heldItem = ITEM_QUICK_CLAW,
-#line 30088
+#line 30108
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30087
+#line 30107
             .ability = ABILITY_SNIPER,
-#line 30086
+#line 30106
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30089
+#line 30109
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30090
+#line 30110
                 MOVE_STICKY_WEB,
                 MOVE_CROSS_POISON,
                 MOVE_MEGAHORN,
@@ -74739,23 +74785,23 @@
             },
             },
             {
-#line 30095
+#line 30115
             .species = SPECIES_TREVENANT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30095
+#line 30115
             .heldItem = ITEM_SITRUS_BERRY,
-#line 30098
+#line 30118
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30097
+#line 30117
             .ability = ABILITY_SHADOW_TAG,
-#line 30096
+#line 30116
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30099
+#line 30119
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30100
+#line 30120
                 MOVE_CONFUSE_RAY,
                 MOVE_SHADOW_CLAW,
                 MOVE_WOOD_HAMMER,
@@ -74763,23 +74809,23 @@
             },
             },
             {
-#line 30105
+#line 30125
             .species = SPECIES_HONCHKROW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30105
+#line 30125
             .heldItem = ITEM_DARK_GEM,
-#line 30108
+#line 30128
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30107
+#line 30127
             .ability = ABILITY_SUPER_LUCK,
-#line 30106
+#line 30126
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30109
+#line 30129
             .nature = NATURE_NAUGHTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30110
+#line 30130
                 MOVE_HURRICANE,
                 MOVE_HEAT_WAVE,
                 MOVE_ESPER_WING,
@@ -74788,22 +74834,22 @@
             },
         },
     },
-#line 30115
+#line 30135
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_24] =
     {
-#line 30116
+#line 30136
         .trainerName = _("Sister"),
-#line 30117
+#line 30137
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30118
+#line 30138
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 30119
+#line 30139
         .gender = TRAINER_GENDER_FEMALE,
-#line 30120
+#line 30140
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30121
+#line 30141
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30122
+#line 30142
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74811,63 +74857,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30124
+#line 30144
             .species = SPECIES_PELIPPER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30124
+#line 30144
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30127
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30126
-            .ability = ABILITY_DRIZZLE,
-#line 30125
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 30128
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30129
-                MOVE_SCALD,
-                MOVE_ICE_BEAM,
-                MOVE_HURRICANE,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 30134
-            .species = SPECIES_POLIWRATH,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30134
-            .heldItem = ITEM_ASSAULT_VEST,
-#line 30137
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30136
-            .ability = ABILITY_SWIFT_SWIM,
-#line 30135
-            .lvl = 86,
-            .ball = POKEBALL_COUNT,
-#line 30138
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30139
-                MOVE_DRAIN_PUNCH,
-                MOVE_ICE_PUNCH,
-                MOVE_JET_PUNCH,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 30144
-            .species = SPECIES_SHIINOTIC,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30144
-            .heldItem = ITEM_QUICK_CLAW,
 #line 30147
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30146
-            .ability = ABILITY_RAIN_DISH,
+            .ability = ABILITY_DRIZZLE,
 #line 30145
             .lvl = 86,
             .ball = POKEBALL_COUNT,
@@ -74876,6 +74874,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30149
+                MOVE_SCALD,
+                MOVE_ICE_BEAM,
+                MOVE_HURRICANE,
+                MOVE_TAILWIND,
+            },
+            },
+            {
+#line 30154
+            .species = SPECIES_POLIWRATH,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30154
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 30157
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30156
+            .ability = ABILITY_SWIFT_SWIM,
+#line 30155
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 30158
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30159
+                MOVE_DRAIN_PUNCH,
+                MOVE_ICE_PUNCH,
+                MOVE_JET_PUNCH,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 30164
+            .species = SPECIES_SHIINOTIC,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30164
+            .heldItem = ITEM_QUICK_CLAW,
+#line 30167
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30166
+            .ability = ABILITY_RAIN_DISH,
+#line 30165
+            .lvl = 86,
+            .ball = POKEBALL_COUNT,
+#line 30168
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30169
                 MOVE_WEATHER_BALL,
                 MOVE_SPORE,
                 MOVE_GIGA_DRAIN,
@@ -74884,22 +74930,22 @@
             },
         },
     },
-#line 30154
+#line 30174
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_25] =
     {
-#line 30155
+#line 30175
         .trainerName = _("Sister"),
-#line 30156
+#line 30176
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30157
+#line 30177
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 30158
+#line 30178
         .gender = TRAINER_GENDER_FEMALE,
-#line 30159
+#line 30179
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30160
+#line 30180
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30161
+#line 30181
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -74907,23 +74953,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30163
+#line 30183
             .species = SPECIES_TORKOAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30163
+#line 30183
             .heldItem = ITEM_QUICK_CLAW,
-#line 30166
+#line 30186
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30165
+#line 30185
             .ability = ABILITY_DROUGHT,
-#line 30164
+#line 30184
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30167
+#line 30187
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30168
+#line 30188
                 MOVE_STEALTH_ROCK,
                 MOVE_EXPLOSION,
                 MOVE_FLARE_BLITZ,
@@ -74931,23 +74977,23 @@
             },
             },
             {
-#line 30173
+#line 30193
             .species = SPECIES_SCOVILLAIN,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30173
+#line 30193
             .heldItem = ITEM_FOCUS_BAND,
-#line 30176
+#line 30196
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30175
+#line 30195
             .ability = ABILITY_CHLOROPHYLL,
-#line 30174
+#line 30194
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30177
+#line 30197
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30178
+#line 30198
                 MOVE_SOLAR_BLADE,
                 MOVE_EARTHQUAKE,
                 MOVE_FLARE_BLITZ,
@@ -74955,23 +75001,23 @@
             },
             },
             {
-#line 30183
+#line 30203
             .species = SPECIES_GOURGEIST_AVERAGE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30183
+#line 30203
             .heldItem = ITEM_SITRUS_BERRY,
-#line 30186
+#line 30206
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30185
+#line 30205
             .ability = ABILITY_HARVEST,
-#line 30184
+#line 30204
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30187
+#line 30207
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30188
+#line 30208
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_FIRE_LASH,
                 MOVE_POWER_WHIP,
@@ -74980,22 +75026,22 @@
             },
         },
     },
-#line 30193
+#line 30213
     [DIFFICULTY_NORMAL][TRAINER_HIDEOUT_GRUNT_26] =
     {
-#line 30194
+#line 30214
         .trainerName = _("Sister"),
-#line 30195
+#line 30215
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
-#line 30196
+#line 30216
         .trainerPic = TRAINER_PIC_ROCKET_GRUNT_F,
-#line 30197
+#line 30217
         .gender = TRAINER_GENDER_FEMALE,
-#line 30198
+#line 30218
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_DANGEROUS,
-#line 30199
+#line 30219
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30200
+#line 30220
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75003,23 +75049,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30202
+#line 30222
             .species = SPECIES_ABOMASNOW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30202
+#line 30222
             .heldItem = ITEM_QUICK_CLAW,
-#line 30205
+#line 30225
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30204
+#line 30224
             .ability = ABILITY_SNOW_WARNING,
-#line 30203
+#line 30223
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30206
+#line 30226
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30207
+#line 30227
                 MOVE_WOOD_HAMMER,
                 MOVE_ICE_HAMMER,
                 MOVE_EARTHQUAKE,
@@ -75027,23 +75073,23 @@
             },
             },
             {
-#line 30212
+#line 30232
             .species = SPECIES_SANDSLASH_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30212
+#line 30232
             .heldItem = ITEM_FOCUS_BAND,
-#line 30215
+#line 30235
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30214
+#line 30234
             .ability = ABILITY_SLUSH_RUSH,
-#line 30213
+#line 30233
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30216
+#line 30236
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30217
+#line 30237
                 MOVE_ICICLE_CRASH,
                 MOVE_IRON_HEAD,
                 MOVE_DRILL_RUN,
@@ -75051,23 +75097,23 @@
             },
             },
             {
-#line 30222
+#line 30242
             .species = SPECIES_BEARTIC,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30222
+#line 30242
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30225
+#line 30245
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30224
+#line 30244
             .ability = ABILITY_SNOW_CLOAK,
-#line 30223
+#line 30243
             .lvl = 86,
             .ball = POKEBALL_COUNT,
-#line 30226
+#line 30246
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30227
+#line 30247
                 MOVE_ICICLE_CRASH,
                 MOVE_EARTHQUAKE,
                 MOVE_LIQUIDATION,
@@ -75076,22 +75122,22 @@
             },
         },
     },
-#line 30232
+#line 30252
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_1] =
     {
-#line 30233
+#line 30253
         .trainerName = _("Grunt"),
-#line 30234
+#line 30254
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30235
+#line 30255
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30236
+#line 30256
         .gender = TRAINER_GENDER_FEMALE,
-#line 30237
+#line 30257
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30238
+#line 30258
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30239
+#line 30259
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75099,23 +75145,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30241
+#line 30261
             .species = SPECIES_TORKOAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30241
+#line 30261
             .heldItem = ITEM_QUICK_CLAW,
-#line 30244
+#line 30264
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30243
+#line 30263
             .ability = ABILITY_WHITE_SMOKE,
-#line 30242
+#line 30262
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30245
+#line 30265
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30246
+#line 30266
                 MOVE_ERUPTION,
                 MOVE_EXPLOSION,
                 MOVE_HEAT_WAVE,
@@ -75123,23 +75169,23 @@
             },
             },
             {
-#line 30251
+#line 30271
             .species = SPECIES_CLAYDOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30251
+#line 30271
             .heldItem = ITEM_WEAKNESS_POLICY,
-#line 30254
+#line 30274
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30253
+#line 30273
             .ability = ABILITY_LEVITATE,
-#line 30252
+#line 30272
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30255
+#line 30275
             .nature = NATURE_NAIVE,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30256
+#line 30276
                 MOVE_LUMINA_CRASH,
                 MOVE_EXPLOSION,
                 MOVE_EARTH_POWER,
@@ -75147,23 +75193,23 @@
             },
             },
             {
-#line 30261
+#line 30281
             .species = SPECIES_SKUNTANK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30261
+#line 30281
             .heldItem = ITEM_FOCUS_BAND,
-#line 30264
+#line 30284
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30263
+#line 30283
             .ability = ABILITY_AFTERMATH,
-#line 30262
+#line 30282
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30265
+#line 30285
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30266
+#line 30286
                 MOVE_GUNK_SHOT,
                 MOVE_EXPLOSION,
                 MOVE_CRUNCH,
@@ -75172,22 +75218,22 @@
             },
         },
     },
-#line 30271
+#line 30291
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_2] =
     {
-#line 30272
+#line 30292
         .trainerName = _("Grunt"),
-#line 30273
+#line 30293
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30274
+#line 30294
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30275
+#line 30295
         .gender = TRAINER_GENDER_MALE,
-#line 30276
+#line 30296
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30277
+#line 30297
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30278
+#line 30298
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75195,63 +75241,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30280
+#line 30300
             .species = SPECIES_GENGAR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30280
+#line 30300
             .heldItem = ITEM_FOCUS_SASH,
-#line 30283
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30282
-            .ability = ABILITY_CURSED_BODY,
-#line 30281
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30284
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30285
-                MOVE_SHADOW_BALL,
-                MOVE_SLUDGE_BOMB,
-                MOVE_THUNDERBOLT,
-                MOVE_DESTINY_BOND,
-            },
-            },
-            {
-#line 30290
-            .species = SPECIES_CERULEDGE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30290
-            .heldItem = ITEM_SCOPE_LENS,
-#line 30293
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30292
-            .ability = ABILITY_SHARPNESS,
-#line 30291
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30294
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30295
-                MOVE_SHADOW_CLAW,
-                MOVE_BITTER_BLADE,
-                MOVE_PSYCHO_CUT,
-                MOVE_X_SCISSOR,
-            },
-            },
-            {
-#line 30300
-            .species = SPECIES_DUSKNOIR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30300
-            .heldItem = ITEM_PUNCHING_GLOVE,
 #line 30303
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30302
-            .ability = ABILITY_IRON_FIST,
+            .ability = ABILITY_CURSED_BODY,
 #line 30301
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75260,6 +75258,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30305
+                MOVE_SHADOW_BALL,
+                MOVE_SLUDGE_BOMB,
+                MOVE_THUNDERBOLT,
+                MOVE_DESTINY_BOND,
+            },
+            },
+            {
+#line 30310
+            .species = SPECIES_CERULEDGE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30310
+            .heldItem = ITEM_SCOPE_LENS,
+#line 30313
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30312
+            .ability = ABILITY_SHARPNESS,
+#line 30311
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30314
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30315
+                MOVE_SHADOW_CLAW,
+                MOVE_BITTER_BLADE,
+                MOVE_PSYCHO_CUT,
+                MOVE_X_SCISSOR,
+            },
+            },
+            {
+#line 30320
+            .species = SPECIES_DUSKNOIR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30320
+            .heldItem = ITEM_PUNCHING_GLOVE,
+#line 30323
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30322
+            .ability = ABILITY_IRON_FIST,
+#line 30321
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30324
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30325
                 MOVE_SHADOW_PUNCH,
                 MOVE_DRAIN_PUNCH,
                 MOVE_ICE_PUNCH,
@@ -75268,22 +75314,22 @@
             },
         },
     },
-#line 30310
+#line 30330
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_5] =
     {
-#line 30311
+#line 30331
         .trainerName = _("Grunt"),
-#line 30312
+#line 30332
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30313
+#line 30333
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30314
+#line 30334
         .gender = TRAINER_GENDER_FEMALE,
-#line 30315
+#line 30335
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30316
+#line 30336
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30317
+#line 30337
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75291,23 +75337,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30319
+#line 30339
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30319
+#line 30339
             .heldItem = ITEM_QUICK_CLAW,
-#line 30322
+#line 30342
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30321
+#line 30341
             .ability = ABILITY_SOLID_ROCK,
-#line 30320
+#line 30340
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30323
+#line 30343
             .nature = NATURE_QUIET,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30324
+#line 30344
                 MOVE_STEALTH_ROCK,
                 MOVE_EXPLOSION,
                 MOVE_HEAT_WAVE,
@@ -75315,63 +75361,15 @@
             },
             },
             {
-#line 30329
+#line 30349
             .species = SPECIES_GOLEM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30329
+#line 30349
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 30332
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30331
-            .ability = ABILITY_STURDY,
-#line 30330
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30333
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30334
-                MOVE_STONE_EDGE,
-                MOVE_EXPLOSION,
-                MOVE_EARTHQUAKE,
-                MOVE_HEAT_CRASH,
-            },
-            },
-            {
-#line 30339
-            .species = SPECIES_TURTONATOR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30339
-            .heldItem = ITEM_WHITE_HERB,
-#line 30342
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30341
-            .ability = ABILITY_SHELL_ARMOR,
-#line 30340
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30343
-            .nature = NATURE_HASTY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30344
-                MOVE_SHELL_SMASH,
-                MOVE_DRAGON_PULSE,
-                MOVE_FLAMETHROWER,
-                MOVE_EXPLOSION,
-            },
-            },
-            {
-#line 30349
-            .species = SPECIES_KLEAVOR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30349
-            .heldItem = ITEM_SCOPE_LENS,
 #line 30352
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30351
-            .ability = ABILITY_SHARPNESS,
+            .ability = ABILITY_STURDY,
 #line 30350
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75380,6 +75378,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30354
+                MOVE_STONE_EDGE,
+                MOVE_EXPLOSION,
+                MOVE_EARTHQUAKE,
+                MOVE_HEAT_CRASH,
+            },
+            },
+            {
+#line 30359
+            .species = SPECIES_TURTONATOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30359
+            .heldItem = ITEM_WHITE_HERB,
+#line 30362
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30361
+            .ability = ABILITY_SHELL_ARMOR,
+#line 30360
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30363
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30364
+                MOVE_SHELL_SMASH,
+                MOVE_DRAGON_PULSE,
+                MOVE_FLAMETHROWER,
+                MOVE_EXPLOSION,
+            },
+            },
+            {
+#line 30369
+            .species = SPECIES_KLEAVOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30369
+            .heldItem = ITEM_SCOPE_LENS,
+#line 30372
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30371
+            .ability = ABILITY_SHARPNESS,
+#line 30370
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30373
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30374
                 MOVE_STONE_AXE,
                 MOVE_X_SCISSOR,
                 MOVE_AQUA_CUTTER,
@@ -75388,22 +75434,22 @@
             },
         },
     },
-#line 30359
+#line 30379
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_6] =
     {
-#line 30360
+#line 30380
         .trainerName = _("Grunt"),
-#line 30361
+#line 30381
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30362
+#line 30382
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30363
+#line 30383
         .gender = TRAINER_GENDER_MALE,
-#line 30364
+#line 30384
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30365
+#line 30385
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30366
+#line 30386
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75411,63 +75457,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30368
+#line 30388
             .species = SPECIES_ARCANINE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30368
+#line 30388
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30371
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30370
-            .ability = ABILITY_INTIMIDATE,
-#line 30369
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30372
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30373
-                MOVE_FLARE_BLITZ,
-                MOVE_WILD_CHARGE,
-                MOVE_PLAY_ROUGH,
-                MOVE_EXTREMESPEED,
-            },
-            },
-            {
-#line 30378
-            .species = SPECIES_GRIMMSNARL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30378
-            .heldItem = ITEM_RED_CARD,
-#line 30381
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30380
-            .ability = ABILITY_PICKPOCKET,
-#line 30379
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30382
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30383
-                MOVE_FALSE_SURRENDER,
-                MOVE_SPIRIT_BREAK,
-                MOVE_DRAIN_PUNCH,
-                MOVE_POWER_UP_PUNCH,
-            },
-            },
-            {
-#line 30388
-            .species = SPECIES_ARMALDO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30388
-            .heldItem = ITEM_SCOPE_LENS,
 #line 30391
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30390
-            .ability = ABILITY_SHARPNESS,
+            .ability = ABILITY_INTIMIDATE,
 #line 30389
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75476,22 +75474,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30393
-                MOVE_X_SCISSOR,
-                MOVE_STONE_EDGE,
-                MOVE_AQUA_CUTTER,
-                MOVE_SWORDS_DANCE,
+                MOVE_FLARE_BLITZ,
+                MOVE_WILD_CHARGE,
+                MOVE_PLAY_ROUGH,
+                MOVE_EXTREMESPEED,
             },
             },
             {
 #line 30398
-            .species = SPECIES_FALINKS,
+            .species = SPECIES_GRIMMSNARL,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 30398
-            .heldItem = ITEM_WEAKNESS_POLICY,
+            .heldItem = ITEM_RED_CARD,
 #line 30401
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30400
-            .ability = ABILITY_DEFIANT,
+            .ability = ABILITY_PICKPOCKET,
 #line 30399
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75500,6 +75498,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30403
+                MOVE_FALSE_SURRENDER,
+                MOVE_SPIRIT_BREAK,
+                MOVE_DRAIN_PUNCH,
+                MOVE_POWER_UP_PUNCH,
+            },
+            },
+            {
+#line 30408
+            .species = SPECIES_ARMALDO,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30408
+            .heldItem = ITEM_SCOPE_LENS,
+#line 30411
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30410
+            .ability = ABILITY_SHARPNESS,
+#line 30409
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30412
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30413
+                MOVE_X_SCISSOR,
+                MOVE_STONE_EDGE,
+                MOVE_AQUA_CUTTER,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 30418
+            .species = SPECIES_FALINKS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30418
+            .heldItem = ITEM_WEAKNESS_POLICY,
+#line 30421
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30420
+            .ability = ABILITY_DEFIANT,
+#line 30419
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30422
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30423
                 MOVE_NO_RETREAT,
                 MOVE_DRAIN_PUNCH,
                 MOVE_POWER_TRIP,
@@ -75507,23 +75553,23 @@
             },
             },
             {
-#line 30408
+#line 30428
             .species = SPECIES_WEEZING,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30408
+#line 30428
             .heldItem = ITEM_FOCUS_BAND,
-#line 30411
+#line 30431
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30410
+#line 30430
             .ability = ABILITY_LEVITATE,
-#line 30409
+#line 30429
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30412
+#line 30432
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30413
+#line 30433
                 MOVE_SLUDGE_BOMB,
                 MOVE_DARK_PULSE,
                 MOVE_MISTY_EXPLOSION,
@@ -75532,22 +75578,22 @@
             },
         },
     },
-#line 30418
+#line 30438
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_3] =
     {
-#line 30419
+#line 30439
         .trainerName = _("Grunt"),
-#line 30420
+#line 30440
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30421
+#line 30441
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30422
+#line 30442
         .gender = TRAINER_GENDER_MALE,
-#line 30423
+#line 30443
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30424
+#line 30444
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30425
+#line 30445
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75555,63 +75601,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30427
+#line 30447
             .species = SPECIES_TORKOAL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30427
+#line 30447
             .heldItem = ITEM_QUICK_CLAW,
-#line 30430
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30429
-            .ability = ABILITY_DROUGHT,
-#line 30428
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30431
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30432
-                MOVE_FLARE_BLITZ,
-                MOVE_STONE_EDGE,
-                MOVE_HIGH_HORSEPOWER,
-                MOVE_CURSE,
-            },
-            },
-            {
-#line 30437
-            .species = SPECIES_VICTREEBEL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30437
-            .heldItem = ITEM_BRIGHTPOWDER,
-#line 30440
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30439
-            .ability = ABILITY_CHLOROPHYLL,
-#line 30438
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30441
-            .nature = NATURE_HASTY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30442
-                MOVE_SOLAR_BLADE,
-                MOVE_GUNK_SHOT,
-                MOVE_WEATHER_BALL,
-                MOVE_GROWTH,
-            },
-            },
-            {
-#line 30447
-            .species = SPECIES_INCINEROAR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30447
-            .heldItem = ITEM_ASSAULT_VEST,
 #line 30450
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30449
-            .ability = ABILITY_INTIMIDATE,
+            .ability = ABILITY_DROUGHT,
 #line 30448
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75621,6 +75619,54 @@
             .moves = {
 #line 30452
                 MOVE_FLARE_BLITZ,
+                MOVE_STONE_EDGE,
+                MOVE_HIGH_HORSEPOWER,
+                MOVE_CURSE,
+            },
+            },
+            {
+#line 30457
+            .species = SPECIES_VICTREEBEL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30457
+            .heldItem = ITEM_BRIGHTPOWDER,
+#line 30460
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30459
+            .ability = ABILITY_CHLOROPHYLL,
+#line 30458
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30461
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30462
+                MOVE_SOLAR_BLADE,
+                MOVE_GUNK_SHOT,
+                MOVE_WEATHER_BALL,
+                MOVE_GROWTH,
+            },
+            },
+            {
+#line 30467
+            .species = SPECIES_INCINEROAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30467
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 30470
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30469
+            .ability = ABILITY_INTIMIDATE,
+#line 30468
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30471
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30472
+                MOVE_FLARE_BLITZ,
                 MOVE_DARKEST_LARIAT,
                 MOVE_FAKE_OUT,
                 MOVE_THUNDERPUNCH,
@@ -75628,22 +75674,22 @@
             },
         },
     },
-#line 30457
+#line 30477
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_4] =
     {
-#line 30458
+#line 30478
         .trainerName = _("Grunt"),
-#line 30459
+#line 30479
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30460
+#line 30480
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30461
+#line 30481
         .gender = TRAINER_GENDER_MALE,
-#line 30462
+#line 30482
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30463
+#line 30483
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30464
+#line 30484
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75651,23 +75697,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30466
+#line 30486
             .species = SPECIES_CHERRIM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30466
+#line 30486
             .heldItem = ITEM_FOCUS_SASH,
-#line 30469
+#line 30489
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30468
+#line 30488
             .ability = ABILITY_FLOWER_GIFT,
-#line 30467
+#line 30487
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30470
+#line 30490
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30471
+#line 30491
                 MOVE_WEATHER_BALL,
                 MOVE_SOLAR_BLADE,
                 MOVE_POLLEN_PUFF,
@@ -75675,23 +75721,23 @@
             },
             },
             {
-#line 30476
+#line 30496
             .species = SPECIES_STONJOURNER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30476
+#line 30496
             .heldItem = ITEM_ASSAULT_VEST,
-#line 30479
+#line 30499
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30478
+#line 30498
             .ability = ABILITY_POWER_SPOT,
-#line 30477
+#line 30497
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30480
+#line 30500
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30481
+#line 30501
                 MOVE_STONE_EDGE,
                 MOVE_HIGH_HORSEPOWER,
                 MOVE_HEAT_CRASH,
@@ -75700,22 +75746,22 @@
             },
         },
     },
-#line 30486
+#line 30506
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_7] =
     {
-#line 30487
+#line 30507
         .trainerName = _("Grunt"),
-#line 30488
+#line 30508
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30489
+#line 30509
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30490
+#line 30510
         .gender = TRAINER_GENDER_MALE,
-#line 30491
+#line 30511
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30492
+#line 30512
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30493
+#line 30513
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75723,63 +75769,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30495
+#line 30515
             .species = SPECIES_CRUSTLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30495
+#line 30515
             .heldItem = ITEM_RED_CARD,
-#line 30498
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30497
-            .ability = ABILITY_STURDY,
-#line 30496
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30499
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30500
-                MOVE_STONE_EDGE,
-                MOVE_EARTHQUAKE,
-                MOVE_X_SCISSOR,
-                MOVE_STEALTH_ROCK,
-            },
-            },
-            {
-#line 30505
-            .species = SPECIES_ZOROARK,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30505
-            .heldItem = ITEM_FOCUS_BAND,
-#line 30508
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30507
-            .ability = ABILITY_ILLUSION,
-#line 30506
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30509
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30510
-                MOVE_FLAMETHROWER,
-                MOVE_NIGHT_DAZE,
-                MOVE_NASTY_PLOT,
-                MOVE_FOCUS_BLAST,
-            },
-            },
-            {
-#line 30515
-            .species = SPECIES_BEWEAR,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30515
-            .heldItem = ITEM_ASSAULT_VEST,
 #line 30518
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30517
-            .ability = ABILITY_FLUFFY,
+            .ability = ABILITY_STURDY,
 #line 30516
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75788,6 +75786,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30520
+                MOVE_STONE_EDGE,
+                MOVE_EARTHQUAKE,
+                MOVE_X_SCISSOR,
+                MOVE_STEALTH_ROCK,
+            },
+            },
+            {
+#line 30525
+            .species = SPECIES_ZOROARK,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30525
+            .heldItem = ITEM_FOCUS_BAND,
+#line 30528
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30527
+            .ability = ABILITY_ILLUSION,
+#line 30526
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30529
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30530
+                MOVE_FLAMETHROWER,
+                MOVE_NIGHT_DAZE,
+                MOVE_NASTY_PLOT,
+                MOVE_FOCUS_BLAST,
+            },
+            },
+            {
+#line 30535
+            .species = SPECIES_BEWEAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30535
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 30538
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30537
+            .ability = ABILITY_FLUFFY,
+#line 30536
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30539
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30540
                 MOVE_DRAIN_PUNCH,
                 MOVE_BODY_SLAM,
                 MOVE_DARKEST_LARIAT,
@@ -75795,23 +75841,23 @@
             },
             },
             {
-#line 30525
+#line 30545
             .species = SPECIES_GARGANACL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30525
+#line 30545
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30528
+#line 30548
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30527
+#line 30547
             .ability = ABILITY_PURIFYING_SALT,
-#line 30526
+#line 30546
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30529
+#line 30549
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30530
+#line 30550
                 MOVE_STONE_EDGE,
                 MOVE_RECOVER,
                 MOVE_CURSE,
@@ -75819,21 +75865,21 @@
             },
             },
             {
-#line 30535
+#line 30555
             .species = SPECIES_DELPHOX,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30538
+#line 30558
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30537
+#line 30557
             .ability = ABILITY_MAGICIAN,
-#line 30536
+#line 30556
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30539
+#line 30559
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30540
+#line 30560
                 MOVE_FLAMETHROWER,
                 MOVE_PSYSHOCK,
                 MOVE_SCORCHING_SANDS,
@@ -75842,22 +75888,22 @@
             },
         },
     },
-#line 30545
+#line 30565
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_8] =
     {
-#line 30546
+#line 30566
         .trainerName = _("Grunt"),
-#line 30547
+#line 30567
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30548
+#line 30568
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30549
+#line 30569
         .gender = TRAINER_GENDER_MALE,
-#line 30550
+#line 30570
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30551
+#line 30571
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30552
+#line 30572
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -75865,63 +75911,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30554
+#line 30574
             .species = SPECIES_STEELIX,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30554
+#line 30574
             .heldItem = ITEM_CUSTAP_BERRY,
-#line 30557
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30556
-            .ability = ABILITY_STURDY,
-#line 30555
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30558
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30559
-                MOVE_IRON_TAIL,
-                MOVE_EARTHQUAKE,
-                MOVE_EXPLOSION,
-                MOVE_STEALTH_ROCK,
-            },
-            },
-            {
-#line 30564
-            .species = SPECIES_MISMAGIUS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30564
-            .heldItem = ITEM_LIFE_ORB,
-#line 30567
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30566
-            .ability = ABILITY_LEVITATE,
-#line 30565
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30568
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30569
-                MOVE_SHADOW_BALL,
-                MOVE_DAZZLING_GLEAM,
-                MOVE_NASTY_PLOT,
-                MOVE_DESTINY_BOND,
-            },
-            },
-            {
-#line 30574
-            .species = SPECIES_ABSOL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30574
-            .heldItem = ITEM_SCOPE_LENS,
 #line 30577
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30576
-            .ability = ABILITY_SUPER_LUCK,
+            .ability = ABILITY_STURDY,
 #line 30575
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75930,22 +75928,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30579
-                MOVE_NIGHT_SLASH,
-                MOVE_PSYCHO_CUT,
-                MOVE_X_SCISSOR,
-                MOVE_SWORDS_DANCE,
+                MOVE_IRON_TAIL,
+                MOVE_EARTHQUAKE,
+                MOVE_EXPLOSION,
+                MOVE_STEALTH_ROCK,
             },
             },
             {
 #line 30584
-            .species = SPECIES_HEATMOR,
+            .species = SPECIES_MISMAGIUS,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 30584
-            .heldItem = ITEM_SALAC_BERRY,
+            .heldItem = ITEM_LIFE_ORB,
 #line 30587
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30586
-            .ability = ABILITY_GLUTTONY,
+            .ability = ABILITY_LEVITATE,
 #line 30585
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -75954,6 +75952,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30589
+                MOVE_SHADOW_BALL,
+                MOVE_DAZZLING_GLEAM,
+                MOVE_NASTY_PLOT,
+                MOVE_DESTINY_BOND,
+            },
+            },
+            {
+#line 30594
+            .species = SPECIES_ABSOL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30594
+            .heldItem = ITEM_SCOPE_LENS,
+#line 30597
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30596
+            .ability = ABILITY_SUPER_LUCK,
+#line 30595
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30598
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30599
+                MOVE_NIGHT_SLASH,
+                MOVE_PSYCHO_CUT,
+                MOVE_X_SCISSOR,
+                MOVE_SWORDS_DANCE,
+            },
+            },
+            {
+#line 30604
+            .species = SPECIES_HEATMOR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30604
+            .heldItem = ITEM_SALAC_BERRY,
+#line 30607
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30606
+            .ability = ABILITY_GLUTTONY,
+#line 30605
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30608
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30609
                 MOVE_HEAT_WAVE,
                 MOVE_GIGA_DRAIN,
                 MOVE_FOCUS_BLAST,
@@ -75961,23 +76007,23 @@
             },
             },
             {
-#line 30594
+#line 30614
             .species = SPECIES_RHYDON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30594
+#line 30614
             .heldItem = ITEM_QUICK_CLAW,
-#line 30597
+#line 30617
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30596
+#line 30616
             .ability = ABILITY_ROCK_HEAD,
-#line 30595
+#line 30615
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30598
+#line 30618
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30599
+#line 30619
                 MOVE_MEGAHORN,
                 MOVE_EARTHQUAKE,
                 MOVE_ROCK_SLIDE,
@@ -75986,22 +76032,22 @@
             },
         },
     },
-#line 30604
+#line 30624
     [DIFFICULTY_NORMAL][TRAINER_EMILY] =
     {
-#line 30605
+#line 30625
         .trainerName = _("Emily"),
-#line 30606
+#line 30626
         .trainerClass = TRAINER_CLASS_QUIZZER,
-#line 30607
+#line 30627
         .trainerPic = TRAINER_PIC_COOLTRAINER_F,
-#line 30608
+#line 30628
         .gender = TRAINER_GENDER_FEMALE,
-#line 30609
+#line 30629
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 30610
+#line 30630
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30611
+#line 30631
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76009,62 +76055,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30613
+#line 30633
             .species = SPECIES_SKITTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30615
+#line 30635
             .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
-#line 30614
+#line 30634
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 30616
+#line 30636
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 30618
+#line 30638
             .species = SPECIES_MIGHTYENA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30620
+#line 30640
             .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
-#line 30619
+#line 30639
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 30621
+#line 30641
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 30623
+#line 30643
             .species = SPECIES_ZIGZAGOON,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30625
+#line 30645
             .iv = TRAINER_PARTY_IVS(1, 1, 1, 1, 1, 1),
-#line 30624
+#line 30644
             .lvl = 31,
             .ball = POKEBALL_COUNT,
-#line 30626
+#line 30646
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 30628
+#line 30648
     [DIFFICULTY_NORMAL][TRAINER_EMMA] =
     {
-#line 30629
+#line 30649
         .trainerName = _("Emma"),
-#line 30630
+#line 30650
         .trainerClass = TRAINER_CLASS_QUIZZER,
-#line 30631
+#line 30651
         .trainerPic = TRAINER_PIC_COOLTRAINER_F,
-#line 30632
+#line 30652
         .gender = TRAINER_GENDER_FEMALE,
-#line 30633
+#line 30653
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 30634
+#line 30654
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30635
+#line 30655
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76072,62 +76118,62 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30637
+#line 30657
             .species = SPECIES_SKITTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30639
+#line 30659
             .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
-#line 30638
+#line 30658
             .lvl = 33,
             .ball = POKEBALL_COUNT,
-#line 30640
+#line 30660
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 30642
+#line 30662
             .species = SPECIES_MIGHTYENA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30644
+#line 30664
             .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
-#line 30643
+#line 30663
             .lvl = 33,
             .ball = POKEBALL_COUNT,
-#line 30645
+#line 30665
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 30647
+#line 30667
             .species = SPECIES_LINOONE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30649
+#line 30669
             .iv = TRAINER_PARTY_IVS(2, 2, 2, 2, 2, 2),
-#line 30648
+#line 30668
             .lvl = 33,
             .ball = POKEBALL_COUNT,
-#line 30650
+#line 30670
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 30652
+#line 30672
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_11] =
     {
-#line 30653
+#line 30673
         .trainerName = _("Grunt"),
-#line 30654
+#line 30674
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30655
+#line 30675
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30656
+#line 30676
         .gender = TRAINER_GENDER_MALE,
-#line 30657
+#line 30677
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30658
+#line 30678
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30659
+#line 30679
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76135,23 +76181,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30661
+#line 30681
             .species = SPECIES_CAMERUPT,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30661
+#line 30681
             .heldItem = ITEM_QUICK_CLAW,
-#line 30664
+#line 30684
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30663
+#line 30683
             .ability = ABILITY_SOLID_ROCK,
-#line 30662
+#line 30682
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30665
+#line 30685
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30666
+#line 30686
                 MOVE_HEAT_WAVE,
                 MOVE_EARTHQUAKE,
                 MOVE_EXPLOSION,
@@ -76159,23 +76205,23 @@
             },
             },
             {
-#line 30671
+#line 30691
             .species = SPECIES_CLAYDOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30671
+#line 30691
             .heldItem = ITEM_QUICK_CLAW,
-#line 30674
+#line 30694
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30673
+#line 30693
             .ability = ABILITY_LEVITATE,
-#line 30672
+#line 30692
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30675
+#line 30695
             .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30676
+#line 30696
                 MOVE_LUMINA_CRASH,
                 MOVE_EARTHQUAKE,
                 MOVE_EXPLOSION,
@@ -76183,23 +76229,23 @@
             },
             },
             {
-#line 30681
+#line 30701
             .species = SPECIES_GOLEM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30681
+#line 30701
             .heldItem = ITEM_QUICK_CLAW,
-#line 30684
+#line 30704
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30683
+#line 30703
             .ability = ABILITY_STURDY,
-#line 30682
+#line 30702
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30685
+#line 30705
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30686
+#line 30706
                 MOVE_ROCK_SLIDE,
                 MOVE_EARTHQUAKE,
                 MOVE_EXPLOSION,
@@ -76208,22 +76254,22 @@
             },
         },
     },
-#line 30691
+#line 30711
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_12] =
     {
-#line 30692
+#line 30712
         .trainerName = _("Grunt"),
-#line 30693
+#line 30713
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30694
+#line 30714
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30695
+#line 30715
         .gender = TRAINER_GENDER_MALE,
-#line 30696
+#line 30716
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30697
+#line 30717
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30698
+#line 30718
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76231,63 +76277,15 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30700
+#line 30720
             .species = SPECIES_DRIFBLIM,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30700
+#line 30720
             .heldItem = ITEM_FLAME_ORB,
-#line 30703
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30702
-            .ability = ABILITY_FLARE_BOOST,
-#line 30701
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30704
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30705
-                MOVE_HEAT_WAVE,
-                MOVE_OMINOUS_WIND,
-                MOVE_AIR_SLASH,
-                MOVE_TAILWIND,
-            },
-            },
-            {
-#line 30710
-            .species = SPECIES_BEHEEYEM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30710
-            .heldItem = ITEM_LIFE_ORB,
-#line 30713
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30712
-            .ability = ABILITY_TELEPATHY,
-#line 30711
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30714
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30715
-                MOVE_PSYSHOCK,
-                MOVE_THUNDERBOLT,
-                MOVE_ALLY_SWITCH,
-                MOVE_SHADOW_BALL,
-            },
-            },
-            {
-#line 30720
-            .species = SPECIES_ROTOM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30720
-            .heldItem = ITEM_FOCUS_SASH,
 #line 30723
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30722
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_FLARE_BOOST,
 #line 30721
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -76296,6 +76294,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30725
+                MOVE_HEAT_WAVE,
+                MOVE_OMINOUS_WIND,
+                MOVE_AIR_SLASH,
+                MOVE_TAILWIND,
+            },
+            },
+            {
+#line 30730
+            .species = SPECIES_BEHEEYEM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30730
+            .heldItem = ITEM_LIFE_ORB,
+#line 30733
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30732
+            .ability = ABILITY_TELEPATHY,
+#line 30731
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30734
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30735
+                MOVE_PSYSHOCK,
+                MOVE_THUNDERBOLT,
+                MOVE_ALLY_SWITCH,
+                MOVE_SHADOW_BALL,
+            },
+            },
+            {
+#line 30740
+            .species = SPECIES_ROTOM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30740
+            .heldItem = ITEM_FOCUS_SASH,
+#line 30743
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30742
+            .ability = ABILITY_LEVITATE,
+#line 30741
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30744
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30745
                 MOVE_SHADOW_BALL,
                 MOVE_THUNDERBOLT,
                 MOVE_NASTY_PLOT,
@@ -76304,22 +76350,22 @@
             },
         },
     },
-#line 30730
+#line 30750
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_13] =
     {
-#line 30731
+#line 30751
         .trainerName = _("Grunt"),
-#line 30732
+#line 30752
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30733
+#line 30753
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_F,
-#line 30734
+#line 30754
         .gender = TRAINER_GENDER_MALE,
-#line 30735
+#line 30755
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30736
+#line 30756
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30737
+#line 30757
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76327,23 +76373,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30739
+#line 30759
             .species = SPECIES_DRAPION,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30739
+#line 30759
             .heldItem = ITEM_AIR_BALLOON,
-#line 30742
+#line 30762
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30741
+#line 30761
             .ability = ABILITY_SNIPER,
-#line 30740
+#line 30760
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30743
+#line 30763
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30744
+#line 30764
                 MOVE_CROSS_POISON,
                 MOVE_NIGHT_SLASH,
                 MOVE_TOXIC_SPIKES,
@@ -76351,63 +76397,15 @@
             },
             },
             {
-#line 30749
+#line 30769
             .species = SPECIES_SOLROCK,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30749
+#line 30769
             .heldItem = ITEM_BRIGHTPOWDER,
-#line 30752
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30751
-            .ability = ABILITY_LEVITATE,
-#line 30750
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30753
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30754
-                MOVE_STONE_EDGE,
-                MOVE_EXPLOSION,
-                MOVE_ZEN_HEADBUTT,
-                MOVE_EARTHQUAKE,
-            },
-            },
-            {
-#line 30759
-            .species = SPECIES_SCOVILLAIN,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30759
-            .heldItem = ITEM_FOCUS_BAND,
-#line 30762
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30761
-            .ability = ABILITY_MOODY,
-#line 30760
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30763
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30764
-                MOVE_PROTECT,
-                MOVE_FLAMETHROWER,
-                MOVE_ENERGY_BALL,
-                MOVE_SCORCHING_SANDS,
-            },
-            },
-            {
-#line 30769
-            .species = SPECIES_RUNERIGUS,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30769
-            .heldItem = ITEM_ASSAULT_VEST,
 #line 30772
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30771
-            .ability = ABILITY_WANDERING_SPIRIT,
+            .ability = ABILITY_LEVITATE,
 #line 30770
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -76416,6 +76414,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30774
+                MOVE_STONE_EDGE,
+                MOVE_EXPLOSION,
+                MOVE_ZEN_HEADBUTT,
+                MOVE_EARTHQUAKE,
+            },
+            },
+            {
+#line 30779
+            .species = SPECIES_SCOVILLAIN,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30779
+            .heldItem = ITEM_FOCUS_BAND,
+#line 30782
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30781
+            .ability = ABILITY_MOODY,
+#line 30780
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30783
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30784
+                MOVE_PROTECT,
+                MOVE_FLAMETHROWER,
+                MOVE_ENERGY_BALL,
+                MOVE_SCORCHING_SANDS,
+            },
+            },
+            {
+#line 30789
+            .species = SPECIES_RUNERIGUS,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30789
+            .heldItem = ITEM_ASSAULT_VEST,
+#line 30792
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30791
+            .ability = ABILITY_WANDERING_SPIRIT,
+#line 30790
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30793
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30794
                 MOVE_SPIRIT_SHACKLE,
                 MOVE_EARTHQUAKE,
                 MOVE_BODY_PRESS,
@@ -76423,23 +76469,23 @@
             },
             },
             {
-#line 30779
+#line 30799
             .species = SPECIES_SCRAFTY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30779
+#line 30799
             .heldItem = ITEM_ROSELI_BERRY,
-#line 30782
+#line 30802
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30781
+#line 30801
             .ability = ABILITY_MOXIE,
-#line 30780
+#line 30800
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30783
+#line 30803
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30784
+#line 30804
                 MOVE_DRAIN_PUNCH,
                 MOVE_CRUNCH,
                 MOVE_POISON_JAB,
@@ -76448,22 +76494,22 @@
             },
         },
     },
-#line 30789
+#line 30809
     [DIFFICULTY_NORMAL][TRAINER_MAUVILLE_GRUNT_14] =
     {
-#line 30790
+#line 30810
         .trainerName = _("Grunt"),
-#line 30791
+#line 30811
         .trainerClass = TRAINER_CLASS_TEAM_MAGMA,
-#line 30792
+#line 30812
         .trainerPic = TRAINER_PIC_MAGMA_GRUNT_M,
-#line 30793
+#line 30813
         .gender = TRAINER_GENDER_MALE,
-#line 30794
+#line 30814
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 30795
+#line 30815
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30796
+#line 30816
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76471,23 +76517,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30798
+#line 30818
             .species = SPECIES_NINETALES,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30798
+#line 30818
             .heldItem = ITEM_LIFE_ORB,
-#line 30801
+#line 30821
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30800
+#line 30820
             .ability = ABILITY_DROUGHT,
-#line 30799
+#line 30819
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30802
+#line 30822
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30803
+#line 30823
                 MOVE_FLAMETHROWER,
                 MOVE_SOLARBEAM,
                 MOVE_EXTRASENSORY,
@@ -76495,63 +76541,15 @@
             },
             },
             {
-#line 30808
+#line 30828
             .species = SPECIES_TANGELA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30808
+#line 30828
             .heldItem = ITEM_EVIOLITE,
-#line 30811
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30810
-            .ability = ABILITY_CHLOROPHYLL,
-#line 30809
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30812
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30813
-                MOVE_WEATHER_BALL,
-                MOVE_SOLARBEAM,
-                MOVE_ANCIENTPOWER,
-                MOVE_WRING_OUT,
-            },
-            },
-            {
-#line 30818
-            .species = SPECIES_ALTARIA,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30818
-            .heldItem = ITEM_YACHE_BERRY,
-#line 30821
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30820
-            .ability = ABILITY_NATURAL_CURE,
-#line 30819
-            .lvl = 54,
-            .ball = POKEBALL_COUNT,
-#line 30822
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30823
-                MOVE_TEMPER_FLARE,
-                MOVE_DRAGON_DANCE,
-                MOVE_DRAGON_CLAW,
-                MOVE_DUAL_WINGBEAT,
-            },
-            },
-            {
-#line 30828
-            .species = SPECIES_LUNATONE,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30828
-            .heldItem = ITEM_FOCUS_BAND,
 #line 30831
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30830
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_CHLOROPHYLL,
 #line 30829
             .lvl = 54,
             .ball = POKEBALL_COUNT,
@@ -76560,6 +76558,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30833
+                MOVE_WEATHER_BALL,
+                MOVE_SOLARBEAM,
+                MOVE_ANCIENTPOWER,
+                MOVE_WRING_OUT,
+            },
+            },
+            {
+#line 30838
+            .species = SPECIES_ALTARIA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30838
+            .heldItem = ITEM_YACHE_BERRY,
+#line 30841
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30840
+            .ability = ABILITY_NATURAL_CURE,
+#line 30839
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30842
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30843
+                MOVE_TEMPER_FLARE,
+                MOVE_DRAGON_DANCE,
+                MOVE_DRAGON_CLAW,
+                MOVE_DUAL_WINGBEAT,
+            },
+            },
+            {
+#line 30848
+            .species = SPECIES_LUNATONE,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30848
+            .heldItem = ITEM_FOCUS_BAND,
+#line 30851
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30850
+            .ability = ABILITY_LEVITATE,
+#line 30849
+            .lvl = 54,
+            .ball = POKEBALL_COUNT,
+#line 30852
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30853
                 MOVE_ANCIENTPOWER,
                 MOVE_SOLARBEAM,
                 MOVE_PSYCHIC,
@@ -76567,23 +76613,23 @@
             },
             },
             {
-#line 30838
+#line 30858
             .species = SPECIES_HONCHKROW,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30838
+#line 30858
             .heldItem = ITEM_SCOPE_LENS,
-#line 30841
+#line 30861
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30840
+#line 30860
             .ability = ABILITY_SUPER_LUCK,
-#line 30839
+#line 30859
             .lvl = 54,
             .ball = POKEBALL_COUNT,
-#line 30842
+#line 30862
             .nature = NATURE_TIMID,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30843
+#line 30863
                 MOVE_DARK_PULSE,
                 MOVE_ESPER_WING,
                 MOVE_HEAT_WAVE,
@@ -76592,22 +76638,22 @@
             },
         },
     },
-#line 30848
+#line 30868
     [DIFFICULTY_NORMAL][TRAINER_AQUA_PYRE_1] =
     {
-#line 30849
+#line 30869
         .trainerName = _("Grunt"),
-#line 30850
+#line 30870
         .trainerClass = TRAINER_CLASS_TEAM_AQUA,
-#line 30851
+#line 30871
         .trainerPic = TRAINER_PIC_AQUA_GRUNT_M,
-#line 30852
+#line 30872
         .gender = TRAINER_GENDER_MALE,
-#line 30853
+#line 30873
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 30854
+#line 30874
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30855
+#line 30875
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76615,23 +76661,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30857
+#line 30877
             .species = SPECIES_LIEPARD,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30857
+#line 30877
             .heldItem = ITEM_FOCUS_SASH,
-#line 30860
+#line 30880
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30859
+#line 30879
             .ability = ABILITY_PRANKSTER,
-#line 30858
+#line 30878
             .lvl = 65,
             .ball = POKEBALL_COUNT,
-#line 30861
+#line 30881
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30862
+#line 30882
                 MOVE_ASSIST,
                 MOVE_PLAY_ROUGH,
                 MOVE_THUNDER_WAVE,
@@ -76639,63 +76685,15 @@
             },
             },
             {
-#line 30867
+#line 30887
             .species = SPECIES_HUNTAIL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30867
+#line 30887
             .heldItem = ITEM_WHITE_HERB,
-#line 30870
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30869
-            .ability = ABILITY_WATER_VEIL,
-#line 30868
-            .lvl = 65,
-            .ball = POKEBALL_COUNT,
-#line 30871
-            .nature = NATURE_JOLLY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30872
-                MOVE_WAVE_CRASH,
-                MOVE_ICE_FANG,
-                MOVE_CRUNCH,
-                MOVE_SHELL_SMASH,
-            },
-            },
-            {
-#line 30877
-            .species = SPECIES_TOEDSCRUEL,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30877
-            .heldItem = ITEM_YACHE_BERRY,
-#line 30880
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30879
-            .ability = ABILITY_MYCELIUM_MIGHT,
-#line 30878
-            .lvl = 65,
-            .ball = POKEBALL_COUNT,
-#line 30881
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 30882
-                MOVE_SPORE,
-                MOVE_EARTH_POWER,
-                MOVE_ENERGY_BALL,
-                MOVE_POWER_GEM,
-            },
-            },
-            {
-#line 30887
-            .species = SPECIES_CRAWDAUNT,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30887
-            .heldItem = ITEM_LIFE_ORB,
 #line 30890
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 30889
-            .ability = ABILITY_ADAPTABILITY,
+            .ability = ABILITY_WATER_VEIL,
 #line 30888
             .lvl = 65,
             .ball = POKEBALL_COUNT,
@@ -76704,6 +76702,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 30892
+                MOVE_WAVE_CRASH,
+                MOVE_ICE_FANG,
+                MOVE_CRUNCH,
+                MOVE_SHELL_SMASH,
+            },
+            },
+            {
+#line 30897
+            .species = SPECIES_TOEDSCRUEL,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30897
+            .heldItem = ITEM_YACHE_BERRY,
+#line 30900
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30899
+            .ability = ABILITY_MYCELIUM_MIGHT,
+#line 30898
+            .lvl = 65,
+            .ball = POKEBALL_COUNT,
+#line 30901
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30902
+                MOVE_SPORE,
+                MOVE_EARTH_POWER,
+                MOVE_ENERGY_BALL,
+                MOVE_POWER_GEM,
+            },
+            },
+            {
+#line 30907
+            .species = SPECIES_CRAWDAUNT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 30907
+            .heldItem = ITEM_LIFE_ORB,
+#line 30910
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 30909
+            .ability = ABILITY_ADAPTABILITY,
+#line 30908
+            .lvl = 65,
+            .ball = POKEBALL_COUNT,
+#line 30911
+            .nature = NATURE_JOLLY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 30912
                 MOVE_CRABHAMMER,
                 MOVE_KNOCK_OFF,
                 MOVE_ICE_HAMMER,
@@ -76712,22 +76758,22 @@
             },
         },
     },
-#line 30897
+#line 30917
     [DIFFICULTY_NORMAL][TRAINER_AQUA_PYRE_2] =
     {
-#line 30898
+#line 30918
         .trainerName = _("Grunt"),
-#line 30899
+#line 30919
         .trainerClass = TRAINER_CLASS_TEAM_AQUA,
-#line 30900
+#line 30920
         .trainerPic = TRAINER_PIC_AQUA_GRUNT_F,
-#line 30901
+#line 30921
         .gender = TRAINER_GENDER_MALE,
-#line 30902
+#line 30922
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 30903
+#line 30923
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 30904
+#line 30924
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76735,23 +76781,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30906
+#line 30926
             .species = SPECIES_ALOMOMOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30906
+#line 30926
             .heldItem = ITEM_LEFTOVERS,
-#line 30909
+#line 30929
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30908
+#line 30928
             .ability = ABILITY_REGENERATOR,
-#line 30907
+#line 30927
             .lvl = 65,
             .ball = POKEBALL_COUNT,
-#line 30910
+#line 30930
             .nature = NATURE_CAREFUL,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30911
+#line 30931
                 MOVE_FLIP_TURN,
                 MOVE_TOXIC,
                 MOVE_KNOCK_OFF,
@@ -76759,23 +76805,23 @@
             },
             },
             {
-#line 30916
+#line 30936
             .species = SPECIES_MUK_ALOLA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30916
+#line 30936
             .heldItem = ITEM_QUICK_CLAW,
-#line 30919
+#line 30939
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30918
+#line 30938
             .ability = ABILITY_POISON_TOUCH,
-#line 30917
+#line 30937
             .lvl = 65,
             .ball = POKEBALL_COUNT,
-#line 30920
+#line 30940
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30921
+#line 30941
                 MOVE_GUNK_SHOT,
                 MOVE_KNOCK_OFF,
                 MOVE_ICE_PUNCH,
@@ -76783,23 +76829,23 @@
             },
             },
             {
-#line 30926
+#line 30946
             .species = SPECIES_CRABOMINABLE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30926
+#line 30946
             .heldItem = ITEM_ASSAULT_VEST,
-#line 30929
+#line 30949
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30928
+#line 30948
             .ability = ABILITY_IRON_FIST,
-#line 30927
+#line 30947
             .lvl = 65,
             .ball = POKEBALL_COUNT,
-#line 30930
+#line 30950
             .nature = NATURE_ADAMANT,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30931
+#line 30951
                 MOVE_ICE_HAMMER,
                 MOVE_THUNDER_PUNCH,
                 MOVE_DRAIN_PUNCH,
@@ -76807,23 +76853,23 @@
             },
             },
             {
-#line 30936
+#line 30956
             .species = SPECIES_WUGTRIO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30936
+#line 30956
             .heldItem = ITEM_LIFE_ORB,
-#line 30939
+#line 30959
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 30938
+#line 30958
             .ability = ABILITY_GOOEY,
-#line 30937
+#line 30957
             .lvl = 65,
             .ball = POKEBALL_COUNT,
-#line 30940
+#line 30960
             .nature = NATURE_JOLLY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 30941
+#line 30961
                 MOVE_TRIPLE_DIVE,
                 MOVE_TRIPLE_AXEL,
                 MOVE_THROAT_CHOP,
@@ -76832,20 +76878,20 @@
             },
         },
     },
-#line 30946
+#line 30966
     [DIFFICULTY_NORMAL][TRAINER_MARIELA] =
     {
-#line 30947
+#line 30967
         .trainerName = _("MARIELA"),
-#line 30948
+#line 30968
         .trainerClass = TRAINER_CLASS_QUIZZER,
-#line 30949
+#line 30969
         .trainerPic = TRAINER_PIC_LASS,
-#line 30950
+#line 30970
         .gender = TRAINER_GENDER_FEMALE,
-#line 30951
+#line 30971
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-#line 30952
+#line 30972
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76853,34 +76899,34 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30954
+#line 30974
             .species = SPECIES_CHIMECHO,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30956
+#line 30976
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 30955
+#line 30975
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 30957
+#line 30977
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 30959
+#line 30979
     [DIFFICULTY_NORMAL][TRAINER_ALVARO] =
     {
-#line 30960
+#line 30980
         .trainerName = _("ALVARO"),
-#line 30961
+#line 30981
         .trainerClass = TRAINER_CLASS_QUIZZER,
-#line 30962
+#line 30982
         .trainerPic = TRAINER_PIC_COOLTRAINER_M,
-#line 30963
+#line 30983
         .gender = TRAINER_GENDER_MALE,
-#line 30964
+#line 30984
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_COOL,
-#line 30965
+#line 30985
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76888,47 +76934,47 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30967
+#line 30987
             .species = SPECIES_BANETTE,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30969
+#line 30989
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 30968
+#line 30988
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 30970
+#line 30990
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
             {
-#line 30972
+#line 30992
             .species = SPECIES_KADABRA,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30974
+#line 30994
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 30973
+#line 30993
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 30975
+#line 30995
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 30977
+#line 30997
     [DIFFICULTY_NORMAL][TRAINER_EVERETT] =
     {
-#line 30978
+#line 30998
         .trainerName = _("EVERETT"),
-#line 30979
+#line 30999
         .trainerClass = TRAINER_CLASS_QUIZZER,
-#line 30980
+#line 31000
         .trainerPic = TRAINER_PIC_SCHOOL_KID_M,
-#line 30981
+#line 31001
         .gender = TRAINER_GENDER_MALE,
-#line 30982
+#line 31002
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 30983
+#line 31003
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76936,34 +76982,34 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30985
+#line 31005
             .species = SPECIES_WOBBUFFET,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 30987
+#line 31007
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 30986
+#line 31006
             .lvl = 41,
             .ball = POKEBALL_COUNT,
-#line 30988
+#line 31008
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 30990
+#line 31010
     [DIFFICULTY_NORMAL][TRAINER_RED] =
     {
-#line 30991
+#line 31011
         .trainerName = _("RED"),
-#line 30992
+#line 31012
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 30993
+#line 31013
         .trainerPic = TRAINER_PIC_RED,
-#line 30994
+#line 31014
         .gender = TRAINER_GENDER_MALE,
-#line 30995
+#line 31015
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 30996
+#line 31016
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -76971,34 +77017,34 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 30998
+#line 31018
             .species = SPECIES_CHARMANDER,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31000
+#line 31020
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 30999
+#line 31019
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 31001
+#line 31021
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 31003
+#line 31023
     [DIFFICULTY_NORMAL][TRAINER_LEAF] =
     {
-#line 31004
+#line 31024
         .trainerName = _("LEAF"),
-#line 31005
+#line 31025
         .trainerClass = TRAINER_CLASS_RIVAL,
-#line 31006
+#line 31026
         .trainerPic = TRAINER_PIC_LEAF,
-#line 31007
+#line 31027
         .gender = TRAINER_GENDER_FEMALE,
-#line 31008
+#line 31028
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MALE,
-#line 31009
+#line 31029
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -77006,36 +77052,36 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 31011
+#line 31031
             .species = SPECIES_BULBASAUR,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31013
+#line 31033
             .iv = TRAINER_PARTY_IVS(0, 0, 0, 0, 0, 0),
-#line 31012
+#line 31032
             .lvl = 5,
             .ball = POKEBALL_COUNT,
-#line 31014
+#line 31034
             .nature = NATURE_HARDY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             },
         },
     },
-#line 31016
+#line 31036
     [DIFFICULTY_NORMAL][TRAINER_MAXIE_DOUBLE] =
     {
-#line 31017
+#line 31037
         .trainerName = _("Maxie"),
-#line 31018
+#line 31038
         .trainerClass = TRAINER_CLASS_MAGMA_LEADER,
-#line 31019
+#line 31039
         .trainerPic = TRAINER_PIC_MAGMA_LEADER_MAXIE,
-#line 31020
+#line 31040
         .gender = TRAINER_GENDER_MALE,
-#line 31021
+#line 31041
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_MAGMA,
-#line 31022
+#line 31042
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 31023
+#line 31043
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -77043,23 +77089,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 31025
+#line 31045
             .species = SPECIES_CLAYDOL,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31025
+#line 31045
             .heldItem = ITEM_LIGHT_CLAY,
-#line 31028
+#line 31048
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31027
+#line 31047
             .ability = ABILITY_LEVITATE,
-#line 31026
+#line 31046
             .lvl = 87,
             .ball = POKEBALL_COUNT,
-#line 31029
+#line 31049
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 31030
+#line 31050
                 MOVE_EARTH_POWER,
                 MOVE_SOLARBEAM,
                 MOVE_WEATHER_BALL,
@@ -77067,63 +77113,15 @@
             },
             },
             {
-#line 31035
+#line 31055
             .species = SPECIES_CELEBI,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31035
+#line 31055
             .heldItem = ITEM_LEFTOVERS,
-#line 31038
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31037
-            .ability = ABILITY_NATURAL_CURE,
-#line 31036
-            .lvl = 87,
-            .ball = POKEBALL_COUNT,
-#line 31039
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 31040
-                MOVE_PSYCHIC,
-                MOVE_WEATHER_BALL,
-                MOVE_SOLARBEAM,
-                MOVE_NASTY_PLOT,
-            },
-            },
-            {
-#line 31045
-            .species = SPECIES_RESHIRAM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31045
-            .heldItem = ITEM_LIFE_ORB,
-#line 31048
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31047
-            .ability = ABILITY_TURBOBLAZE,
-#line 31046
-            .lvl = 87,
-            .ball = POKEBALL_COUNT,
-#line 31049
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 31050
-                MOVE_DRAGON_PULSE,
-                MOVE_WEATHER_BALL,
-                MOVE_SOLARBEAM,
-                MOVE_BLUE_FLARE,
-            },
-            },
-            {
-#line 31055
-            .species = SPECIES_SHIFTRY,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31055
-            .heldItem = ITEM_TANGA_BERRY,
 #line 31058
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31057
-            .ability = ABILITY_CHLOROPHYLL,
+            .ability = ABILITY_NATURAL_CURE,
 #line 31056
             .lvl = 87,
             .ball = POKEBALL_COUNT,
@@ -77132,22 +77130,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 31060
+                MOVE_PSYCHIC,
                 MOVE_WEATHER_BALL,
-                MOVE_DARK_PULSE,
                 MOVE_SOLARBEAM,
-                MOVE_HURRICANE,
+                MOVE_NASTY_PLOT,
             },
             },
             {
 #line 31065
-            .species = SPECIES_VOLCARONA,
+            .species = SPECIES_RESHIRAM,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 31065
-            .heldItem = ITEM_CHARTI_BERRY,
+            .heldItem = ITEM_LIFE_ORB,
 #line 31068
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31067
-            .ability = ABILITY_SWARM,
+            .ability = ABILITY_TURBOBLAZE,
 #line 31066
             .lvl = 87,
             .ball = POKEBALL_COUNT,
@@ -77156,22 +77154,22 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 31070
+                MOVE_DRAGON_PULSE,
                 MOVE_WEATHER_BALL,
-                MOVE_HURRICANE,
                 MOVE_SOLARBEAM,
-                MOVE_BUG_BUZZ,
+                MOVE_BLUE_FLARE,
             },
             },
             {
 #line 31075
-            .species = SPECIES_DELPHOX,
+            .species = SPECIES_SHIFTRY,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 31075
-            .heldItem = ITEM_DELPHOXITE,
+            .heldItem = ITEM_TANGA_BERRY,
 #line 31078
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31077
-            .ability = ABILITY_MAGIC_GUARD,
+            .ability = ABILITY_CHLOROPHYLL,
 #line 31076
             .lvl = 87,
             .ball = POKEBALL_COUNT,
@@ -77181,6 +77179,54 @@
             .moves = {
 #line 31080
                 MOVE_WEATHER_BALL,
+                MOVE_DARK_PULSE,
+                MOVE_SOLARBEAM,
+                MOVE_HURRICANE,
+            },
+            },
+            {
+#line 31085
+            .species = SPECIES_VOLCARONA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 31085
+            .heldItem = ITEM_CHARTI_BERRY,
+#line 31088
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 31087
+            .ability = ABILITY_SWARM,
+#line 31086
+            .lvl = 87,
+            .ball = POKEBALL_COUNT,
+#line 31089
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 31090
+                MOVE_WEATHER_BALL,
+                MOVE_HURRICANE,
+                MOVE_SOLARBEAM,
+                MOVE_BUG_BUZZ,
+            },
+            },
+            {
+#line 31095
+            .species = SPECIES_DELPHOX,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 31095
+            .heldItem = ITEM_DELPHOXITE,
+#line 31098
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 31097
+            .ability = ABILITY_MAGIC_GUARD,
+#line 31096
+            .lvl = 87,
+            .ball = POKEBALL_COUNT,
+#line 31099
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 31100
+                MOVE_WEATHER_BALL,
                 MOVE_PSYSHOCK,
                 MOVE_SOLARBEAM,
                 MOVE_NASTY_PLOT,
@@ -77188,22 +77234,22 @@
             },
         },
     },
-#line 31085
+#line 31105
     [DIFFICULTY_NORMAL][TRAINER_ARCHIE_DOUBLE] =
     {
-#line 31086
+#line 31106
         .trainerName = _("Archie"),
-#line 31087
+#line 31107
         .trainerClass = TRAINER_CLASS_AQUA_LEADER,
-#line 31088
+#line 31108
         .trainerPic = TRAINER_PIC_AQUA_LEADER_ARCHIE,
-#line 31089
+#line 31109
         .gender = TRAINER_GENDER_MALE,
-#line 31090
+#line 31110
         .encounterMusic = TRAINER_ENCOUNTER_MUSIC_AQUA,
-#line 31091
+#line 31111
         .battleType = TRAINER_BATTLE_TYPE_SINGLES,
-#line 31092
+#line 31112
         .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_WILL_SUICIDE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_TRY_TO_2HKO,
 #line 0
         .multiTeamSize = MULTI_TEAM_SIZE_FULL,
@@ -77211,23 +77257,23 @@
         .party = (const struct TrainerMon[])
         {
             {
-#line 31094
+#line 31114
             .species = SPECIES_BRONZONG,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31094
+#line 31114
             .heldItem = ITEM_LIGHT_CLAY,
-#line 31097
+#line 31117
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31096
+#line 31116
             .ability = ABILITY_LEVITATE,
-#line 31095
+#line 31115
             .lvl = 87,
             .ball = POKEBALL_COUNT,
-#line 31098
+#line 31118
             .nature = NATURE_MODEST,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
-#line 31099
+#line 31119
                 MOVE_THUNDER,
                 MOVE_LUMINA_CRASH,
                 MOVE_WEATHER_BALL,
@@ -77235,63 +77281,15 @@
             },
             },
             {
-#line 31104
+#line 31124
             .species = SPECIES_MANAPHY,
             .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31104
+#line 31124
             .heldItem = ITEM_LEFTOVERS,
-#line 31107
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31106
-            .ability = ABILITY_HYDRATION,
-#line 31105
-            .lvl = 87,
-            .ball = POKEBALL_COUNT,
-#line 31108
-            .nature = NATURE_TIMID,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 31109
-                MOVE_WEATHER_BALL,
-                MOVE_ICE_BEAM,
-                MOVE_TAIL_GLOW,
-                MOVE_SCALD,
-            },
-            },
-            {
-#line 31114
-            .species = SPECIES_ZEKROM,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31114
-            .heldItem = ITEM_LIFE_ORB,
-#line 31117
-            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
-#line 31116
-            .ability = ABILITY_TERAVOLT,
-#line 31115
-            .lvl = 87,
-            .ball = POKEBALL_COUNT,
-#line 31118
-            .nature = NATURE_HASTY,
-            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
-            .moves = {
-#line 31119
-                MOVE_BOLT_STRIKE,
-                MOVE_DRAGON_RUSH,
-                MOVE_WEATHER_BALL,
-                MOVE_STONE_EDGE,
-            },
-            },
-            {
-#line 31124
-            .species = SPECIES_LUDICOLO,
-            .gender = TRAINER_MON_RANDOM_GENDER,
-#line 31124
-            .heldItem = ITEM_TANGA_BERRY,
 #line 31127
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31126
-            .ability = ABILITY_SWIFT_SWIM,
+            .ability = ABILITY_HYDRATION,
 #line 31125
             .lvl = 87,
             .ball = POKEBALL_COUNT,
@@ -77302,44 +77300,44 @@
 #line 31129
                 MOVE_WEATHER_BALL,
                 MOVE_ICE_BEAM,
-                MOVE_SOLARBEAM,
+                MOVE_TAIL_GLOW,
                 MOVE_SCALD,
             },
             },
             {
 #line 31134
-            .species = SPECIES_VIKAVOLT,
+            .species = SPECIES_ZEKROM,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 31134
-            .heldItem = ITEM_CHARTI_BERRY,
+            .heldItem = ITEM_LIFE_ORB,
 #line 31137
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31136
-            .ability = ABILITY_LEVITATE,
+            .ability = ABILITY_TERAVOLT,
 #line 31135
             .lvl = 87,
             .ball = POKEBALL_COUNT,
 #line 31138
-            .nature = NATURE_TIMID,
+            .nature = NATURE_HASTY,
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 31139
+                MOVE_BOLT_STRIKE,
+                MOVE_DRAGON_RUSH,
                 MOVE_WEATHER_BALL,
-                MOVE_THUNDER,
-                MOVE_SOLARBEAM,
-                MOVE_BUG_BUZZ,
+                MOVE_STONE_EDGE,
             },
             },
             {
 #line 31144
-            .species = SPECIES_GRENINJA,
+            .species = SPECIES_LUDICOLO,
             .gender = TRAINER_MON_RANDOM_GENDER,
 #line 31144
-            .heldItem = ITEM_GRENINJITE,
+            .heldItem = ITEM_TANGA_BERRY,
 #line 31147
             .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
 #line 31146
-            .ability = ABILITY_PROTEAN,
+            .ability = ABILITY_SWIFT_SWIM,
 #line 31145
             .lvl = 87,
             .ball = POKEBALL_COUNT,
@@ -77348,6 +77346,54 @@
             .dynamaxLevel = MAX_DYNAMAX_LEVEL,
             .moves = {
 #line 31149
+                MOVE_WEATHER_BALL,
+                MOVE_ICE_BEAM,
+                MOVE_SOLARBEAM,
+                MOVE_SCALD,
+            },
+            },
+            {
+#line 31154
+            .species = SPECIES_VIKAVOLT,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 31154
+            .heldItem = ITEM_CHARTI_BERRY,
+#line 31157
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 31156
+            .ability = ABILITY_LEVITATE,
+#line 31155
+            .lvl = 87,
+            .ball = POKEBALL_COUNT,
+#line 31158
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 31159
+                MOVE_WEATHER_BALL,
+                MOVE_THUNDER,
+                MOVE_SOLARBEAM,
+                MOVE_BUG_BUZZ,
+            },
+            },
+            {
+#line 31164
+            .species = SPECIES_GRENINJA,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 31164
+            .heldItem = ITEM_GRENINJITE,
+#line 31167
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 31166
+            .ability = ABILITY_PROTEAN,
+#line 31165
+            .lvl = 87,
+            .ball = POKEBALL_COUNT,
+#line 31168
+            .nature = NATURE_TIMID,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 31169
                 MOVE_WEATHER_BALL,
                 MOVE_DARK_PULSE,
                 MOVE_ICE_BEAM,

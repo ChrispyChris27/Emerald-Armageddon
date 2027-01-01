@@ -4002,14 +4002,14 @@ Nature: Timid
 - Alluring Voice
 - Heat Wave
 
-Absol @ Scope Lens
+Absol @ Berserk Gene
 Level: 62
 Ability: Super Luck
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Night Slash
 - Psycho Cut
-- Swords Dance
+- Shadow Claw
 - Superpower
 
 Conkeldurr @ Punching Glove
@@ -5759,7 +5759,7 @@ Nature: Adamant
 - Aqua Tail
 - Destiny Bond
 
-Kabutops @ Life Orb
+Kabutops @ Berserk Gene
 Level: 82
 Ability: Swift Swim
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -5767,7 +5767,7 @@ Nature: Adamant
 - Wave Crash
 - Stone Edge
 - Leech Life
-- Swords Dance
+- Drill Run
 
 Golisopod @ Golisopite
 Level: 82
@@ -14884,14 +14884,14 @@ Nature: Timid
 - Alluring Voice
 - Heat Wave
 
-Absol @ Life Orb
+Absol @ Berserk Gene
 Level: 62
 Ability: Sharpness
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Night Slash
 - Psycho Cut
-- Swords Dance
+- Shadow Claw
 - X Scissor
 
 Conkeldurr @ Life Orb
@@ -22065,17 +22065,37 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Battle Type: Doubles
-AI: Check Bad Move
+AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Luvdisc
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
+Florges @ Persim Berry
+Level: 63
+Ability: Symbiosis
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Moonblast
+- Mystical Fire
+- Rage Powder
+- Calm Mind
 
-Luvdisc
-Level: 45
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-Nature: Hardy
+Hawlucha @ Berserk Gene
+Level: 63
+Ability: Unburden
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Adamant
+- Acrobatics
+- Sky Uppercut
+- Rock Slide
+- Ice Punch
+
+Flamigo @ Focus Sash
+Level: 63
+Ability: Costar
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Triple Kick
+- Triple Axel
+- Sky Attack
+- Rock Slide
 
 === TRAINER_KIRA_AND_DAN_1 ===
 Name: KIRA & DAN
@@ -29564,15 +29584,15 @@ Nature: Timid
 - Flamethrower
 - Moonblast
 
-Grafaiai @ Misty Seed
+Grafaiai @ Berserk Gene
 Level: 86
 Ability: Unburden
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
 - Gunk Shot
-- Super Fang
+- Return
 - Low Kick
-- Swords Dance
+- Knock Off
 
 Hatterene @ Choice Specs
 Level: 86

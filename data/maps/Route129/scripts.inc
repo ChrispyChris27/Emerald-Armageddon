@@ -57,3 +57,40 @@ Wailord_Stuck:
 	.string "pokémon will return Waillord to\l"
 	.string "its normal size.$"
 
+Utility_Umbrella_Script::
+	lock
+	faceplayer
+	call_if_unset FLAG_UTILITY_UMBRELLA, Give_Umbrella
+	msgbox UmbrellaToGoodUse, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Give_Umbrella::
+	msgbox WantUtilityUmbrella_Text, MSGBOX_DEFAULT
+	giveitem ITEM_UTILITY_UMBRELLA
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_UTILITY_UMBRELLA
+	msgbox ExplainUtilityUmbrellaText, MSGBOX_DEFAULT
+	releaseall
+	end
+
+WantUtilityUmbrella_Text:
+	.string "You never know when the weather\n"
+	.string "will change.\p"
+	.string "It's best to be prepared which is\n"
+	.string "why I always carry around my parasol.\p"
+	.string "Say, do you have a parasol of your own?\p"
+	.string "If not, you should take this.$"
+
+ExplainUtilityUmbrellaText:
+	.string "A Utility Umbrella will protect the\n"
+	.string "holder from the effects of weather.\p"
+	.string "Use it to be safe no matter what the\n"
+	.string "weather ends up being.$"
+
+UmbrellaToGoodUse:
+	.string "I hope you're keeping dry from the\n"
+	.string "rain while also staying in the shade.\p"
+	.string "The best part of a Utility Umbrella\n"
+	.string "is being ready for both!$"
+

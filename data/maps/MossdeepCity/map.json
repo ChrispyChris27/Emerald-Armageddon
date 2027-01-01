@@ -110,7 +110,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN_1",
-      "x": 55,
+      "x": 52,
       "y": 5,
       "elevation": 7,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
@@ -611,6 +611,14 @@
       "elevation": 0,
       "item": "ITEM_PSYCHIC_GEM",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_104_SUPER_POTION"
+    },
+    {
+      "type": "hidden_item",
+      "x": 54,
+      "y": 5,
+      "elevation": 0,
+      "item": "ITEM_PSYCHIC_SEED",
+      "flag": "FLAG_PSYCHIC_SEED"
     }
   ],
   "region": "REGION_HOENN"
