@@ -1777,7 +1777,7 @@ static enum CancelerResult CancelerProtean(struct BattleCalcValues *cv)
     enum Type moveType = GetBattleMoveType(cv->move);
     if (ProteanTryChangeType(cv->battlerAtk, cv->abilities[cv->battlerAtk], cv->move, moveType))
     {
-        if (GetConfig(B_PROTEAN_LIBERO) >= GEN_9)
+        if (cv->abilities[cv->battlerAtk] == ABILITY_LIBERO)
             gBattleMons[cv->battlerAtk].volatiles.usedProteanLibero = TRUE;
         PREPARE_TYPE_BUFFER(gBattleTextBuff1, moveType);
         gBattlerAbility = cv->battlerAtk;
