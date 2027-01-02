@@ -816,7 +816,7 @@ Makuhita @ Life Orb
 Level: 18
 Ability: Sheer Force
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Adamant
+Nature: Jolly
 - Force Palm
 - Bulldoze
 - Rock Tomb
@@ -1880,15 +1880,25 @@ Nature: Jolly
 - Trailblaze
 - Knock Off
 
-Roserade @ Focus Sash
+Quilladin @ Eviolite
 Level: 31
-Ability: Technician
+Ability: Battle Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
-- Mega Drain
-- Sludge Bomb
-- Dazzling Gleam
-- Shadow Ball
+Nature: Adamant
+- Seed Bomb
+- Bulk Up
+- Thunder Punch
+- Stomping Tantrum
+
+Floragato @ Life Orb
+Level: 31
+Ability: Protean
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Play Rough
+- Thunder Punch
+- Petal Blizzard
+- Shadow Claw
 
 === TRAINER_ROSE_1 ===
 Name: ROSE
@@ -1900,7 +1910,7 @@ Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Parasect @ Focus Sash
-Level: 24
+Level: 25
 Ability: Effect Spore
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Adamant
@@ -1910,7 +1920,7 @@ Nature: Adamant
 - Spore
 
 Breloom @ Focus Sash
-Level: 24
+Level: 25
 Ability: Effect Spore
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
@@ -2725,6 +2735,16 @@ Nature: Timid
 - Ice Beam
 - Thunderbolt
 
+Psyduck @ Life Orb
+Level: 26
+Ability: Magic Guard
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Muddy Water
+- Psychic
+- Ice Beam
+- Mud Bomb
+
 === TRAINER_SIMON ===
 Name: SIMON
 Class: Tuber M
@@ -2844,7 +2864,7 @@ Level: 27
 Ability: Intimidate
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
-- Close Combat
+- Blaze Kick
 - Dual Wingbeat
 - Take Down
 - U Turn
@@ -3038,6 +3058,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Boomburst
 - Alluring Voice
+- Psychic Noise
 
 Togekiss @ Kings Rock
 Level: 27
@@ -3679,7 +3700,7 @@ Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices
 
 Porygon-Z @ Life Orb
-Level: 28
+Level: 27
 Ability: Download
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -3689,7 +3710,7 @@ Nature: Modest
 - Shadow Ball
 
 Pyroar @ Leftovers
-Level: 28
+Level: 27
 Ability: Unnerve
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -3699,7 +3720,7 @@ Nature: Timid
 - Scorching Sands
 
 Arboliva @ Sitrus Berry
-Level: 28
+Level: 27
 Ability: Harvest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -3709,7 +3730,7 @@ Nature: Modest
 - Dazzling Gleam
 
 Indeedee F @ Throat Spray
-Level: 28
+Level: 27
 Ability: Own Tempo
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -3719,7 +3740,7 @@ Nature: Timid
 - Energy Ball
 
 Heliolisk @ Air Balloon
-Level: 28
+Level: 27
 Ability: Dry Skin
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -3826,15 +3847,15 @@ Nature: Jolly
 - Facade
 - Quick Attack
 
-Granbull @ Toxic Orb
+Pidgeot @ Berserk Gene
 Level: 27
-Ability: Quick Feet
+Ability: Tangled Feet
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Play Rough
-- Facade
-- Fire Punch
-- Ice Punch
+Nature: Adamant
+- Dual Wingbeat
+- Body Slam
+- Steel Wing
+- Thrash
 
 Drifblim @ Flame Orb
 Level: 27
@@ -5339,7 +5360,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 Aipom @ Expert Belt
 Level: 14
 Ability: Skill Link
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Aerial Ace
 - Fury Swipes
@@ -5349,7 +5370,7 @@ Nature: Jolly
 Pansage @ Liechi Berry
 Level: 14
 Ability: Gluttony
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Rock Tomb
 - Acrobatics
@@ -5359,7 +5380,7 @@ Nature: Jolly
 Pansear @ Salac Berry
 Level: 14
 Ability: Gluttony
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Naive
 - Rock Tomb
 - Acrobatics
@@ -5369,7 +5390,7 @@ Nature: Naive
 Panpour @ Petaya Berry
 Level: 14
 Ability: Gluttony
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Hasty
 - Icy Wind
 - Acrobatics
@@ -7141,7 +7162,7 @@ Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Toxtricity Low Key @ Air Balloon
-Level: 24
+Level: 25
 Ability: Punk Rock
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -7151,7 +7172,7 @@ Nature: Timid
 - Psychic Noise
 
 Loudred @ Throat Spray
-Level: 24
+Level: 25
 Ability: Soundproof
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -7161,7 +7182,7 @@ Nature: Timid
 - Flamethrower
 
 Venomoth @ Wise Glasses
-Level: 24
+Level: 25
 Ability: Tinted Lens
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -9650,7 +9671,7 @@ Music: Male
 Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Maushold Four @ Kings Rock
+Maushold Three @ Kings Rock
 Level: 30
 Ability: Technician
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -9665,7 +9686,7 @@ Nature: Jolly
 - Aqua Jet
 - Swords Dance
 - Hyper Fang
-- Waterfall
+- Liquidation
 
 Oranguru @ Leftovers
 Level: 30
@@ -10262,7 +10283,7 @@ Battle Type: Doubles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
 Clefable @ Leftovers
-Level: 22
+Level: 21
 Ability: Friend Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -10272,7 +10293,7 @@ Nature: Modest
 - Helping Hand
 
 Wigglytuff @ Leftovers
-Level: 22
+Level: 21
 Ability: Friend Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -10282,7 +10303,7 @@ Nature: Modest
 - Helping Hand
 
 Vivillon Fancy @ Focus Sash
-Level: 22
+Level: 21
 Ability: Friend Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Modest
@@ -10292,7 +10313,7 @@ Nature: Modest
 - Helping Hand
 
 Maushold Four @ Leftovers
-Level: 22
+Level: 21
 Ability: Friend Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
@@ -10483,7 +10504,7 @@ Nature: Timid
 - Mystical Fire
 - Thunderbolt
 
-Magmar @ Expert Belt
+Magmar @ Passho Berry
 Level: 31
 Ability: Flame Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -11126,10 +11147,11 @@ Voltorb Hisui @ Berry Juice
 Level: 9
 Ability: Static
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
+Nature: Modest
 - Sonicboom
 - Electroweb
 - Mega Drain
+- Signal Beam
 
 Wingull @ Berry Juice
 Level: 9
@@ -11140,6 +11162,16 @@ Nature: Timid
 - Air Cutter
 - Icy Wind
 - Twister
+
+Sandile @ Muscle Band
+Level: 9
+Ability: Moxie
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Bite
+- Thunder Fang
+- Ice Fang
+- Bulldoze
 
 === TRAINER_JOSH ===
 Name: Josh
@@ -11297,6 +11329,16 @@ Nature: Jolly
 - Rock Tomb
 - Fire Punch
 - Thunder Punch
+
+Dratini @ Berry Juice
+Level: 15
+Ability: Shed Skin
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Breaking Swipe
+- Rest
+- Dragon Dance
+- Aqua Tail
 
 === TRAINER_BEN ===
 Name: BEN
@@ -11655,7 +11697,7 @@ Nature: Timid
 Patrat @ Berry Juice
 Level: 8
 Ability: Analytic
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 0 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 Nature: Brave
 - Cut
 - Revenge
@@ -11674,7 +11716,7 @@ Nature: Jolly
 
 Sandshrew @ Berry Juice
 Level: 8
-Ability: Sand Veil
+Ability: Battle Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Bulldoze
@@ -11801,6 +11843,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 
 Dondozo @ Assault Vest
 Level: 31
+Ability: Oblivious
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Liquidation
@@ -11818,7 +11861,7 @@ Nature: Timid
 - Energy Ball
 - Psychic
 
-Tentacruel @ Scope Lens
+Tentacruel @ Black Sludge
 Level: 31
 Ability: Clear Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -11827,6 +11870,16 @@ Nature: Timid
 - Sludge Bomb
 - Ice Beam
 - Giga Drain
+
+Croconaw @ Life Orb
+Level: 31
+Ability: Sheer Force
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Liquidation
+- Ice Punch
+- Dragon Dance
+- Thunder Punch
 
 === TRAINER_IVAN ===
 Name: IVAN
@@ -11839,6 +11892,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide 
 
 Wailmer @ Leftovers
 Level: 13
+Ability: Oblivious
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Naive
 - Brine
@@ -11870,10 +11924,10 @@ Carvanha @ Muscle Band
 Level: 13
 Ability: Speed Boost
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
+Nature: Adamant
 - Bite
 - Ice Fang
-- Protect
+- Thunder Fang
 - Aqua Jet
 
 Horsea @ Wise Glasses
@@ -12086,7 +12140,7 @@ Sealeo @ Eviolite
 Level: 26
 Ability: Thick Fat
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Hasty
+Nature: Timid
 - Scald
 - Ice Beam
 - Yawn
@@ -12511,7 +12565,7 @@ Ability: Super Luck
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Drill Peck
-- Steel Wing
+- Drill Run
 - Night Slash
 - U Turn
 
@@ -12537,14 +12591,14 @@ Nature: Jolly
 Magneton @ Air Balloon
 Level: 24
 Ability: Analytic
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 0 SpD / 31 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
 Nature: Quiet
 - Discharge
 - Mirror Shot
 - Tri Attack
 - Volt Switch
 
-Rapidash @ Leftovers
+Rapidash @ Expert Belt
 Level: 24
 Ability: Flash Fire
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -12631,13 +12685,13 @@ Nature: Jolly
 
 Klang @ Leftovers
 Level: 24
-Ability: Clear Body
+Ability: Filter
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Gear Grind
-- Shift Gear
-- Wild Charge
-- Assurance
+Nature: Timid
+- Flash Cannon
+- Signal Beam
+- Volt Switch
+- Power Gem
 
 Seaking @ Rindo Berry
 Level: 24
@@ -12658,6 +12712,16 @@ Music: Female
 Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
+Noctowl @ Wise Glasses
+Level: 24
+Ability: Tinted Lens
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Air Slash
+- Signal Beam
+- Extrasensory
+- Heat Wave
+
 Cyclizar @ Leftovers
 Level: 24
 Ability: Shed Skin
@@ -12677,16 +12741,6 @@ Nature: Jolly
 - Psycho Cut
 - Drill Run
 - Hypnosis
-
-Noctowl @ Wise Glasses
-Level: 24
-Ability: Insomnia
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
-- Air Slash
-- Signal Beam
-- Extrasensory
-- Heat Wave
 
 === TRAINER_ABIGAIL_2 ===
 Name: ABIGAIL
@@ -12772,6 +12826,16 @@ Nature: Jolly
 - Super Fang
 - Seed Bomb
 - U Turn
+
+Eelektrik @ Expert Belt
+Level: 21
+Ability: Levitate
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Volt Switch
+- Giga Drain
+- Flash Cannon
+- Signal Beam
 
 Seadra @ Scope Lens
 Level: 21
@@ -12877,6 +12941,16 @@ Nature: Naive
 - Ice Beam
 - Whirlpool
 - Protect
+
+Fletchinder @ Charti Berry
+Level: 21
+Ability: Gale Wings
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- U Turn
+- Flame Charge
+- Dual Wingbeat
+- Steel Wing
 
 === TRAINER_MARIA_2 ===
 Name: MARIA
@@ -20220,15 +20294,15 @@ Nature: Timid
 - Silver Wind
 - Giga Drain
 
-Quagsire @ Rindo Berry
+Cherrim Overcast @ Big Root
 Level: 24
-Ability: Water Absorb
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Rock Slide
-- Stomping Tantrum
-- Ice Punch
-- Waterfall
+Ability: Flower Gift
+IVs: 31 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
+Nature: Timid
+- Giga Drain
+- Dazzling Gleam
+- Pollen Puff
+- Hidden Power
 
 Mawile @ Life Orb
 Level: 24
@@ -20240,15 +20314,15 @@ Nature: Jolly
 - Covet
 - Metal Claw
 
-Cherrim Overcast @ Big Root
+Quagsire @ Rindo Berry
 Level: 24
-Ability: Flower Gift
-IVs: 31 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
-Nature: Timid
-- Giga Drain
-- Dazzling Gleam
-- Pollen Puff
-- Hidden Power
+Ability: Water Absorb
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Rock Slide
+- Stomping Tantrum
+- Ice Punch
+- Waterfall
 
 Combusken @ Sitrus Berry
 Level: 24
@@ -20926,8 +21000,8 @@ Nature: Jolly
 - Ice Punch
 
 Sandshrew Alola @ Occa Berry
-Level: 14
-Ability: Snow Cloak
+Level: 15
+Ability: Battle Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Jolly
 - Icicle Spear
@@ -21290,7 +21364,7 @@ Nature: Jolly
 - Pursuit
 - Drill Run
 
-Shelmet @ Berry Juice
+Shelmet @ Grip Claw
 Level: 9
 Ability: Shell Armor
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -21318,7 +21392,7 @@ Nature: Jolly
 - Flame Wheel
 - Bug Bite
 - Brutal Swing
-- Bite
+- Thunder Fang
 
 === TRAINER_JOSE ===
 Name: JOSE
@@ -21744,6 +21818,16 @@ Nature: Adamant
 - Aerial Ace
 - Final Gambit
 - Rock Slide
+
+Baltoy @ Grip Claw
+Level: 15
+Ability: Levitate
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Adamant
+- Sand Tomb
+- Zen Headbutt
+- Rock Slide
+- Flash
 
 Larvitar @ Flame Orb
 Level: 15
@@ -24218,7 +24302,7 @@ Nature: Bold
 
 Chikorita @ Berry Juice
 Level: 15
-Ability: Overgrow
+Ability: Leaf Guard
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nature: Timid
 - Giga Drain
@@ -24285,6 +24369,16 @@ Nature: Adamant
 - Trailblaze
 - Wild Charge
 
+Gible @ Yache Berry
+Level: 15
+Ability: Rough Skin
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Breaking Swipe
+- Bulldoze
+- Fire Fang
+- Thunder Fang
+
 === TRAINER_DARIAN ===
 Name: DARIAN
 Class: Fisherman
@@ -24323,7 +24417,7 @@ Nature: Adamant
 - Final Gambit
 - Wrap
 
-Tentacool @ Berry Juice
+Tentacool @ Binding Band
 Level: 9
 Ability: Clear Body
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24497,7 +24591,7 @@ Music: Intense
 Battle Type: Singles
 AI: Check Bad Move / Try To Faint / Check Viability / Omniscient / Will Suicide / Smart Mon Choices / Try To 2Hko
 
-Lapras @ Throat Spray
+Lapras @ Weakness Policy
 Level: 31
 Ability: Serene Grace
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24507,7 +24601,7 @@ Nature: Timid
 - Alluring Voice
 - Psychic Noise
 
-Electrode Hisui @ Air Balloon
+Electrode Hisui @ Tanga Berry
 Level: 31
 Ability: Aftermath
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24515,7 +24609,7 @@ Nature: Timid
 - Thunderbolt
 - Signal Beam
 - Energy Ball
-- Discharge
+- Mirror Coat
 
 Bouffalant @ Expert Belt
 Level: 31
@@ -24526,6 +24620,16 @@ Nature: Jolly
 - Zen Headbutt
 - Stomping Tantrum
 - Rock Slide
+
+Crocalor @ Eviolite
+Level: 31
+Ability: Blaze
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Timid
+- Torch Song
+- Alluring Voice
+- Shadow Ball
+- Scorching Sands
 
 === TRAINER_RHETT ===
 Name: RHETT
@@ -25021,6 +25125,16 @@ Nature: Jolly
 - Ice Fang
 - Rock Slide
 - Shell Smash
+
+Basculin Red Striped @ Wacan Berry
+Level: 25
+Ability: Adaptability
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Aqua Jet
+- Ice Fang
+- Crunch
+- Psychic Fangs
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
 Name: Grunt
@@ -26045,15 +26159,15 @@ Nature: Timid
 - Heat Wave
 - Ominous Wind
 
-Hoothoot @ Berry Juice
+Spearow @ Berry Juice
 Level: 8
-Ability: Keen Eye
+Ability: Sniper
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Timid
-- Hypnosis
-- Air Cutter
-- Psybeam
-- Ominous Wind
+Nature: Jolly
+- Pluck
+- Assurance
+- Drill Run
+- Steel Wing
 
 Hoothoot @ Berry Juice
 Level: 8
@@ -26594,7 +26708,7 @@ Nature: Timid
 - Aurora Beam
 - Teeter Dance
 
-Houndour @ Charti Berry
+Houndour @ Passho Berry
 Level: 15
 Ability: Unnerve
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -26603,6 +26717,16 @@ Nature: Hasty
 - Snarl
 - Mud Shot
 - Nasty Plot
+
+Frigibax @ Charti Berry
+Level: 15
+Ability: Thermal Exchange
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Breaking Swipe
+- Ice Fang
+- Thunder Fang
+- Bite
 
 === TRAINER_MELINA ===
 Name: MELINA
@@ -26641,7 +26765,17 @@ Nature: Jolly
 - Acrobatics
 - Bulldoze
 - Rock Slide
-- Thunder Fang
+- U Turn
+
+Finizen @ Wacan Berry
+Level: 21
+Ability: Adaptability
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Flip Turn
+- Ice Punch
+- Aqua Jet
+- Bounce
 
 === TRAINER_BRANDI ===
 Name: BRANDI
@@ -26720,6 +26854,16 @@ Nature: Jolly
 - Night Slash
 - Leaf Blade
 - Agility
+
+Machop @ Flame Orb
+Level: 21
+Ability: Guts
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Drain Punch
+- Facade
+- Rock Tomb
+- Dual Chop
 
 Pawmo @ Air Balloon
 Level: 21
@@ -27186,15 +27330,15 @@ Nature: Timid
 - Silver Wind
 - Giga Drain
 
-Quagsire @ Rindo Berry
+Cherrim Overcast @ Big Root
 Level: 24
-Ability: Water Absorb
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Nature: Jolly
-- Rock Slide
-- Stomping Tantrum
-- Ice Punch
-- Waterfall
+Ability: Flower Gift
+IVs: 31 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
+Nature: Timid
+- Giga Drain
+- Dazzling Gleam
+- Pollen Puff
+- Hidden Power
 
 Mawile @ Life Orb
 Level: 24
@@ -27206,15 +27350,15 @@ Nature: Jolly
 - Covet
 - Metal Claw
 
-Cherrim Overcast @ Big Root
+Quagsire @ Rindo Berry
 Level: 24
-Ability: Flower Gift
-IVs: 31 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
-Nature: Timid
-- Giga Drain
-- Dazzling Gleam
-- Pollen Puff
-- Hidden Power
+Ability: Water Absorb
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Nature: Jolly
+- Rock Slide
+- Stomping Tantrum
+- Ice Punch
+- Waterfall
 
 Combusken @ Sitrus Berry
 Level: 24

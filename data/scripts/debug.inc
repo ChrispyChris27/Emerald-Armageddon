@@ -368,7 +368,7 @@ Debug_EventScript_Steven_Multi::
 	special LoadPlayerParty
 	goto Debug_EventScript_Steven_Multi_End
 Debug_EventScript_Steven_Multi_DoStevenMultiBattle::
-	multi_2_vs_2 TRAINER_MAXIE_MOSSDEEP, MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand, TRAINER_TABITHA_MOSSDEEP, MossdeepCity_SpaceCenter_Text_TabithaDefeat, PARTNER_STEVEN
+	multi_2_vs_2 TRAINER_ARIANA_MOSSDEEP, MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand, TRAINER_ARCHER_MOSSDEEP, MossdeepCity_SpaceCenter_Text_TabithaDefeat, PARTNER_STEVEN
 	switch VAR_RESULT
 	case 1, Debug_EventScript_Steven_Multi_End
 	fadescreen FADE_TO_BLACK
